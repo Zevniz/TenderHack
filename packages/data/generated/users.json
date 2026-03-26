@@ -1,0 +1,176 @@
+[
+  {
+    "id": "user-it-alexei",
+    "name": "Алексей Воронов",
+    "role": "it_procurement",
+    "department": "ИТ-закупки",
+    "region": "Москва",
+    "budgetTier": "balanced",
+    "seededInterests": {
+      "categories": [
+        "laptops",
+        "networking",
+        "printers"
+      ],
+      "brands": [
+        "Lenovo",
+        "MikroTik",
+        "Kyocera"
+      ],
+      "concepts": [
+        "mobile_work",
+        "network_core",
+        "high_volume"
+      ]
+    }
+  },
+  {
+    "id": "user-office-irina",
+    "name": "Ирина Белова",
+    "role": "office_manager",
+    "department": "Офис-менеджмент",
+    "region": "Санкт-Петербург",
+    "budgetTier": "balanced",
+    "seededInterests": {
+      "categories": [
+        "chairs",
+        "coffee",
+        "paper"
+      ],
+      "brands": [
+        "Everprof",
+        "Lavazza",
+        "SvetoCopy"
+      ],
+      "concepts": [
+        "ergonomic",
+        "guest_zone",
+        "daily_supply"
+      ]
+    }
+  },
+  {
+    "id": "user-clinic-olga",
+    "name": "Ольга Романова",
+    "role": "clinic_supply",
+    "department": "Снабжение клиники",
+    "region": "Казань",
+    "budgetTier": "balanced",
+    "seededInterests": {
+      "categories": [
+        "medical",
+        "cleaning",
+        "paper"
+      ],
+      "brands": [
+        "Hartmann",
+        "Benovy",
+        "Grass"
+      ],
+      "concepts": [
+        "medical_grade",
+        "sterile",
+        "deep_cleaning"
+      ]
+    }
+  },
+  {
+    "id": "user-warehouse-denis",
+    "name": "Денис Шаров",
+    "role": "warehouse_manager",
+    "department": "Склад и логистика",
+    "region": "Екатеринбург",
+    "budgetTier": "economy",
+    "seededInterests": {
+      "categories": [
+        "networking",
+        "cleaning",
+        "medical"
+      ],
+      "brands": [
+        "Ubiquiti",
+        "TP-Link",
+        "Grass"
+      ],
+      "concepts": [
+        "warehouse_coverage",
+        "wifi_coverage",
+        "bulk_supply"
+      ]
+    }
+  },
+  {
+    "id": "user-school-svetlana",
+    "name": "Светлана Киселева",
+    "role": "school_admin",
+    "department": "Школьная администрация",
+    "region": "Новосибирск",
+    "budgetTier": "economy",
+    "seededInterests": {
+      "categories": [
+        "paper",
+        "printers",
+        "laptops"
+      ],
+      "brands": [
+        "HP",
+        "Pantum",
+        "SvetoCopy"
+      ],
+      "concepts": [
+        "economy",
+        "high_volume",
+        "presentation"
+      ]
+    }
+  },
+  {
+    "id": "user-finance-maria",
+    "name": "Мария Власова",
+    "role": "finance_manager",
+    "department": "Финансовый блок",
+    "region": "Москва",
+    "budgetTier": "premium",
+    "seededInterests": {
+      "categories": [
+        "paper",
+        "chairs",
+        "coffee",
+        "laptops"
+      ],
+      "brands": [
+        "Dell",
+        "Norden",
+        "Julius Meinl"
+      ],
+      "concepts": [
+        "archive",
+        "premium_experience",
+        "ergonomic"
+      ]
+    }
+  },
+  {
+    "id": "user-cold-kirill",
+    "name": "Кирилл Мартынов",
+    "role": "office_manager",
+    "department": "Новый филиал",
+    "region": "Пермь",
+    "budgetTier": "balanced",
+    "seededInterests": {
+      "categories": [
+        "chairs",
+        "coffee",
+        "paper"
+      ],
+      "brands": [
+        "Brabix",
+        "Jardin"
+      ],
+      "concepts": [
+        "economy",
+        "daily_supply"
+      ]
+    }
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-03-25T19:53:50.400Z",
+  "scenarioCount": 19,
+  "summary": {
+    "baseline": {
+      "mode": "baseline",
+      "ndcgAt10": 0.8114,
+      "mrr": 0.9737,
+      "precisionAt5": 0.8105,
+      "recallAt10": 0.9263,
+      "hitRateAt5": 1,
+      "simulatedCtr": 1.6023
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "ndcgAt10": 0.8253,
+      "mrr": 0.9737,
+      "precisionAt5": 0.8526,
+      "recallAt10": 0.9263,
+      "hitRateAt5": 1,
+      "simulatedCtr": 1.6605
+    },
+    "personalized": {
+      "mode": "personalized",
+      "ndcgAt10": 0.8616,
+      "mrr": 0.9561,
+      "precisionAt5": 0.8632,
+      "recallAt10": 0.9263,
+      "hitRateAt5": 0.9474,
+      "simulatedCtr": 1.7813
+    }
+  },
+  "comparison": {
+    "hybridVsBaseline": {
+      "ndcgDelta": 0.0139,
+      "ctrDelta": 0.0582
+    },
+    "personalizedVsBaseline": {
+      "ndcgDelta": 0.0502,
+      "ctrDelta": 0.179
+    }
+  }
+}

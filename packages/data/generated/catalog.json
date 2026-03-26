@@ -1,0 +1,6965 @@
+[
+  {
+    "id": "product-0001",
+    "sku": "TH-LAP-0001",
+    "title": "Ноутбук Lenovo Aero 14",
+    "description": "Ноутбуки Lenovo мобильный ультрабук. Легкий алюминиевый корпус и тихая система охлаждения. Подходит для выездных сотрудников и проектных команд. Стабильно держит рабочий день без подзарядки. Диагональ: 13.3\", ОЗУ: 32 ГБ, SSD: 512 ГБ, Вес: 1.24 кг, Автономность: 16 ч, Процессор: AMD Ryzen 7.",
+    "category": "laptops",
+    "subcategory": "Мобильный ультрабук",
+    "brand": "Lenovo",
+    "vendor": "B2B Digital Hub",
+    "price": 82466,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 76,
+    "tags": [
+      "тонкий",
+      "легкий",
+      "командировки",
+      "выездная команда",
+      "ноутбуки",
+      "мобильный ультрабук"
+    ],
+    "attributes": {
+      "Диагональ": "13.3\"",
+      "ОЗУ": "32 ГБ",
+      "SSD": "512 ГБ",
+      "Вес": "1.24 кг",
+      "Автономность": "16 ч",
+      "Процессор": "AMD Ryzen 7"
+    },
+    "attributeKeywords": [
+      "13.3",
+      "32",
+      "гб",
+      "512",
+      "гб",
+      "1.24",
+      "кг",
+      "16",
+      "amd",
+      "ryzen"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 1.1
+      },
+      {
+        "key": "mobile_work",
+        "weight": 1.25
+      },
+      {
+        "key": "long_battery",
+        "weight": 0.9
+      }
+    ],
+    "imageHint": "Slim magnesium laptop on brushed steel table"
+  },
+  {
+    "id": "product-0002",
+    "sku": "TH-LAP-0002",
+    "title": "Ноутбук Lenovo Core 15",
+    "description": "Ноутбуки Lenovo бизнес-ноутбук. Баланс цены, надежности и удобства для массового обновления парка. Комфортная клавиатура и набор портов для офисной периферии. Оптимален для документов, видеозвонков и типовых бизнес-сценариев. Диагональ: 14\", ОЗУ: 16 ГБ, SSD: 512 ГБ, Вес: 1.52 кг, Автономность: 12 ч, Процессор: Intel Core i5.",
+    "category": "laptops",
+    "subcategory": "Бизнес-ноутбук",
+    "brand": "Lenovo",
+    "vendor": "B2B Digital Hub",
+    "price": 73579,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.7,
+    "popularity": 71,
+    "tags": [
+      "офис",
+      "закупка для сотрудников",
+      "документы",
+      "таблицы",
+      "ноутбуки",
+      "бизнес-ноутбук"
+    ],
+    "attributes": {
+      "Диагональ": "14\"",
+      "ОЗУ": "16 ГБ",
+      "SSD": "512 ГБ",
+      "Вес": "1.52 кг",
+      "Автономность": "12 ч",
+      "Процессор": "Intel Core i5"
+    },
+    "attributeKeywords": [
+      "14",
+      "16",
+      "гб",
+      "512",
+      "гб",
+      "1.52",
+      "кг",
+      "12",
+      "intel",
+      "core",
+      "i5"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 1.3
+      },
+      {
+        "key": "economy",
+        "weight": 0.3
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.25
+      },
+      {
+        "key": "mobile_work",
+        "weight": 0.25
+      }
+    ],
+    "imageHint": "Business laptop with spreadsheet on minimal desk"
+  },
+  {
+    "id": "product-0003",
+    "sku": "TH-LAP-0003",
+    "title": "Ноутбук Lenovo Code WS",
+    "description": "Ноутбуки Lenovo рабочая станция. Запас производительности под IDE, аналитические модели и виртуальные машины. Тянет тяжелые презентации, многовкладочный браузер и developer workflow. Надежная корпоративная конфигурация для ведущих специалистов. Диагональ: 16\", ОЗУ: 64 ГБ, SSD: 2 ТБ, Вес: 2.05 кг, Автономность: 9 ч, Процессор: Intel Core i9.",
+    "category": "laptops",
+    "subcategory": "Рабочая станция",
+    "brand": "Lenovo",
+    "vendor": "ТехноПоставка",
+    "price": 120443,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.9,
+    "popularity": 80,
+    "tags": [
+      "разработка",
+      "виртуализация",
+      "аналитика",
+      "сложные задачи",
+      "ноутбуки",
+      "рабочая станция"
+    ],
+    "attributes": {
+      "Диагональ": "16\"",
+      "ОЗУ": "64 ГБ",
+      "SSD": "2 ТБ",
+      "Вес": "2.05 кг",
+      "Автономность": "9 ч",
+      "Процессор": "Intel Core i9"
+    },
+    "attributeKeywords": [
+      "16",
+      "64",
+      "гб",
+      "тб",
+      "2.05",
+      "кг",
+      "intel",
+      "core",
+      "i9"
+    ],
+    "concepts": [
+      {
+        "key": "developer_work",
+        "weight": 1
+      },
+      {
+        "key": "office_work",
+        "weight": 0.7
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.3
+      },
+      {
+        "key": "mobile_work",
+        "weight": 0.25
+      }
+    ],
+    "imageHint": "High-performance laptop with terminal and diagrams"
+  },
+  {
+    "id": "product-0004",
+    "sku": "TH-LAP-0004",
+    "title": "Ноутбук ASUS Sprint 14",
+    "description": "Ноутбуки ASUS мобильный ультрабук. Легкий алюминиевый корпус и тихая система охлаждения. Подходит для выездных сотрудников и проектных команд. Стабильно держит рабочий день без подзарядки. Диагональ: 13.3\", ОЗУ: 16 ГБ, SSD: 1 ТБ, Вес: 1.12 кг, Автономность: 18 ч, Процессор: AMD Ryzen 7.",
+    "category": "laptops",
+    "subcategory": "Мобильный ультрабук",
+    "brand": "ASUS",
+    "vendor": "Северный Дистрибьютор",
+    "price": 86486,
+    "unit": "шт.",
+    "deliveryDays": 13,
+    "stockStatus": "preorder",
+    "rating": 4,
+    "popularity": 84,
+    "tags": [
+      "тонкий",
+      "легкий",
+      "командировки",
+      "выездная команда",
+      "ноутбуки",
+      "мобильный ультрабук"
+    ],
+    "attributes": {
+      "Диагональ": "13.3\"",
+      "ОЗУ": "16 ГБ",
+      "SSD": "1 ТБ",
+      "Вес": "1.12 кг",
+      "Автономность": "18 ч",
+      "Процессор": "AMD Ryzen 7"
+    },
+    "attributeKeywords": [
+      "13.3",
+      "16",
+      "гб",
+      "тб",
+      "1.12",
+      "кг",
+      "18",
+      "amd",
+      "ryzen"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 0.8
+      },
+      {
+        "key": "mobile_work",
+        "weight": 1.35
+      },
+      {
+        "key": "long_battery",
+        "weight": 0.9
+      },
+      {
+        "key": "developer_work",
+        "weight": 0.2
+      }
+    ],
+    "imageHint": "Slim magnesium laptop on brushed steel table"
+  },
+  {
+    "id": "product-0005",
+    "sku": "TH-LAP-0005",
+    "title": "Ноутбук ASUS Work Pro",
+    "description": "Ноутбуки ASUS бизнес-ноутбук. Баланс цены, надежности и удобства для массового обновления парка. Комфортная клавиатура и набор портов для офисной периферии. Оптимален для документов, видеозвонков и типовых бизнес-сценариев. Диагональ: 14\", ОЗУ: 16 ГБ, SSD: 512 ГБ, Вес: 1.52 кг, Автономность: 12 ч, Процессор: AMD Ryzen 5.",
+    "category": "laptops",
+    "subcategory": "Бизнес-ноутбук",
+    "brand": "ASUS",
+    "vendor": "Северный Дистрибьютор",
+    "price": 76859,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.4,
+    "popularity": 79,
+    "tags": [
+      "офис",
+      "закупка для сотрудников",
+      "документы",
+      "таблицы",
+      "ноутбуки",
+      "бизнес-ноутбук"
+    ],
+    "attributes": {
+      "Диагональ": "14\"",
+      "ОЗУ": "16 ГБ",
+      "SSD": "512 ГБ",
+      "Вес": "1.52 кг",
+      "Автономность": "12 ч",
+      "Процессор": "AMD Ryzen 5"
+    },
+    "attributeKeywords": [
+      "14",
+      "16",
+      "гб",
+      "512",
+      "гб",
+      "1.52",
+      "кг",
+      "12",
+      "amd",
+      "ryzen"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 1
+      },
+      {
+        "key": "economy",
+        "weight": 0.3
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.25
+      },
+      {
+        "key": "mobile_work",
+        "weight": 0.35
+      },
+      {
+        "key": "developer_work",
+        "weight": 0.2
+      }
+    ],
+    "imageHint": "Business laptop with spreadsheet on minimal desk"
+  },
+  {
+    "id": "product-0006",
+    "sku": "TH-LAP-0006",
+    "title": "Ноутбук ASUS Matrix WS",
+    "description": "Ноутбуки ASUS рабочая станция. Запас производительности под IDE, аналитические модели и виртуальные машины. Тянет тяжелые презентации, многовкладочный браузер и developer workflow. Надежная корпоративная конфигурация для ведущих специалистов. Диагональ: 15.6\", ОЗУ: 32 ГБ, SSD: 2 ТБ, Вес: 2.05 кг, Автономность: 9 ч, Процессор: AMD Ryzen 9.",
+    "category": "laptops",
+    "subcategory": "Рабочая станция",
+    "brand": "ASUS",
+    "vendor": "B2B Digital Hub",
+    "price": 137752,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.8,
+    "popularity": 58,
+    "tags": [
+      "разработка",
+      "виртуализация",
+      "аналитика",
+      "сложные задачи",
+      "ноутбуки",
+      "рабочая станция"
+    ],
+    "attributes": {
+      "Диагональ": "15.6\"",
+      "ОЗУ": "32 ГБ",
+      "SSD": "2 ТБ",
+      "Вес": "2.05 кг",
+      "Автономность": "9 ч",
+      "Процессор": "AMD Ryzen 9"
+    },
+    "attributeKeywords": [
+      "15.6",
+      "32",
+      "гб",
+      "тб",
+      "2.05",
+      "кг",
+      "amd",
+      "ryzen"
+    ],
+    "concepts": [
+      {
+        "key": "developer_work",
+        "weight": 1.2
+      },
+      {
+        "key": "office_work",
+        "weight": 0.4
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.3
+      },
+      {
+        "key": "mobile_work",
+        "weight": 0.35
+      }
+    ],
+    "imageHint": "High-performance laptop with terminal and diagrams"
+  },
+  {
+    "id": "product-0007",
+    "sku": "TH-LAP-0007",
+    "title": "Ноутбук HP Move Slim",
+    "description": "Ноутбуки HP мобильный ультрабук. Легкий алюминиевый корпус и тихая система охлаждения. Подходит для выездных сотрудников и проектных команд. Стабильно держит рабочий день без подзарядки. Диагональ: 14\", ОЗУ: 16 ГБ, SSD: 1 ТБ, Вес: 1.24 кг, Автономность: 14 ч, Процессор: Intel Core Ultra 5.",
+    "category": "laptops",
+    "subcategory": "Мобильный ультрабук",
+    "brand": "HP",
+    "vendor": "Северный Дистрибьютор",
+    "price": 72571,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 79,
+    "tags": [
+      "тонкий",
+      "легкий",
+      "командировки",
+      "выездная команда",
+      "ноутбуки",
+      "мобильный ультрабук"
+    ],
+    "attributes": {
+      "Диагональ": "14\"",
+      "ОЗУ": "16 ГБ",
+      "SSD": "1 ТБ",
+      "Вес": "1.24 кг",
+      "Автономность": "14 ч",
+      "Процессор": "Intel Core Ultra 5"
+    },
+    "attributeKeywords": [
+      "14",
+      "16",
+      "гб",
+      "тб",
+      "1.24",
+      "кг",
+      "14",
+      "intel",
+      "core",
+      "ultra"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 1.05
+      },
+      {
+        "key": "mobile_work",
+        "weight": 1
+      },
+      {
+        "key": "long_battery",
+        "weight": 0.9
+      },
+      {
+        "key": "economy",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Slim magnesium laptop on brushed steel table"
+  },
+  {
+    "id": "product-0008",
+    "sku": "TH-LAP-0008",
+    "title": "Ноутбук HP ProDesk 15",
+    "description": "Ноутбуки HP бизнес-ноутбук. Баланс цены, надежности и удобства для массового обновления парка. Комфортная клавиатура и набор портов для офисной периферии. Оптимален для документов, видеозвонков и типовых бизнес-сценариев. Диагональ: 14\", ОЗУ: 8 ГБ, SSD: 256 ГБ, Вес: 1.52 кг, Автономность: 14 ч, Процессор: AMD Ryzen 5.",
+    "category": "laptops",
+    "subcategory": "Бизнес-ноутбук",
+    "brand": "HP",
+    "vendor": "Северный Дистрибьютор",
+    "price": 73390,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 45,
+    "tags": [
+      "офис",
+      "закупка для сотрудников",
+      "документы",
+      "таблицы",
+      "ноутбуки",
+      "бизнес-ноутбук"
+    ],
+    "attributes": {
+      "Диагональ": "14\"",
+      "ОЗУ": "8 ГБ",
+      "SSD": "256 ГБ",
+      "Вес": "1.52 кг",
+      "Автономность": "14 ч",
+      "Процессор": "AMD Ryzen 5"
+    },
+    "attributeKeywords": [
+      "14",
+      "гб",
+      "256",
+      "гб",
+      "1.52",
+      "кг",
+      "14",
+      "amd",
+      "ryzen"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 1.25
+      },
+      {
+        "key": "economy",
+        "weight": 0.42
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.25
+      }
+    ],
+    "imageHint": "Business laptop with spreadsheet on minimal desk"
+  },
+  {
+    "id": "product-0009",
+    "sku": "TH-LAP-0009",
+    "title": "Ноутбук HP Forge 16",
+    "description": "Ноутбуки HP рабочая станция. Запас производительности под IDE, аналитические модели и виртуальные машины. Тянет тяжелые презентации, многовкладочный браузер и developer workflow. Надежная корпоративная конфигурация для ведущих специалистов. Диагональ: 15.6\", ОЗУ: 32 ГБ, SSD: 2 ТБ, Вес: 2.05 кг, Автономность: 11 ч, Процессор: Intel Core i9.",
+    "category": "laptops",
+    "subcategory": "Рабочая станция",
+    "brand": "HP",
+    "vendor": "B2B Digital Hub",
+    "price": 123095,
+    "unit": "шт.",
+    "deliveryDays": 4,
+    "stockStatus": "limited",
+    "rating": 4.3,
+    "popularity": 46,
+    "tags": [
+      "разработка",
+      "виртуализация",
+      "аналитика",
+      "сложные задачи",
+      "ноутбуки",
+      "рабочая станция"
+    ],
+    "attributes": {
+      "Диагональ": "15.6\"",
+      "ОЗУ": "32 ГБ",
+      "SSD": "2 ТБ",
+      "Вес": "2.05 кг",
+      "Автономность": "11 ч",
+      "Процессор": "Intel Core i9"
+    },
+    "attributeKeywords": [
+      "15.6",
+      "32",
+      "гб",
+      "тб",
+      "2.05",
+      "кг",
+      "11",
+      "intel",
+      "core",
+      "i9"
+    ],
+    "concepts": [
+      {
+        "key": "developer_work",
+        "weight": 1
+      },
+      {
+        "key": "office_work",
+        "weight": 0.65
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.3
+      },
+      {
+        "key": "economy",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "High-performance laptop with terminal and diagrams"
+  },
+  {
+    "id": "product-0010",
+    "sku": "TH-LAP-0010",
+    "title": "Ноутбук Dell Travel 14",
+    "description": "Ноутбуки Dell мобильный ультрабук. Легкий алюминиевый корпус и тихая система охлаждения. Подходит для выездных сотрудников и проектных команд. Стабильно держит рабочий день без подзарядки. Диагональ: 13.3\", ОЗУ: 32 ГБ, SSD: 512 ГБ, Вес: 1.12 кг, Автономность: 18 ч, Процессор: AMD Ryzen 7.",
+    "category": "laptops",
+    "subcategory": "Мобильный ультрабук",
+    "brand": "Dell",
+    "vendor": "B2B Digital Hub",
+    "price": 98299,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.7,
+    "popularity": 69,
+    "tags": [
+      "тонкий",
+      "легкий",
+      "командировки",
+      "выездная команда",
+      "ноутбуки",
+      "мобильный ультрабук"
+    ],
+    "attributes": {
+      "Диагональ": "13.3\"",
+      "ОЗУ": "32 ГБ",
+      "SSD": "512 ГБ",
+      "Вес": "1.12 кг",
+      "Автономность": "18 ч",
+      "Процессор": "AMD Ryzen 7"
+    },
+    "attributeKeywords": [
+      "13.3",
+      "32",
+      "гб",
+      "512",
+      "гб",
+      "1.12",
+      "кг",
+      "18",
+      "amd",
+      "ryzen"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 0.8
+      },
+      {
+        "key": "mobile_work",
+        "weight": 1
+      },
+      {
+        "key": "long_battery",
+        "weight": 0.9
+      },
+      {
+        "key": "developer_work",
+        "weight": 0.3
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Slim magnesium laptop on brushed steel table"
+  },
+  {
+    "id": "product-0011",
+    "sku": "TH-LAP-0011",
+    "title": "Ноутбук Dell Core 15",
+    "description": "Ноутбуки Dell бизнес-ноутбук. Баланс цены, надежности и удобства для массового обновления парка. Комфортная клавиатура и набор портов для офисной периферии. Оптимален для документов, видеозвонков и типовых бизнес-сценариев. Диагональ: 15.6\", ОЗУ: 8 ГБ, SSD: 512 ГБ, Вес: 1.64 кг, Автономность: 14 ч, Процессор: AMD Ryzen 5.",
+    "category": "laptops",
+    "subcategory": "Бизнес-ноутбук",
+    "brand": "Dell",
+    "vendor": "B2B Digital Hub",
+    "price": 78241,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 76,
+    "tags": [
+      "офис",
+      "закупка для сотрудников",
+      "документы",
+      "таблицы",
+      "ноутбуки",
+      "бизнес-ноутбук"
+    ],
+    "attributes": {
+      "Диагональ": "15.6\"",
+      "ОЗУ": "8 ГБ",
+      "SSD": "512 ГБ",
+      "Вес": "1.64 кг",
+      "Автономность": "14 ч",
+      "Процессор": "AMD Ryzen 5"
+    },
+    "attributeKeywords": [
+      "15.6",
+      "гб",
+      "512",
+      "гб",
+      "1.64",
+      "кг",
+      "14",
+      "amd",
+      "ryzen"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 1
+      },
+      {
+        "key": "economy",
+        "weight": 0.3
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.25
+      },
+      {
+        "key": "developer_work",
+        "weight": 0.3
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Business laptop with spreadsheet on minimal desk"
+  },
+  {
+    "id": "product-0012",
+    "sku": "TH-LAP-0012",
+    "title": "Ноутбук Dell Studio WS",
+    "description": "Ноутбуки Dell рабочая станция. Запас производительности под IDE, аналитические модели и виртуальные машины. Тянет тяжелые презентации, многовкладочный браузер и developer workflow. Надежная корпоративная конфигурация для ведущих специалистов. Диагональ: 16\", ОЗУ: 32 ГБ, SSD: 1 ТБ, Вес: 1.78 кг, Автономность: 9 ч, Процессор: AMD Ryzen 9.",
+    "category": "laptops",
+    "subcategory": "Рабочая станция",
+    "brand": "Dell",
+    "vendor": "B2B Digital Hub",
+    "price": 151724,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 63,
+    "tags": [
+      "разработка",
+      "виртуализация",
+      "аналитика",
+      "сложные задачи",
+      "ноутбуки",
+      "рабочая станция"
+    ],
+    "attributes": {
+      "Диагональ": "16\"",
+      "ОЗУ": "32 ГБ",
+      "SSD": "1 ТБ",
+      "Вес": "1.78 кг",
+      "Автономность": "9 ч",
+      "Процессор": "AMD Ryzen 9"
+    },
+    "attributeKeywords": [
+      "16",
+      "32",
+      "гб",
+      "тб",
+      "1.78",
+      "кг",
+      "amd",
+      "ryzen"
+    ],
+    "concepts": [
+      {
+        "key": "developer_work",
+        "weight": 1.3
+      },
+      {
+        "key": "office_work",
+        "weight": 0.4
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.42
+      }
+    ],
+    "imageHint": "High-performance laptop with terminal and diagrams"
+  },
+  {
+    "id": "product-0013",
+    "sku": "TH-LAP-0013",
+    "title": "Ноутбук Acer Aero 14",
+    "description": "Ноутбуки Acer мобильный ультрабук. Легкий алюминиевый корпус и тихая система охлаждения. Подходит для выездных сотрудников и проектных команд. Стабильно держит рабочий день без подзарядки. Диагональ: 13.3\", ОЗУ: 16 ГБ, SSD: 1 ТБ, Вес: 1.12 кг, Автономность: 16 ч, Процессор: Intel Core Ultra 5.",
+    "category": "laptops",
+    "subcategory": "Мобильный ультрабук",
+    "brand": "Acer",
+    "vendor": "B2B Digital Hub",
+    "price": 79094,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.2,
+    "popularity": 72,
+    "tags": [
+      "тонкий",
+      "легкий",
+      "командировки",
+      "выездная команда",
+      "ноутбуки",
+      "мобильный ультрабук"
+    ],
+    "attributes": {
+      "Диагональ": "13.3\"",
+      "ОЗУ": "16 ГБ",
+      "SSD": "1 ТБ",
+      "Вес": "1.12 кг",
+      "Автономность": "16 ч",
+      "Процессор": "Intel Core Ultra 5"
+    },
+    "attributeKeywords": [
+      "13.3",
+      "16",
+      "гб",
+      "тб",
+      "1.12",
+      "кг",
+      "16",
+      "intel",
+      "core",
+      "ultra"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 0.96
+      },
+      {
+        "key": "mobile_work",
+        "weight": 1
+      },
+      {
+        "key": "long_battery",
+        "weight": 0.9
+      },
+      {
+        "key": "economy",
+        "weight": 0.28
+      }
+    ],
+    "imageHint": "Slim magnesium laptop on brushed steel table"
+  },
+  {
+    "id": "product-0014",
+    "sku": "TH-LAP-0014",
+    "title": "Ноутбук Acer Focus Business",
+    "description": "Ноутбуки Acer бизнес-ноутбук. Баланс цены, надежности и удобства для массового обновления парка. Комфортная клавиатура и набор портов для офисной периферии. Оптимален для документов, видеозвонков и типовых бизнес-сценариев. Диагональ: 15.6\", ОЗУ: 16 ГБ, SSD: 512 ГБ, Вес: 1.52 кг, Автономность: 10 ч, Процессор: AMD Ryzen 5.",
+    "category": "laptops",
+    "subcategory": "Бизнес-ноутбук",
+    "brand": "Acer",
+    "vendor": "Северный Дистрибьютор",
+    "price": 70279,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.2,
+    "popularity": 89,
+    "tags": [
+      "офис",
+      "закупка для сотрудников",
+      "документы",
+      "таблицы",
+      "ноутбуки",
+      "бизнес-ноутбук"
+    ],
+    "attributes": {
+      "Диагональ": "15.6\"",
+      "ОЗУ": "16 ГБ",
+      "SSD": "512 ГБ",
+      "Вес": "1.52 кг",
+      "Автономность": "10 ч",
+      "Процессор": "AMD Ryzen 5"
+    },
+    "attributeKeywords": [
+      "15.6",
+      "16",
+      "гб",
+      "512",
+      "гб",
+      "1.52",
+      "кг",
+      "10",
+      "amd",
+      "ryzen"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 1.16
+      },
+      {
+        "key": "economy",
+        "weight": 0.58
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.25
+      }
+    ],
+    "imageHint": "Business laptop with spreadsheet on minimal desk"
+  },
+  {
+    "id": "product-0015",
+    "sku": "TH-LAP-0015",
+    "title": "Ноутбук Acer Forge 16",
+    "description": "Ноутбуки Acer рабочая станция. Запас производительности под IDE, аналитические модели и виртуальные машины. Тянет тяжелые презентации, многовкладочный браузер и developer workflow. Надежная корпоративная конфигурация для ведущих специалистов. Диагональ: 15.6\", ОЗУ: 32 ГБ, SSD: 2 ТБ, Вес: 2.05 кг, Автономность: 11 ч, Процессор: Intel Core i9.",
+    "category": "laptops",
+    "subcategory": "Рабочая станция",
+    "brand": "Acer",
+    "vendor": "Северный Дистрибьютор",
+    "price": 114063,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "limited",
+    "rating": 4.7,
+    "popularity": 78,
+    "tags": [
+      "разработка",
+      "виртуализация",
+      "аналитика",
+      "сложные задачи",
+      "ноутбуки",
+      "рабочая станция"
+    ],
+    "attributes": {
+      "Диагональ": "15.6\"",
+      "ОЗУ": "32 ГБ",
+      "SSD": "2 ТБ",
+      "Вес": "2.05 кг",
+      "Автономность": "11 ч",
+      "Процессор": "Intel Core i9"
+    },
+    "attributeKeywords": [
+      "15.6",
+      "32",
+      "гб",
+      "тб",
+      "2.05",
+      "кг",
+      "11",
+      "intel",
+      "core",
+      "i9"
+    ],
+    "concepts": [
+      {
+        "key": "developer_work",
+        "weight": 1
+      },
+      {
+        "key": "office_work",
+        "weight": 0.56
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.3
+      },
+      {
+        "key": "economy",
+        "weight": 0.28
+      }
+    ],
+    "imageHint": "High-performance laptop with terminal and diagrams"
+  },
+  {
+    "id": "product-0016",
+    "sku": "TH-PRI-0016",
+    "title": "МФУ Kyocera Box Scan",
+    "description": "МФУ и принтеры Kyocera компактное мфу. Уверенно справляется с типовым офисным документооборотом. Сканирование в папку и базовое сетевое администрирование. Хороший вариант для кабинета, филиала или back-office зоны. Скорость: 32 стр/мин, Цветность: моно, Дуплекс: авто, Подключение: Wi-Fi / LAN, Лоток: 300 листов.",
+    "category": "printers",
+    "subcategory": "Компактное МФУ",
+    "brand": "Kyocera",
+    "vendor": "Северный Дистрибьютор",
+    "price": 33101,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.1,
+    "popularity": 78,
+    "tags": [
+      "малый офис",
+      "сканирование",
+      "копирование",
+      "сетевое",
+      "мфу и принтеры",
+      "компактное мфу"
+    ],
+    "attributes": {
+      "Скорость": "32 стр/мин",
+      "Цветность": "моно",
+      "Дуплекс": "авто",
+      "Подключение": "Wi-Fi / LAN",
+      "Лоток": "300 листов"
+    },
+    "attributeKeywords": [
+      "32",
+      "стр",
+      "мин",
+      "моно",
+      "авто",
+      "wi-fi",
+      "lan",
+      "300",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 0.7
+      },
+      {
+        "key": "mono_print",
+        "weight": 0.7
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.45
+      },
+      {
+        "key": "economy",
+        "weight": 0.57
+      },
+      {
+        "key": "high_volume",
+        "weight": 0.3
+      }
+    ],
+    "imageHint": "Compact office multifunction printer on dark cabinet"
+  },
+  {
+    "id": "product-0017",
+    "sku": "TH-PRI-0017",
+    "title": "МФУ Kyocera Volume Duplex",
+    "description": "МФУ и принтеры Kyocera высоконагруженное лазерное мфу. Рассчитано на интенсивную печать в общем отделе и архивном блоке. Высокий ресурс расходников и стабильная работа в пиковые часы. Подходит для бухгалтерии, документооборота и сервисных центров. Скорость: 52 стр/мин, Цветность: моно, Дуплекс: авто, Подключение: LAN / Wi-Fi, Лоток: 1200 листов.",
+    "category": "printers",
+    "subcategory": "Высоконагруженное лазерное МФУ",
+    "brand": "Kyocera",
+    "vendor": "B2B Digital Hub",
+    "price": 96538,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.4,
+    "popularity": 86,
+    "tags": [
+      "большой поток",
+      "серверная печать",
+      "документооборот",
+      "дуплекс",
+      "мфу и принтеры",
+      "высоконагруженное лазерное мфу"
+    ],
+    "attributes": {
+      "Скорость": "52 стр/мин",
+      "Цветность": "моно",
+      "Дуплекс": "авто",
+      "Подключение": "LAN / Wi-Fi",
+      "Лоток": "1200 листов"
+    },
+    "attributeKeywords": [
+      "52",
+      "стр",
+      "мин",
+      "моно",
+      "авто",
+      "lan",
+      "wi-fi",
+      "1200",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "laser_print",
+        "weight": 1
+      },
+      {
+        "key": "high_volume",
+        "weight": 1.3
+      },
+      {
+        "key": "mono_print",
+        "weight": 0.85
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.75
+      },
+      {
+        "key": "economy",
+        "weight": 0.22
+      }
+    ],
+    "imageHint": "Large enterprise laser printer in copy room"
+  },
+  {
+    "id": "product-0018",
+    "sku": "TH-PRI-0018",
+    "title": "МФУ Kyocera Vista Color",
+    "description": "МФУ и принтеры Kyocera цветное лазерное мфу. Печатает клиентские материалы, презентации и цветные отчеты без очередей. Удобный баланс между качеством цветной печати и стоимостью владения. Подходит для переговорных, маркетинга и представительских зон. Скорость: 35 стр/мин, Цветность: цветной, Дуплекс: авто, Подключение: LAN / Wi-Fi, Лоток: 500 листов.",
+    "category": "printers",
+    "subcategory": "Цветное лазерное МФУ",
+    "brand": "Kyocera",
+    "vendor": "Print Office Trade",
+    "price": 66617,
+    "unit": "шт.",
+    "deliveryDays": 13,
+    "stockStatus": "preorder",
+    "rating": 4.7,
+    "popularity": 76,
+    "tags": [
+      "маркетинг",
+      "презентации",
+      "цветная печать",
+      "сканирование",
+      "мфу и принтеры",
+      "цветное лазерное мфу"
+    ],
+    "attributes": {
+      "Скорость": "35 стр/мин",
+      "Цветность": "цветной",
+      "Дуплекс": "авто",
+      "Подключение": "LAN / Wi-Fi",
+      "Лоток": "500 листов"
+    },
+    "attributeKeywords": [
+      "35",
+      "стр",
+      "мин",
+      "цветной",
+      "авто",
+      "lan",
+      "wi-fi",
+      "500",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "laser_print",
+        "weight": 0.9
+      },
+      {
+        "key": "color_print",
+        "weight": 1
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.6
+      },
+      {
+        "key": "presentation",
+        "weight": 0.55
+      },
+      {
+        "key": "high_volume",
+        "weight": 0.3
+      },
+      {
+        "key": "economy",
+        "weight": 0.22
+      }
+    ],
+    "imageHint": "Color office printer with marketing collateral"
+  },
+  {
+    "id": "product-0019",
+    "sku": "TH-PRI-0019",
+    "title": "МФУ Xerox Desk Scan",
+    "description": "МФУ и принтеры Xerox компактное мфу. Уверенно справляется с типовым офисным документооборотом. Сканирование в папку и базовое сетевое администрирование. Хороший вариант для кабинета, филиала или back-office зоны. Скорость: 28 стр/мин, Цветность: моно, Дуплекс: авто, Подключение: Wi-Fi / LAN, Лоток: 250 листов.",
+    "category": "printers",
+    "subcategory": "Компактное МФУ",
+    "brand": "Xerox",
+    "vendor": "Print Office Trade",
+    "price": 33570,
+    "unit": "шт.",
+    "deliveryDays": 11,
+    "stockStatus": "preorder",
+    "rating": 4.4,
+    "popularity": 66,
+    "tags": [
+      "малый офис",
+      "сканирование",
+      "копирование",
+      "сетевое",
+      "мфу и принтеры",
+      "компактное мфу"
+    ],
+    "attributes": {
+      "Скорость": "28 стр/мин",
+      "Цветность": "моно",
+      "Дуплекс": "авто",
+      "Подключение": "Wi-Fi / LAN",
+      "Лоток": "250 листов"
+    },
+    "attributeKeywords": [
+      "28",
+      "стр",
+      "мин",
+      "моно",
+      "авто",
+      "wi-fi",
+      "lan",
+      "250",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 0.7
+      },
+      {
+        "key": "mono_print",
+        "weight": 0.7
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.45
+      },
+      {
+        "key": "economy",
+        "weight": 0.35
+      },
+      {
+        "key": "high_volume",
+        "weight": 0.25
+      },
+      {
+        "key": "color_print",
+        "weight": 0.14
+      }
+    ],
+    "imageHint": "Compact office multifunction printer on dark cabinet"
+  },
+  {
+    "id": "product-0020",
+    "sku": "TH-PRI-0020",
+    "title": "МФУ Xerox Fleet Enterprise",
+    "description": "МФУ и принтеры Xerox высоконагруженное лазерное мфу. Рассчитано на интенсивную печать в общем отделе и архивном блоке. Высокий ресурс расходников и стабильная работа в пиковые часы. Подходит для бухгалтерии, документооборота и сервисных центров. Скорость: 60 стр/мин, Цветность: моно, Дуплекс: авто, Подключение: LAN / USB, Лоток: 850 листов.",
+    "category": "printers",
+    "subcategory": "Высоконагруженное лазерное МФУ",
+    "brand": "Xerox",
+    "vendor": "Северный Дистрибьютор",
+    "price": 88748,
+    "unit": "шт.",
+    "deliveryDays": 4,
+    "stockStatus": "limited",
+    "rating": 4.4,
+    "popularity": 74,
+    "tags": [
+      "большой поток",
+      "серверная печать",
+      "документооборот",
+      "дуплекс",
+      "мфу и принтеры",
+      "высоконагруженное лазерное мфу"
+    ],
+    "attributes": {
+      "Скорость": "60 стр/мин",
+      "Цветность": "моно",
+      "Дуплекс": "авто",
+      "Подключение": "LAN / USB",
+      "Лоток": "850 листов"
+    },
+    "attributeKeywords": [
+      "60",
+      "стр",
+      "мин",
+      "моно",
+      "авто",
+      "lan",
+      "usb",
+      "850",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "laser_print",
+        "weight": 1
+      },
+      {
+        "key": "high_volume",
+        "weight": 1.25
+      },
+      {
+        "key": "mono_print",
+        "weight": 0.85
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.75
+      },
+      {
+        "key": "color_print",
+        "weight": 0.14
+      }
+    ],
+    "imageHint": "Large enterprise laser printer in copy room"
+  },
+  {
+    "id": "product-0021",
+    "sku": "TH-PRI-0021",
+    "title": "МФУ Xerox Color Color",
+    "description": "МФУ и принтеры Xerox цветное лазерное мфу. Печатает клиентские материалы, презентации и цветные отчеты без очередей. Удобный баланс между качеством цветной печати и стоимостью владения. Подходит для переговорных, маркетинга и представительских зон. Скорость: 26 стр/мин, Цветность: цветной, Дуплекс: авто, Подключение: LAN / Wi-Fi, Лоток: 500 листов.",
+    "category": "printers",
+    "subcategory": "Цветное лазерное МФУ",
+    "brand": "Xerox",
+    "vendor": "Северный Дистрибьютор",
+    "price": 76063,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 56,
+    "tags": [
+      "маркетинг",
+      "презентации",
+      "цветная печать",
+      "сканирование",
+      "мфу и принтеры",
+      "цветное лазерное мфу"
+    ],
+    "attributes": {
+      "Скорость": "26 стр/мин",
+      "Цветность": "цветной",
+      "Дуплекс": "авто",
+      "Подключение": "LAN / Wi-Fi",
+      "Лоток": "500 листов"
+    },
+    "attributeKeywords": [
+      "26",
+      "стр",
+      "мин",
+      "цветной",
+      "авто",
+      "lan",
+      "wi-fi",
+      "500",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "laser_print",
+        "weight": 0.9
+      },
+      {
+        "key": "color_print",
+        "weight": 1.14
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.6
+      },
+      {
+        "key": "presentation",
+        "weight": 0.55
+      },
+      {
+        "key": "high_volume",
+        "weight": 0.25
+      }
+    ],
+    "imageHint": "Color office printer with marketing collateral"
+  },
+  {
+    "id": "product-0022",
+    "sku": "TH-PRI-0022",
+    "title": "МФУ Canon Flow Scan",
+    "description": "МФУ и принтеры Canon компактное мфу. Уверенно справляется с типовым офисным документооборотом. Сканирование в папку и базовое сетевое администрирование. Хороший вариант для кабинета, филиала или back-office зоны. Скорость: 28 стр/мин, Цветность: моно, Дуплекс: авто, Подключение: USB / LAN, Лоток: 250 листов.",
+    "category": "printers",
+    "subcategory": "Компактное МФУ",
+    "brand": "Canon",
+    "vendor": "B2B Digital Hub",
+    "price": 31318,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.8,
+    "popularity": 84,
+    "tags": [
+      "малый офис",
+      "сканирование",
+      "копирование",
+      "сетевое",
+      "мфу и принтеры",
+      "компактное мфу"
+    ],
+    "attributes": {
+      "Скорость": "28 стр/мин",
+      "Цветность": "моно",
+      "Дуплекс": "авто",
+      "Подключение": "USB / LAN",
+      "Лоток": "250 листов"
+    },
+    "attributeKeywords": [
+      "28",
+      "стр",
+      "мин",
+      "моно",
+      "авто",
+      "usb",
+      "lan",
+      "250",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 0.82
+      },
+      {
+        "key": "mono_print",
+        "weight": 0.7
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.45
+      },
+      {
+        "key": "economy",
+        "weight": 0.35
+      },
+      {
+        "key": "color_print",
+        "weight": 0.22
+      }
+    ],
+    "imageHint": "Compact office multifunction printer on dark cabinet"
+  },
+  {
+    "id": "product-0023",
+    "sku": "TH-PRI-0023",
+    "title": "МФУ Canon Task Duplex",
+    "description": "МФУ и принтеры Canon высоконагруженное лазерное мфу. Рассчитано на интенсивную печать в общем отделе и архивном блоке. Высокий ресурс расходников и стабильная работа в пиковые часы. Подходит для бухгалтерии, документооборота и сервисных центров. Скорость: 60 стр/мин, Цветность: моно, Дуплекс: авто, Подключение: LAN / USB, Лоток: 850 листов.",
+    "category": "printers",
+    "subcategory": "Высоконагруженное лазерное МФУ",
+    "brand": "Canon",
+    "vendor": "B2B Digital Hub",
+    "price": 94969,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4,
+    "popularity": 57,
+    "tags": [
+      "большой поток",
+      "серверная печать",
+      "документооборот",
+      "дуплекс",
+      "мфу и принтеры",
+      "высоконагруженное лазерное мфу"
+    ],
+    "attributes": {
+      "Скорость": "60 стр/мин",
+      "Цветность": "моно",
+      "Дуплекс": "авто",
+      "Подключение": "LAN / USB",
+      "Лоток": "850 листов"
+    },
+    "attributeKeywords": [
+      "60",
+      "стр",
+      "мин",
+      "моно",
+      "авто",
+      "lan",
+      "usb",
+      "850",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "laser_print",
+        "weight": 1
+      },
+      {
+        "key": "high_volume",
+        "weight": 1
+      },
+      {
+        "key": "mono_print",
+        "weight": 0.85
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.75
+      },
+      {
+        "key": "color_print",
+        "weight": 0.22
+      },
+      {
+        "key": "office_work",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Large enterprise laser printer in copy room"
+  },
+  {
+    "id": "product-0024",
+    "sku": "TH-PRI-0024",
+    "title": "МФУ Canon Pixel Pro",
+    "description": "МФУ и принтеры Canon цветное лазерное мфу. Печатает клиентские материалы, презентации и цветные отчеты без очередей. Удобный баланс между качеством цветной печати и стоимостью владения. Подходит для переговорных, маркетинга и представительских зон. Скорость: 35 стр/мин, Цветность: цветной, Дуплекс: авто, Подключение: LAN / USB, Лоток: 500 листов.",
+    "category": "printers",
+    "subcategory": "Цветное лазерное МФУ",
+    "brand": "Canon",
+    "vendor": "Print Office Trade",
+    "price": 72201,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.8,
+    "popularity": 70,
+    "tags": [
+      "маркетинг",
+      "презентации",
+      "цветная печать",
+      "сканирование",
+      "мфу и принтеры",
+      "цветное лазерное мфу"
+    ],
+    "attributes": {
+      "Скорость": "35 стр/мин",
+      "Цветность": "цветной",
+      "Дуплекс": "авто",
+      "Подключение": "LAN / USB",
+      "Лоток": "500 листов"
+    },
+    "attributeKeywords": [
+      "35",
+      "стр",
+      "мин",
+      "цветной",
+      "авто",
+      "lan",
+      "usb",
+      "500",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "laser_print",
+        "weight": 0.9
+      },
+      {
+        "key": "color_print",
+        "weight": 1.22
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.6
+      },
+      {
+        "key": "presentation",
+        "weight": 0.55
+      },
+      {
+        "key": "office_work",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Color office printer with marketing collateral"
+  },
+  {
+    "id": "product-0025",
+    "sku": "TH-PRI-0025",
+    "title": "МФУ Pantum Desk Scan",
+    "description": "МФУ и принтеры Pantum компактное мфу. Уверенно справляется с типовым офисным документооборотом. Сканирование в папку и базовое сетевое администрирование. Хороший вариант для кабинета, филиала или back-office зоны. Скорость: 32 стр/мин, Цветность: моно, Дуплекс: авто, Подключение: USB / LAN, Лоток: 250 листов.",
+    "category": "printers",
+    "subcategory": "Компактное МФУ",
+    "brand": "Pantum",
+    "vendor": "B2B Digital Hub",
+    "price": 26632,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.5,
+    "popularity": 76,
+    "tags": [
+      "малый офис",
+      "сканирование",
+      "копирование",
+      "сетевое",
+      "мфу и принтеры",
+      "компактное мфу"
+    ],
+    "attributes": {
+      "Скорость": "32 стр/мин",
+      "Цветность": "моно",
+      "Дуплекс": "авто",
+      "Подключение": "USB / LAN",
+      "Лоток": "250 листов"
+    },
+    "attributeKeywords": [
+      "32",
+      "стр",
+      "мин",
+      "моно",
+      "авто",
+      "usb",
+      "lan",
+      "250",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 0.7
+      },
+      {
+        "key": "mono_print",
+        "weight": 0.92
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.45
+      },
+      {
+        "key": "economy",
+        "weight": 0.61
+      }
+    ],
+    "imageHint": "Compact office multifunction printer on dark cabinet"
+  },
+  {
+    "id": "product-0026",
+    "sku": "TH-PRI-0026",
+    "title": "МФУ Pantum Volume Enterprise",
+    "description": "МФУ и принтеры Pantum высоконагруженное лазерное мфу. Рассчитано на интенсивную печать в общем отделе и архивном блоке. Высокий ресурс расходников и стабильная работа в пиковые часы. Подходит для бухгалтерии, документооборота и сервисных центров. Скорость: 60 стр/мин, Цветность: моно, Дуплекс: авто, Подключение: LAN / USB, Лоток: 1200 листов.",
+    "category": "printers",
+    "subcategory": "Высоконагруженное лазерное МФУ",
+    "brand": "Pantum",
+    "vendor": "B2B Digital Hub",
+    "price": 71312,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.4,
+    "popularity": 72,
+    "tags": [
+      "большой поток",
+      "серверная печать",
+      "документооборот",
+      "дуплекс",
+      "мфу и принтеры",
+      "высоконагруженное лазерное мфу"
+    ],
+    "attributes": {
+      "Скорость": "60 стр/мин",
+      "Цветность": "моно",
+      "Дуплекс": "авто",
+      "Подключение": "LAN / USB",
+      "Лоток": "1200 листов"
+    },
+    "attributeKeywords": [
+      "60",
+      "стр",
+      "мин",
+      "моно",
+      "авто",
+      "lan",
+      "usb",
+      "1200",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "laser_print",
+        "weight": 1
+      },
+      {
+        "key": "high_volume",
+        "weight": 1
+      },
+      {
+        "key": "mono_print",
+        "weight": 1.07
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.75
+      },
+      {
+        "key": "economy",
+        "weight": 0.26
+      }
+    ],
+    "imageHint": "Large enterprise laser printer in copy room"
+  },
+  {
+    "id": "product-0027",
+    "sku": "TH-PRI-0027",
+    "title": "МФУ Pantum Color Color",
+    "description": "МФУ и принтеры Pantum цветное лазерное мфу. Печатает клиентские материалы, презентации и цветные отчеты без очередей. Удобный баланс между качеством цветной печати и стоимостью владения. Подходит для переговорных, маркетинга и представительских зон. Скорость: 35 стр/мин, Цветность: цветной, Дуплекс: авто, Подключение: LAN / USB, Лоток: 300 листов.",
+    "category": "printers",
+    "subcategory": "Цветное лазерное МФУ",
+    "brand": "Pantum",
+    "vendor": "Print Office Trade",
+    "price": 57711,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.5,
+    "popularity": 90,
+    "tags": [
+      "маркетинг",
+      "презентации",
+      "цветная печать",
+      "сканирование",
+      "мфу и принтеры",
+      "цветное лазерное мфу"
+    ],
+    "attributes": {
+      "Скорость": "35 стр/мин",
+      "Цветность": "цветной",
+      "Дуплекс": "авто",
+      "Подключение": "LAN / USB",
+      "Лоток": "300 листов"
+    },
+    "attributeKeywords": [
+      "35",
+      "стр",
+      "мин",
+      "цветной",
+      "авто",
+      "lan",
+      "usb",
+      "300",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "laser_print",
+        "weight": 0.9
+      },
+      {
+        "key": "color_print",
+        "weight": 1
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.6
+      },
+      {
+        "key": "presentation",
+        "weight": 0.55
+      },
+      {
+        "key": "economy",
+        "weight": 0.26
+      },
+      {
+        "key": "mono_print",
+        "weight": 0.22
+      }
+    ],
+    "imageHint": "Color office printer with marketing collateral"
+  },
+  {
+    "id": "product-0028",
+    "sku": "TH-PRI-0028",
+    "title": "МФУ Brother Core MFP",
+    "description": "МФУ и принтеры Brother компактное мфу. Уверенно справляется с типовым офисным документооборотом. Сканирование в папку и базовое сетевое администрирование. Хороший вариант для кабинета, филиала или back-office зоны. Скорость: 32 стр/мин, Цветность: моно, Дуплекс: авто, Подключение: Wi-Fi / LAN, Лоток: 300 листов.",
+    "category": "printers",
+    "subcategory": "Компактное МФУ",
+    "brand": "Brother",
+    "vendor": "B2B Digital Hub",
+    "price": 28612,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.1,
+    "popularity": 63,
+    "tags": [
+      "малый офис",
+      "сканирование",
+      "копирование",
+      "сетевое",
+      "мфу и принтеры",
+      "компактное мфу"
+    ],
+    "attributes": {
+      "Скорость": "32 стр/мин",
+      "Цветность": "моно",
+      "Дуплекс": "авто",
+      "Подключение": "Wi-Fi / LAN",
+      "Лоток": "300 листов"
+    },
+    "attributeKeywords": [
+      "32",
+      "стр",
+      "мин",
+      "моно",
+      "авто",
+      "wi-fi",
+      "lan",
+      "300",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "office_work",
+        "weight": 0.85
+      },
+      {
+        "key": "mono_print",
+        "weight": 0.7
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.45
+      },
+      {
+        "key": "economy",
+        "weight": 0.35
+      },
+      {
+        "key": "quiet_operation",
+        "weight": 0.2
+      }
+    ],
+    "imageHint": "Compact office multifunction printer on dark cabinet"
+  },
+  {
+    "id": "product-0029",
+    "sku": "TH-PRI-0029",
+    "title": "МФУ Brother Task Duplex",
+    "description": "МФУ и принтеры Brother высоконагруженное лазерное мфу. Рассчитано на интенсивную печать в общем отделе и архивном блоке. Высокий ресурс расходников и стабильная работа в пиковые часы. Подходит для бухгалтерии, документооборота и сервисных центров. Скорость: 52 стр/мин, Цветность: моно, Дуплекс: авто, Подключение: LAN / USB, Лоток: 1200 листов.",
+    "category": "printers",
+    "subcategory": "Высоконагруженное лазерное МФУ",
+    "brand": "Brother",
+    "vendor": "B2B Digital Hub",
+    "price": 88627,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.7,
+    "popularity": 48,
+    "tags": [
+      "большой поток",
+      "серверная печать",
+      "документооборот",
+      "дуплекс",
+      "мфу и принтеры",
+      "высоконагруженное лазерное мфу"
+    ],
+    "attributes": {
+      "Скорость": "52 стр/мин",
+      "Цветность": "моно",
+      "Дуплекс": "авто",
+      "Подключение": "LAN / USB",
+      "Лоток": "1200 листов"
+    },
+    "attributeKeywords": [
+      "52",
+      "стр",
+      "мин",
+      "моно",
+      "авто",
+      "lan",
+      "usb",
+      "1200",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "laser_print",
+        "weight": 1
+      },
+      {
+        "key": "high_volume",
+        "weight": 1
+      },
+      {
+        "key": "mono_print",
+        "weight": 0.85
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.75
+      },
+      {
+        "key": "quiet_operation",
+        "weight": 0.2
+      },
+      {
+        "key": "office_work",
+        "weight": 0.15
+      }
+    ],
+    "imageHint": "Large enterprise laser printer in copy room"
+  },
+  {
+    "id": "product-0030",
+    "sku": "TH-PRI-0030",
+    "title": "МФУ Brother Brand Color",
+    "description": "МФУ и принтеры Brother цветное лазерное мфу. Печатает клиентские материалы, презентации и цветные отчеты без очередей. Удобный баланс между качеством цветной печати и стоимостью владения. Подходит для переговорных, маркетинга и представительских зон. Скорость: 35 стр/мин, Цветность: цветной, Дуплекс: авто, Подключение: LAN / USB, Лоток: 500 листов.",
+    "category": "printers",
+    "subcategory": "Цветное лазерное МФУ",
+    "brand": "Brother",
+    "vendor": "Print Office Trade",
+    "price": 67311,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.4,
+    "popularity": 89,
+    "tags": [
+      "маркетинг",
+      "презентации",
+      "цветная печать",
+      "сканирование",
+      "мфу и принтеры",
+      "цветное лазерное мфу"
+    ],
+    "attributes": {
+      "Скорость": "35 стр/мин",
+      "Цветность": "цветной",
+      "Дуплекс": "авто",
+      "Подключение": "LAN / USB",
+      "Лоток": "500 листов"
+    },
+    "attributeKeywords": [
+      "35",
+      "стр",
+      "мин",
+      "цветной",
+      "авто",
+      "lan",
+      "usb",
+      "500",
+      "листов"
+    ],
+    "concepts": [
+      {
+        "key": "laser_print",
+        "weight": 0.9
+      },
+      {
+        "key": "color_print",
+        "weight": 1
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.6
+      },
+      {
+        "key": "presentation",
+        "weight": 0.55
+      },
+      {
+        "key": "quiet_operation",
+        "weight": 0.2
+      },
+      {
+        "key": "office_work",
+        "weight": 0.15
+      }
+    ],
+    "imageHint": "Color office printer with marketing collateral"
+  },
+  {
+    "id": "product-0031",
+    "sku": "TH-CHA-0031",
+    "title": "Кресло Chairman Ergo Ergo",
+    "description": "Офисные кресла Chairman эргономичное сетчатое кресло. Комфортно переживает длинные рабочие смены и плотные встречи. Сетчатая спинка снижает перегрев в открытом офисе. Хорошо подходит сотрудникам, которые проводят за столом большую часть дня. Материал: сетка / ткань, Поддержка: поясничная 3D, Подлокотники: фиксированные, Максимум: 150 кг.",
+    "category": "chairs",
+    "subcategory": "Эргономичное сетчатое кресло",
+    "brand": "Chairman",
+    "vendor": "ТехноПоставка",
+    "price": 21269,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 70,
+    "tags": [
+      "на весь день",
+      "спина",
+      "оператор",
+      "сетчатая спинка",
+      "офисные кресла",
+      "эргономичное сетчатое кресло"
+    ],
+    "attributes": {
+      "Материал": "сетка / ткань",
+      "Поддержка": "поясничная 3D",
+      "Подлокотники": "фиксированные",
+      "Максимум": "150 кг"
+    },
+    "attributeKeywords": [
+      "сетка",
+      "ткань",
+      "поясничная",
+      "3d",
+      "фиксированные",
+      "150",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "ergonomic",
+        "weight": 1.18
+      },
+      {
+        "key": "long_shift",
+        "weight": 0.9
+      },
+      {
+        "key": "lumbar_support",
+        "weight": 0.8
+      },
+      {
+        "key": "economy",
+        "weight": 0.14
+      }
+    ],
+    "imageHint": "Ergonomic mesh chair in calm modern office"
+  },
+  {
+    "id": "product-0032",
+    "sku": "TH-CHA-0032",
+    "title": "Кресло Chairman Status Office",
+    "description": "Офисные кресла Chairman представительское кресло. Создает представительский вид кабинета и зоны переговоров. Мягкая посадка и высокий подголовник для руководителей и гостей. Используется там, где внешний вид мебели так же важен, как удобство. Материал: натуральная кожа / эко-кожа, Поддержка: шейная, Подлокотники: мягкие, Максимум: 140 кг.",
+    "category": "chairs",
+    "subcategory": "Представительское кресло",
+    "brand": "Chairman",
+    "vendor": "Мебель B2B",
+    "price": 30087,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.5,
+    "popularity": 65,
+    "tags": [
+      "кабинет",
+      "переговорная",
+      "представительское",
+      "руководитель",
+      "офисные кресла",
+      "представительское кресло"
+    ],
+    "attributes": {
+      "Материал": "натуральная кожа / эко-кожа",
+      "Поддержка": "шейная",
+      "Подлокотники": "мягкие",
+      "Максимум": "140 кг"
+    },
+    "attributeKeywords": [
+      "натуральная",
+      "кожа",
+      "эко-кожа",
+      "шейная",
+      "мягкие",
+      "140",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "premium_experience",
+        "weight": 1
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.65
+      },
+      {
+        "key": "ergonomic",
+        "weight": 0.63
+      },
+      {
+        "key": "economy",
+        "weight": 0.14
+      }
+    ],
+    "imageHint": "Executive leather chair near dark wood meeting table"
+  },
+  {
+    "id": "product-0033",
+    "sku": "TH-CHA-0033",
+    "title": "Кресло Chairman Base Work",
+    "description": "Офисные кресла Chairman операторское кресло. Оптимален для массового оснащения рабочих мест без переплаты. Простая сборка и понятная эксплуатация для распределенных офисов. Хороший вариант, когда важен баланс цены и надежности. Материал: ткань / экокожа, Поддержка: усиленная, Подлокотники: съемные, Максимум: 120 кг.",
+    "category": "chairs",
+    "subcategory": "Операторское кресло",
+    "brand": "Chairman",
+    "vendor": "Office Space Market",
+    "price": 13245,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.1,
+    "popularity": 89,
+    "tags": [
+      "массовая закупка",
+      "колл-центр",
+      "оператор",
+      "бюджетно",
+      "офисные кресла",
+      "операторское кресло"
+    ],
+    "attributes": {
+      "Материал": "ткань / экокожа",
+      "Поддержка": "усиленная",
+      "Подлокотники": "съемные",
+      "Максимум": "120 кг"
+    },
+    "attributeKeywords": [
+      "ткань",
+      "экокожа",
+      "усиленная",
+      "съемные",
+      "120",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "long_shift",
+        "weight": 0.6
+      },
+      {
+        "key": "economy",
+        "weight": 0.84
+      },
+      {
+        "key": "office_work",
+        "weight": 0.45
+      },
+      {
+        "key": "ergonomic",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Operator office chair in practical workspace"
+  },
+  {
+    "id": "product-0034",
+    "sku": "TH-CHA-0034",
+    "title": "Кресло Everprof Air Ergo",
+    "description": "Офисные кресла Everprof эргономичное сетчатое кресло. Комфортно переживает длинные рабочие смены и плотные встречи. Сетчатая спинка снижает перегрев в открытом офисе. Хорошо подходит сотрудникам, которые проводят за столом большую часть дня. Материал: сетка / ткань, Поддержка: поясничная, Подлокотники: фиксированные, Максимум: 130 кг.",
+    "category": "chairs",
+    "subcategory": "Эргономичное сетчатое кресло",
+    "brand": "Everprof",
+    "vendor": "ТехноПоставка",
+    "price": 29072,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.4,
+    "popularity": 86,
+    "tags": [
+      "на весь день",
+      "спина",
+      "оператор",
+      "сетчатая спинка",
+      "офисные кресла",
+      "эргономичное сетчатое кресло"
+    ],
+    "attributes": {
+      "Материал": "сетка / ткань",
+      "Поддержка": "поясничная",
+      "Подлокотники": "фиксированные",
+      "Максимум": "130 кг"
+    },
+    "attributeKeywords": [
+      "сетка",
+      "ткань",
+      "поясничная",
+      "фиксированные",
+      "130",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "ergonomic",
+        "weight": 1.26
+      },
+      {
+        "key": "long_shift",
+        "weight": 1.1
+      },
+      {
+        "key": "lumbar_support",
+        "weight": 0.8
+      }
+    ],
+    "imageHint": "Ergonomic mesh chair in calm modern office"
+  },
+  {
+    "id": "product-0035",
+    "sku": "TH-CHA-0035",
+    "title": "Кресло Everprof Select Premium",
+    "description": "Офисные кресла Everprof представительское кресло. Создает представительский вид кабинета и зоны переговоров. Мягкая посадка и высокий подголовник для руководителей и гостей. Используется там, где внешний вид мебели так же важен, как удобство. Материал: натуральная кожа / эко-кожа, Поддержка: поясничная, Подлокотники: хром / мягкие, Максимум: 150 кг.",
+    "category": "chairs",
+    "subcategory": "Представительское кресло",
+    "brand": "Everprof",
+    "vendor": "Мебель B2B",
+    "price": 34180,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.5,
+    "popularity": 47,
+    "tags": [
+      "кабинет",
+      "переговорная",
+      "представительское",
+      "руководитель",
+      "офисные кресла",
+      "представительское кресло"
+    ],
+    "attributes": {
+      "Материал": "натуральная кожа / эко-кожа",
+      "Поддержка": "поясничная",
+      "Подлокотники": "хром / мягкие",
+      "Максимум": "150 кг"
+    },
+    "attributeKeywords": [
+      "натуральная",
+      "кожа",
+      "эко-кожа",
+      "поясничная",
+      "хром",
+      "мягкие",
+      "150",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "premium_experience",
+        "weight": 1
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.65
+      },
+      {
+        "key": "ergonomic",
+        "weight": 0.71
+      },
+      {
+        "key": "long_shift",
+        "weight": 0.2
+      }
+    ],
+    "imageHint": "Executive leather chair near dark wood meeting table"
+  },
+  {
+    "id": "product-0036",
+    "sku": "TH-CHA-0036",
+    "title": "Кресло Everprof Task Work",
+    "description": "Офисные кресла Everprof операторское кресло. Оптимален для массового оснащения рабочих мест без переплаты. Простая сборка и понятная эксплуатация для распределенных офисов. Хороший вариант, когда важен баланс цены и надежности. Материал: ткань / экокожа, Поддержка: усиленная, Подлокотники: фиксированные, Максимум: 110 кг.",
+    "category": "chairs",
+    "subcategory": "Операторское кресло",
+    "brand": "Everprof",
+    "vendor": "Office Space Market",
+    "price": 14783,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.5,
+    "popularity": 76,
+    "tags": [
+      "массовая закупка",
+      "колл-центр",
+      "оператор",
+      "бюджетно",
+      "офисные кресла",
+      "операторское кресло"
+    ],
+    "attributes": {
+      "Материал": "ткань / экокожа",
+      "Поддержка": "усиленная",
+      "Подлокотники": "фиксированные",
+      "Максимум": "110 кг"
+    },
+    "attributeKeywords": [
+      "ткань",
+      "экокожа",
+      "усиленная",
+      "фиксированные",
+      "110",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "long_shift",
+        "weight": 0.8
+      },
+      {
+        "key": "economy",
+        "weight": 0.7
+      },
+      {
+        "key": "office_work",
+        "weight": 0.45
+      },
+      {
+        "key": "ergonomic",
+        "weight": 0.26
+      }
+    ],
+    "imageHint": "Operator office chair in practical workspace"
+  },
+  {
+    "id": "product-0037",
+    "sku": "TH-CHA-0037",
+    "title": "Кресло Metta Air Mesh",
+    "description": "Офисные кресла Metta эргономичное сетчатое кресло. Комфортно переживает длинные рабочие смены и плотные встречи. Сетчатая спинка снижает перегрев в открытом офисе. Хорошо подходит сотрудникам, которые проводят за столом большую часть дня. Материал: сетка / эко-кожа, Поддержка: поясничная, Подлокотники: 2D, Максимум: 120 кг.",
+    "category": "chairs",
+    "subcategory": "Эргономичное сетчатое кресло",
+    "brand": "Metta",
+    "vendor": "Мебель B2B",
+    "price": 26087,
+    "unit": "шт.",
+    "deliveryDays": 11,
+    "stockStatus": "preorder",
+    "rating": 4.2,
+    "popularity": 70,
+    "tags": [
+      "на весь день",
+      "спина",
+      "оператор",
+      "сетчатая спинка",
+      "офисные кресла",
+      "эргономичное сетчатое кресло"
+    ],
+    "attributes": {
+      "Материал": "сетка / эко-кожа",
+      "Поддержка": "поясничная",
+      "Подлокотники": "2D",
+      "Максимум": "120 кг"
+    },
+    "attributeKeywords": [
+      "сетка",
+      "эко-кожа",
+      "поясничная",
+      "2d",
+      "120",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "ergonomic",
+        "weight": 1
+      },
+      {
+        "key": "long_shift",
+        "weight": 1.12
+      },
+      {
+        "key": "lumbar_support",
+        "weight": 1.08
+      }
+    ],
+    "imageHint": "Ergonomic mesh chair in calm modern office"
+  },
+  {
+    "id": "product-0038",
+    "sku": "TH-CHA-0038",
+    "title": "Кресло Metta Chief Office",
+    "description": "Офисные кресла Metta представительское кресло. Создает представительский вид кабинета и зоны переговоров. Мягкая посадка и высокий подголовник для руководителей и гостей. Используется там, где внешний вид мебели так же важен, как удобство. Материал: натуральная кожа / эко-кожа, Поддержка: поясничная, Подлокотники: мягкие, Максимум: 150 кг.",
+    "category": "chairs",
+    "subcategory": "Представительское кресло",
+    "brand": "Metta",
+    "vendor": "ТехноПоставка",
+    "price": 34851,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.5,
+    "popularity": 75,
+    "tags": [
+      "кабинет",
+      "переговорная",
+      "представительское",
+      "руководитель",
+      "офисные кресла",
+      "представительское кресло"
+    ],
+    "attributes": {
+      "Материал": "натуральная кожа / эко-кожа",
+      "Поддержка": "поясничная",
+      "Подлокотники": "мягкие",
+      "Максимум": "150 кг"
+    },
+    "attributeKeywords": [
+      "натуральная",
+      "кожа",
+      "эко-кожа",
+      "поясничная",
+      "мягкие",
+      "150",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "premium_experience",
+        "weight": 1
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.65
+      },
+      {
+        "key": "ergonomic",
+        "weight": 0.45
+      },
+      {
+        "key": "lumbar_support",
+        "weight": 0.28
+      },
+      {
+        "key": "long_shift",
+        "weight": 0.22
+      }
+    ],
+    "imageHint": "Executive leather chair near dark wood meeting table"
+  },
+  {
+    "id": "product-0039",
+    "sku": "TH-CHA-0039",
+    "title": "Кресло Metta Shift Smart",
+    "description": "Офисные кресла Metta операторское кресло. Оптимален для массового оснащения рабочих мест без переплаты. Простая сборка и понятная эксплуатация для распределенных офисов. Хороший вариант, когда важен баланс цены и надежности. Материал: ткань / экокожа, Поддержка: базовая, Подлокотники: фиксированные, Максимум: 120 кг.",
+    "category": "chairs",
+    "subcategory": "Операторское кресло",
+    "brand": "Metta",
+    "vendor": "Office Space Market",
+    "price": 13572,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 67,
+    "tags": [
+      "массовая закупка",
+      "колл-центр",
+      "оператор",
+      "бюджетно",
+      "офисные кресла",
+      "операторское кресло"
+    ],
+    "attributes": {
+      "Материал": "ткань / экокожа",
+      "Поддержка": "базовая",
+      "Подлокотники": "фиксированные",
+      "Максимум": "120 кг"
+    },
+    "attributeKeywords": [
+      "ткань",
+      "экокожа",
+      "базовая",
+      "фиксированные",
+      "120",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "long_shift",
+        "weight": 0.82
+      },
+      {
+        "key": "economy",
+        "weight": 0.7
+      },
+      {
+        "key": "office_work",
+        "weight": 0.45
+      },
+      {
+        "key": "lumbar_support",
+        "weight": 0.28
+      }
+    ],
+    "imageHint": "Operator office chair in practical workspace"
+  },
+  {
+    "id": "product-0040",
+    "sku": "TH-CHA-0040",
+    "title": "Кресло Brabix Flow Mesh",
+    "description": "Офисные кресла Brabix эргономичное сетчатое кресло. Комфортно переживает длинные рабочие смены и плотные встречи. Сетчатая спинка снижает перегрев в открытом офисе. Хорошо подходит сотрудникам, которые проводят за столом большую часть дня. Материал: сетка / ткань, Поддержка: поясничная, Подлокотники: 2D, Максимум: 120 кг.",
+    "category": "chairs",
+    "subcategory": "Эргономичное сетчатое кресло",
+    "brand": "Brabix",
+    "vendor": "ТехноПоставка",
+    "price": 22085,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.7,
+    "popularity": 88,
+    "tags": [
+      "на весь день",
+      "спина",
+      "оператор",
+      "сетчатая спинка",
+      "офисные кресла",
+      "эргономичное сетчатое кресло"
+    ],
+    "attributes": {
+      "Материал": "сетка / ткань",
+      "Поддержка": "поясничная",
+      "Подлокотники": "2D",
+      "Максимум": "120 кг"
+    },
+    "attributeKeywords": [
+      "сетка",
+      "ткань",
+      "поясничная",
+      "2d",
+      "120",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "ergonomic",
+        "weight": 1
+      },
+      {
+        "key": "long_shift",
+        "weight": 0.9
+      },
+      {
+        "key": "lumbar_support",
+        "weight": 0.8
+      },
+      {
+        "key": "economy",
+        "weight": 0.2
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Ergonomic mesh chair in calm modern office"
+  },
+  {
+    "id": "product-0041",
+    "sku": "TH-CHA-0041",
+    "title": "Кресло Brabix Select Plus",
+    "description": "Офисные кресла Brabix представительское кресло. Создает представительский вид кабинета и зоны переговоров. Мягкая посадка и высокий подголовник для руководителей и гостей. Используется там, где внешний вид мебели так же важен, как удобство. Материал: эко-кожа, Поддержка: поясничная, Подлокотники: хром / мягкие, Максимум: 120 кг.",
+    "category": "chairs",
+    "subcategory": "Представительское кресло",
+    "brand": "Brabix",
+    "vendor": "ТехноПоставка",
+    "price": 31081,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.7,
+    "popularity": 75,
+    "tags": [
+      "кабинет",
+      "переговорная",
+      "представительское",
+      "руководитель",
+      "офисные кресла",
+      "представительское кресло"
+    ],
+    "attributes": {
+      "Материал": "эко-кожа",
+      "Поддержка": "поясничная",
+      "Подлокотники": "хром / мягкие",
+      "Максимум": "120 кг"
+    },
+    "attributeKeywords": [
+      "эко-кожа",
+      "поясничная",
+      "хром",
+      "мягкие",
+      "120",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "premium_experience",
+        "weight": 1
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.77
+      },
+      {
+        "key": "ergonomic",
+        "weight": 0.45
+      },
+      {
+        "key": "economy",
+        "weight": 0.2
+      }
+    ],
+    "imageHint": "Executive leather chair near dark wood meeting table"
+  },
+  {
+    "id": "product-0042",
+    "sku": "TH-CHA-0042",
+    "title": "Кресло Brabix Task Base",
+    "description": "Офисные кресла Brabix операторское кресло. Оптимален для массового оснащения рабочих мест без переплаты. Простая сборка и понятная эксплуатация для распределенных офисов. Хороший вариант, когда важен баланс цены и надежности. Материал: ткань / экокожа, Поддержка: базовая, Подлокотники: фиксированные, Максимум: 120 кг.",
+    "category": "chairs",
+    "subcategory": "Операторское кресло",
+    "brand": "Brabix",
+    "vendor": "ТехноПоставка",
+    "price": 11048,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.1,
+    "popularity": 52,
+    "tags": [
+      "массовая закупка",
+      "колл-центр",
+      "оператор",
+      "бюджетно",
+      "офисные кресла",
+      "операторское кресло"
+    ],
+    "attributes": {
+      "Материал": "ткань / экокожа",
+      "Поддержка": "базовая",
+      "Подлокотники": "фиксированные",
+      "Максимум": "120 кг"
+    },
+    "attributeKeywords": [
+      "ткань",
+      "экокожа",
+      "базовая",
+      "фиксированные",
+      "120",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "long_shift",
+        "weight": 0.6
+      },
+      {
+        "key": "economy",
+        "weight": 0.9
+      },
+      {
+        "key": "office_work",
+        "weight": 0.45
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Operator office chair in practical workspace"
+  },
+  {
+    "id": "product-0043",
+    "sku": "TH-CHA-0043",
+    "title": "Кресло Norden Dynamic Pro",
+    "description": "Офисные кресла Norden эргономичное сетчатое кресло. Комфортно переживает длинные рабочие смены и плотные встречи. Сетчатая спинка снижает перегрев в открытом офисе. Хорошо подходит сотрудникам, которые проводят за столом большую часть дня. Материал: сетка / эко-кожа, Поддержка: поясничная, Подлокотники: фиксированные, Максимум: 130 кг.",
+    "category": "chairs",
+    "subcategory": "Эргономичное сетчатое кресло",
+    "brand": "Norden",
+    "vendor": "Office Space Market",
+    "price": 28683,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.1,
+    "popularity": 61,
+    "tags": [
+      "на весь день",
+      "спина",
+      "оператор",
+      "сетчатая спинка",
+      "офисные кресла",
+      "эргономичное сетчатое кресло"
+    ],
+    "attributes": {
+      "Материал": "сетка / эко-кожа",
+      "Поддержка": "поясничная",
+      "Подлокотники": "фиксированные",
+      "Максимум": "130 кг"
+    },
+    "attributeKeywords": [
+      "сетка",
+      "эко-кожа",
+      "поясничная",
+      "фиксированные",
+      "130",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "ergonomic",
+        "weight": 1.15
+      },
+      {
+        "key": "long_shift",
+        "weight": 0.9
+      },
+      {
+        "key": "lumbar_support",
+        "weight": 0.8
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.22
+      }
+    ],
+    "imageHint": "Ergonomic mesh chair in calm modern office"
+  },
+  {
+    "id": "product-0044",
+    "sku": "TH-CHA-0044",
+    "title": "Кресло Norden Director Office",
+    "description": "Офисные кресла Norden представительское кресло. Создает представительский вид кабинета и зоны переговоров. Мягкая посадка и высокий подголовник для руководителей и гостей. Используется там, где внешний вид мебели так же важен, как удобство. Материал: эко-кожа, Поддержка: поясничная, Подлокотники: хром / мягкие, Максимум: 150 кг.",
+    "category": "chairs",
+    "subcategory": "Представительское кресло",
+    "brand": "Norden",
+    "vendor": "Мебель B2B",
+    "price": 38647,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 51,
+    "tags": [
+      "кабинет",
+      "переговорная",
+      "представительское",
+      "руководитель",
+      "офисные кресла",
+      "представительское кресло"
+    ],
+    "attributes": {
+      "Материал": "эко-кожа",
+      "Поддержка": "поясничная",
+      "Подлокотники": "хром / мягкие",
+      "Максимум": "150 кг"
+    },
+    "attributeKeywords": [
+      "эко-кожа",
+      "поясничная",
+      "хром",
+      "мягкие",
+      "150",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "premium_experience",
+        "weight": 1.22
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.65
+      },
+      {
+        "key": "ergonomic",
+        "weight": 0.6
+      }
+    ],
+    "imageHint": "Executive leather chair near dark wood meeting table"
+  },
+  {
+    "id": "product-0045",
+    "sku": "TH-CHA-0045",
+    "title": "Кресло Norden Line Work",
+    "description": "Офисные кресла Norden операторское кресло. Оптимален для массового оснащения рабочих мест без переплаты. Простая сборка и понятная эксплуатация для распределенных офисов. Хороший вариант, когда важен баланс цены и надежности. Материал: ткань / экокожа, Поддержка: усиленная, Подлокотники: съемные, Максимум: 110 кг.",
+    "category": "chairs",
+    "subcategory": "Операторское кресло",
+    "brand": "Norden",
+    "vendor": "Мебель B2B",
+    "price": 13127,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.8,
+    "popularity": 46,
+    "tags": [
+      "массовая закупка",
+      "колл-центр",
+      "оператор",
+      "бюджетно",
+      "офисные кресла",
+      "операторское кресло"
+    ],
+    "attributes": {
+      "Материал": "ткань / экокожа",
+      "Поддержка": "усиленная",
+      "Подлокотники": "съемные",
+      "Максимум": "110 кг"
+    },
+    "attributeKeywords": [
+      "ткань",
+      "экокожа",
+      "усиленная",
+      "съемные",
+      "110",
+      "кг"
+    ],
+    "concepts": [
+      {
+        "key": "long_shift",
+        "weight": 0.6
+      },
+      {
+        "key": "economy",
+        "weight": 0.7
+      },
+      {
+        "key": "office_work",
+        "weight": 0.45
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.22
+      },
+      {
+        "key": "ergonomic",
+        "weight": 0.15
+      }
+    ],
+    "imageHint": "Operator office chair in practical workspace"
+  },
+  {
+    "id": "product-0046",
+    "sku": "TH-COF-0046",
+    "title": "Кофе Lavazza Classico signature",
+    "description": "Кофе и чай Lavazza премиальный зерновой кофе. Собран под переговорные, гостевые зоны и руководительские кухни. Выраженный аромат и стабильный вкус в автоматических кофемашинах. Создает аккуратный премиальный опыт без избыточной экзотики. Формат: зерно 750 г, Обжарка: средне-темная, Профиль: карамель / фундук, Интенсивность: 9/10.",
+    "category": "coffee",
+    "subcategory": "Премиальный зерновой кофе",
+    "brand": "Lavazza",
+    "vendor": "Food Supply Hub",
+    "price": 1760,
+    "unit": "упак.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 81,
+    "tags": [
+      "переговорная",
+      "гости",
+      "зерно",
+      "деловая зона",
+      "кофе и чай",
+      "премиальный зерновой кофе"
+    ],
+    "attributes": {
+      "Формат": "зерно 750 г",
+      "Обжарка": "средне-темная",
+      "Профиль": "карамель / фундук",
+      "Интенсивность": "9/10"
+    },
+    "attributeKeywords": [
+      "зерно",
+      "750",
+      "средне-темная",
+      "карамель",
+      "фундук",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "premium_experience",
+        "weight": 1.24
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.9
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.15
+      }
+    ],
+    "imageHint": "Premium coffee beans in matte packaging on stone counter"
+  },
+  {
+    "id": "product-0047",
+    "sku": "TH-COF-0047",
+    "title": "Кофе Lavazza Office blend",
+    "description": "Кофе и чай Lavazza офисная смесь. Стабильный вкус для ежедневного офисного потребления. Подходит для кофемашин общего пользования и кухонных зон. Когда важны понятная цена и отсутствие жалоб по вкусу. Формат: молотый 500 г, Обжарка: средняя, Профиль: орех / карамель, Интенсивность: 5/10.",
+    "category": "coffee",
+    "subcategory": "Офисная смесь",
+    "brand": "Lavazza",
+    "vendor": "Food Supply Hub",
+    "price": 1325,
+    "unit": "упак.",
+    "deliveryDays": 3,
+    "stockStatus": "limited",
+    "rating": 4.5,
+    "popularity": 78,
+    "tags": [
+      "ежедневный",
+      "кофемашина",
+      "офис",
+      "массовый расход",
+      "кофе и чай",
+      "офисная смесь"
+    ],
+    "attributes": {
+      "Формат": "молотый 500 г",
+      "Обжарка": "средняя",
+      "Профиль": "орех / карамель",
+      "Интенсивность": "5/10"
+    },
+    "attributeKeywords": [
+      "молотый",
+      "500",
+      "средняя",
+      "орех",
+      "карамель",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "daily_supply",
+        "weight": 1
+      },
+      {
+        "key": "economy",
+        "weight": 0.45
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.39
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.2
+      }
+    ],
+    "imageHint": "Office coffee pack beside stainless machine"
+  },
+  {
+    "id": "product-0048",
+    "sku": "TH-COF-0048",
+    "title": "Кофе Lavazza Meeting 10 капсул",
+    "description": "Кофе и чай Lavazza капсулы для переговорной. Быстрое приготовление для коротких встреч и гостевых зон. Удобный формат, когда важна чистота и скорость подачи. Хорошо показывает себя там, где кофе нужен нерегулярно, но должен быть достойным. Формат: 10 капсул, Обжарка: средняя, Профиль: фрукты / карамель, Интенсивность: 9/10.",
+    "category": "coffee",
+    "subcategory": "Капсулы для переговорной",
+    "brand": "Lavazza",
+    "vendor": "B2B Horeca",
+    "price": 1350,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.7,
+    "popularity": 49,
+    "tags": [
+      "капсулы",
+      "быстро",
+      "переговорная",
+      "гости",
+      "кофе и чай",
+      "капсулы для переговорной"
+    ],
+    "attributes": {
+      "Формат": "10 капсул",
+      "Обжарка": "средняя",
+      "Профиль": "фрукты / карамель",
+      "Интенсивность": "9/10"
+    },
+    "attributeKeywords": [
+      "10",
+      "капсул",
+      "средняя",
+      "фрукты",
+      "карамель",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "guest_zone",
+        "weight": 1.15
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.45
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.79
+      }
+    ],
+    "imageHint": "Coffee capsules arranged in premium meeting room"
+  },
+  {
+    "id": "product-0049",
+    "sku": "TH-COF-0049",
+    "title": "Кофе Jardin Gold зерно",
+    "description": "Кофе и чай Jardin премиальный зерновой кофе. Собран под переговорные, гостевые зоны и руководительские кухни. Выраженный аромат и стабильный вкус в автоматических кофемашинах. Создает аккуратный премиальный опыт без избыточной экзотики. Формат: зерно 750 г, Обжарка: средняя, Профиль: карамель / фундук, Интенсивность: 8/10.",
+    "category": "coffee",
+    "subcategory": "Премиальный зерновой кофе",
+    "brand": "Jardin",
+    "vendor": "Food Supply Hub",
+    "price": 1675,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.8,
+    "popularity": 50,
+    "tags": [
+      "переговорная",
+      "гости",
+      "зерно",
+      "деловая зона",
+      "кофе и чай",
+      "премиальный зерновой кофе"
+    ],
+    "attributes": {
+      "Формат": "зерно 750 г",
+      "Обжарка": "средняя",
+      "Профиль": "карамель / фундук",
+      "Интенсивность": "8/10"
+    },
+    "attributeKeywords": [
+      "зерно",
+      "750",
+      "средняя",
+      "карамель",
+      "фундук",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "premium_experience",
+        "weight": 1.12
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.7
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.35
+      }
+    ],
+    "imageHint": "Premium coffee beans in matte packaging on stone counter"
+  },
+  {
+    "id": "product-0050",
+    "sku": "TH-COF-0050",
+    "title": "Кофе Jardin Team 1 кг",
+    "description": "Кофе и чай Jardin офисная смесь. Стабильный вкус для ежедневного офисного потребления. Подходит для кофемашин общего пользования и кухонных зон. Когда важны понятная цена и отсутствие жалоб по вкусу. Формат: молотый 500 г, Обжарка: средне-темная, Профиль: шоколад / злаки, Интенсивность: 5/10.",
+    "category": "coffee",
+    "subcategory": "Офисная смесь",
+    "brand": "Jardin",
+    "vendor": "Office Space Market",
+    "price": 1193,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.9,
+    "popularity": 59,
+    "tags": [
+      "ежедневный",
+      "кофемашина",
+      "офис",
+      "массовый расход",
+      "кофе и чай",
+      "офисная смесь"
+    ],
+    "attributes": {
+      "Формат": "молотый 500 г",
+      "Обжарка": "средне-темная",
+      "Профиль": "шоколад / злаки",
+      "Интенсивность": "5/10"
+    },
+    "attributeKeywords": [
+      "молотый",
+      "500",
+      "средне-темная",
+      "шоколад",
+      "злаки",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "daily_supply",
+        "weight": 1.2
+      },
+      {
+        "key": "economy",
+        "weight": 0.45
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.27
+      }
+    ],
+    "imageHint": "Office coffee pack beside stainless machine"
+  },
+  {
+    "id": "product-0051",
+    "sku": "TH-COF-0051",
+    "title": "Кофе Jardin Visit 10 капсул",
+    "description": "Кофе и чай Jardin капсулы для переговорной. Быстрое приготовление для коротких встреч и гостевых зон. Удобный формат, когда важна чистота и скорость подачи. Хорошо показывает себя там, где кофе нужен нерегулярно, но должен быть достойным. Формат: 10 капсул, Обжарка: темная, Профиль: эспрессо / какао, Интенсивность: 8/10.",
+    "category": "coffee",
+    "subcategory": "Капсулы для переговорной",
+    "brand": "Jardin",
+    "vendor": "Food Supply Hub",
+    "price": 1341,
+    "unit": "упак.",
+    "deliveryDays": 4,
+    "stockStatus": "limited",
+    "rating": 4,
+    "popularity": 85,
+    "tags": [
+      "капсулы",
+      "быстро",
+      "переговорная",
+      "гости",
+      "кофе и чай",
+      "капсулы для переговорной"
+    ],
+    "attributes": {
+      "Формат": "10 капсул",
+      "Обжарка": "темная",
+      "Профиль": "эспрессо / какао",
+      "Интенсивность": "8/10"
+    },
+    "attributeKeywords": [
+      "10",
+      "капсул",
+      "темная",
+      "эспрессо",
+      "какао",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "guest_zone",
+        "weight": 0.95
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.65
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.67
+      }
+    ],
+    "imageHint": "Coffee capsules arranged in premium meeting room"
+  },
+  {
+    "id": "product-0052",
+    "sku": "TH-COF-0052",
+    "title": "Кофе Paulig Gold 1 кг",
+    "description": "Кофе и чай Paulig премиальный зерновой кофе. Собран под переговорные, гостевые зоны и руководительские кухни. Выраженный аромат и стабильный вкус в автоматических кофемашинах. Создает аккуратный премиальный опыт без избыточной экзотики. Формат: зерно 750 г, Обжарка: средне-темная, Профиль: шоколад / орех, Интенсивность: 7/10.",
+    "category": "coffee",
+    "subcategory": "Премиальный зерновой кофе",
+    "brand": "Paulig",
+    "vendor": "Food Supply Hub",
+    "price": 1590,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.2,
+    "popularity": 84,
+    "tags": [
+      "переговорная",
+      "гости",
+      "зерно",
+      "деловая зона",
+      "кофе и чай",
+      "премиальный зерновой кофе"
+    ],
+    "attributes": {
+      "Формат": "зерно 750 г",
+      "Обжарка": "средне-темная",
+      "Профиль": "шоколад / орех",
+      "Интенсивность": "7/10"
+    },
+    "attributeKeywords": [
+      "зерно",
+      "750",
+      "средне-темная",
+      "шоколад",
+      "орех",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "premium_experience",
+        "weight": 1
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.7
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.31
+      },
+      {
+        "key": "economy",
+        "weight": 0.1
+      }
+    ],
+    "imageHint": "Premium coffee beans in matte packaging on stone counter"
+  },
+  {
+    "id": "product-0053",
+    "sku": "TH-COF-0053",
+    "title": "Кофе Paulig Daily 1 кг",
+    "description": "Кофе и чай Paulig офисная смесь. Стабильный вкус для ежедневного офисного потребления. Подходит для кофемашин общего пользования и кухонных зон. Когда важны понятная цена и отсутствие жалоб по вкусу. Формат: зерно 1 кг, Обжарка: средняя, Профиль: орех / карамель, Интенсивность: 6/10.",
+    "category": "coffee",
+    "subcategory": "Офисная смесь",
+    "brand": "Paulig",
+    "vendor": "Food Supply Hub",
+    "price": 1115,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.7,
+    "popularity": 84,
+    "tags": [
+      "ежедневный",
+      "кофемашина",
+      "офис",
+      "массовый расход",
+      "кофе и чай",
+      "офисная смесь"
+    ],
+    "attributes": {
+      "Формат": "зерно 1 кг",
+      "Обжарка": "средняя",
+      "Профиль": "орех / карамель",
+      "Интенсивность": "6/10"
+    },
+    "attributeKeywords": [
+      "зерно",
+      "кг",
+      "средняя",
+      "орех",
+      "карамель",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "daily_supply",
+        "weight": 1.16
+      },
+      {
+        "key": "economy",
+        "weight": 0.55
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.15
+      }
+    ],
+    "imageHint": "Office coffee pack beside stainless machine"
+  },
+  {
+    "id": "product-0054",
+    "sku": "TH-COF-0054",
+    "title": "Кофе Paulig Meeting meeting",
+    "description": "Кофе и чай Paulig капсулы для переговорной. Быстрое приготовление для коротких встреч и гостевых зон. Удобный формат, когда важна чистота и скорость подачи. Хорошо показывает себя там, где кофе нужен нерегулярно, но должен быть достойным. Формат: 20 капсул, Обжарка: средняя, Профиль: эспрессо / какао, Интенсивность: 8/10.",
+    "category": "coffee",
+    "subcategory": "Капсулы для переговорной",
+    "brand": "Paulig",
+    "vendor": "Office Space Market",
+    "price": 1121,
+    "unit": "упак.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4,
+    "popularity": 63,
+    "tags": [
+      "капсулы",
+      "быстро",
+      "переговорная",
+      "гости",
+      "кофе и чай",
+      "капсулы для переговорной"
+    ],
+    "attributes": {
+      "Формат": "20 капсул",
+      "Обжарка": "средняя",
+      "Профиль": "эспрессо / какао",
+      "Интенсивность": "8/10"
+    },
+    "attributeKeywords": [
+      "20",
+      "капсул",
+      "средняя",
+      "эспрессо",
+      "какао",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "guest_zone",
+        "weight": 0.95
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.61
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.55
+      },
+      {
+        "key": "economy",
+        "weight": 0.1
+      }
+    ],
+    "imageHint": "Coffee capsules arranged in premium meeting room"
+  },
+  {
+    "id": "product-0055",
+    "sku": "TH-COF-0055",
+    "title": "Кофе Tchibo Classico 1 кг",
+    "description": "Кофе и чай Tchibo премиальный зерновой кофе. Собран под переговорные, гостевые зоны и руководительские кухни. Выраженный аромат и стабильный вкус в автоматических кофемашинах. Создает аккуратный премиальный опыт без избыточной экзотики. Формат: зерно 750 г, Обжарка: средне-темная, Профиль: карамель / фундук, Интенсивность: 7/10.",
+    "category": "coffee",
+    "subcategory": "Премиальный зерновой кофе",
+    "brand": "Tchibo",
+    "vendor": "Food Supply Hub",
+    "price": 1719,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.2,
+    "popularity": 60,
+    "tags": [
+      "переговорная",
+      "гости",
+      "зерно",
+      "деловая зона",
+      "кофе и чай",
+      "премиальный зерновой кофе"
+    ],
+    "attributes": {
+      "Формат": "зерно 750 г",
+      "Обжарка": "средне-темная",
+      "Профиль": "карамель / фундук",
+      "Интенсивность": "7/10"
+    },
+    "attributeKeywords": [
+      "зерно",
+      "750",
+      "средне-темная",
+      "карамель",
+      "фундук",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "premium_experience",
+        "weight": 1
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.7
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.33
+      },
+      {
+        "key": "economy",
+        "weight": 0.08
+      }
+    ],
+    "imageHint": "Premium coffee beans in matte packaging on stone counter"
+  },
+  {
+    "id": "product-0056",
+    "sku": "TH-COF-0056",
+    "title": "Кофе Tchibo Start офис",
+    "description": "Кофе и чай Tchibo офисная смесь. Стабильный вкус для ежедневного офисного потребления. Подходит для кофемашин общего пользования и кухонных зон. Когда важны понятная цена и отсутствие жалоб по вкусу. Формат: зерно 1 кг, Обжарка: средняя, Профиль: шоколад / злаки, Интенсивность: 7/10.",
+    "category": "coffee",
+    "subcategory": "Офисная смесь",
+    "brand": "Tchibo",
+    "vendor": "Food Supply Hub",
+    "price": 1124,
+    "unit": "упак.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4,
+    "popularity": 47,
+    "tags": [
+      "ежедневный",
+      "кофемашина",
+      "офис",
+      "массовый расход",
+      "кофе и чай",
+      "офисная смесь"
+    ],
+    "attributes": {
+      "Формат": "зерно 1 кг",
+      "Обжарка": "средняя",
+      "Профиль": "шоколад / злаки",
+      "Интенсивность": "7/10"
+    },
+    "attributeKeywords": [
+      "зерно",
+      "кг",
+      "средняя",
+      "шоколад",
+      "злаки",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "daily_supply",
+        "weight": 1.18
+      },
+      {
+        "key": "economy",
+        "weight": 0.53
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.15
+      }
+    ],
+    "imageHint": "Office coffee pack beside stainless machine"
+  },
+  {
+    "id": "product-0057",
+    "sku": "TH-COF-0057",
+    "title": "Кофе Tchibo Meeting meeting",
+    "description": "Кофе и чай Tchibo капсулы для переговорной. Быстрое приготовление для коротких встреч и гостевых зон. Удобный формат, когда важна чистота и скорость подачи. Хорошо показывает себя там, где кофе нужен нерегулярно, но должен быть достойным. Формат: 10 капсул, Обжарка: средняя, Профиль: эспрессо / какао, Интенсивность: 6/10.",
+    "category": "coffee",
+    "subcategory": "Капсулы для переговорной",
+    "brand": "Tchibo",
+    "vendor": "B2B Horeca",
+    "price": 1184,
+    "unit": "упак.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.1,
+    "popularity": 46,
+    "tags": [
+      "капсулы",
+      "быстро",
+      "переговорная",
+      "гости",
+      "кофе и чай",
+      "капсулы для переговорной"
+    ],
+    "attributes": {
+      "Формат": "10 капсул",
+      "Обжарка": "средняя",
+      "Профиль": "эспрессо / какао",
+      "Интенсивность": "6/10"
+    },
+    "attributeKeywords": [
+      "10",
+      "капсул",
+      "средняя",
+      "эспрессо",
+      "какао",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "guest_zone",
+        "weight": 0.95
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.63
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.55
+      },
+      {
+        "key": "economy",
+        "weight": 0.08
+      }
+    ],
+    "imageHint": "Coffee capsules arranged in premium meeting room"
+  },
+  {
+    "id": "product-0058",
+    "sku": "TH-COF-0058",
+    "title": "Кофе Julius Meinl Reserve signature",
+    "description": "Кофе и чай Julius Meinl премиальный зерновой кофе. Собран под переговорные, гостевые зоны и руководительские кухни. Выраженный аромат и стабильный вкус в автоматических кофемашинах. Создает аккуратный премиальный опыт без избыточной экзотики. Формат: зерно 1 кг, Обжарка: средняя, Профиль: цитрус / какао, Интенсивность: 7/10.",
+    "category": "coffee",
+    "subcategory": "Премиальный зерновой кофе",
+    "brand": "Julius Meinl",
+    "vendor": "Office Space Market",
+    "price": 2171,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.2,
+    "popularity": 63,
+    "tags": [
+      "переговорная",
+      "гости",
+      "зерно",
+      "деловая зона",
+      "кофе и чай",
+      "премиальный зерновой кофе"
+    ],
+    "attributes": {
+      "Формат": "зерно 1 кг",
+      "Обжарка": "средняя",
+      "Профиль": "цитрус / какао",
+      "Интенсивность": "7/10"
+    },
+    "attributeKeywords": [
+      "зерно",
+      "кг",
+      "средняя",
+      "цитрус",
+      "какао",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "premium_experience",
+        "weight": 1.25
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.92
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.15
+      }
+    ],
+    "imageHint": "Premium coffee beans in matte packaging on stone counter"
+  },
+  {
+    "id": "product-0059",
+    "sku": "TH-COF-0059",
+    "title": "Кофе Julius Meinl Office 1 кг",
+    "description": "Кофе и чай Julius Meinl офисная смесь. Стабильный вкус для ежедневного офисного потребления. Подходит для кофемашин общего пользования и кухонных зон. Когда важны понятная цена и отсутствие жалоб по вкусу. Формат: зерно 1 кг, Обжарка: средне-темная, Профиль: орех / карамель, Интенсивность: 5/10.",
+    "category": "coffee",
+    "subcategory": "Офисная смесь",
+    "brand": "Julius Meinl",
+    "vendor": "B2B Horeca",
+    "price": 1291,
+    "unit": "упак.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.8,
+    "popularity": 52,
+    "tags": [
+      "ежедневный",
+      "кофемашина",
+      "офис",
+      "массовый расход",
+      "кофе и чай",
+      "офисная смесь"
+    ],
+    "attributes": {
+      "Формат": "зерно 1 кг",
+      "Обжарка": "средне-темная",
+      "Профиль": "орех / карамель",
+      "Интенсивность": "5/10"
+    },
+    "attributeKeywords": [
+      "зерно",
+      "кг",
+      "средне-темная",
+      "орех",
+      "карамель",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "daily_supply",
+        "weight": 1
+      },
+      {
+        "key": "economy",
+        "weight": 0.45
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.4
+      },
+      {
+        "key": "guest_zone",
+        "weight": 0.22
+      }
+    ],
+    "imageHint": "Office coffee pack beside stainless machine"
+  },
+  {
+    "id": "product-0060",
+    "sku": "TH-COF-0060",
+    "title": "Кофе Julius Meinl Moment capsule",
+    "description": "Кофе и чай Julius Meinl капсулы для переговорной. Быстрое приготовление для коротких встреч и гостевых зон. Удобный формат, когда важна чистота и скорость подачи. Хорошо показывает себя там, где кофе нужен нерегулярно, но должен быть достойным. Формат: 20 капсул, Обжарка: темная, Профиль: эспрессо / какао, Интенсивность: 8/10.",
+    "category": "coffee",
+    "subcategory": "Капсулы для переговорной",
+    "brand": "Julius Meinl",
+    "vendor": "Office Space Market",
+    "price": 1331,
+    "unit": "упак.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.9,
+    "popularity": 50,
+    "tags": [
+      "капсулы",
+      "быстро",
+      "переговорная",
+      "гости",
+      "кофе и чай",
+      "капсулы для переговорной"
+    ],
+    "attributes": {
+      "Формат": "20 капсул",
+      "Обжарка": "темная",
+      "Профиль": "эспрессо / какао",
+      "Интенсивность": "8/10"
+    },
+    "attributeKeywords": [
+      "20",
+      "капсул",
+      "темная",
+      "эспрессо",
+      "какао",
+      "10"
+    ],
+    "concepts": [
+      {
+        "key": "guest_zone",
+        "weight": 1.17
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.45
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.8
+      }
+    ],
+    "imageHint": "Coffee capsules arranged in premium meeting room"
+  },
+  {
+    "id": "product-0061",
+    "sku": "TH-PAP-0061",
+    "title": "Бумага SvetoCopy Core 500 л",
+    "description": "Бумага и канцелярия SvetoCopy офисная бумага a4. Стандартная офисная бумага для ежедневной печати и копирования. Подходит для принтеров, МФУ и внутренних документов. Оптимальна по стоимости владения для регулярных закупок. Формат: A4, Плотность: 80 г/м2, Белизна: 150 CIE, Класс: B.",
+    "category": "paper",
+    "subcategory": "Офисная бумага A4",
+    "brand": "SvetoCopy",
+    "vendor": "Print Office Trade",
+    "price": 357,
+    "unit": "пачк.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.9,
+    "popularity": 76,
+    "tags": [
+      "ежедневная печать",
+      "A4",
+      "офис",
+      "бумага и канцелярия",
+      "офисная бумага a4"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "80 г/м2",
+      "Белизна": "150 CIE",
+      "Класс": "B"
+    },
+    "attributeKeywords": [
+      "a4",
+      "80",
+      "м2",
+      "150",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "daily_supply",
+        "weight": 1.18
+      },
+      {
+        "key": "economy",
+        "weight": 0.69
+      },
+      {
+        "key": "office_work",
+        "weight": 0.35
+      }
+    ],
+    "imageHint": "Stacks of office paper with muted branding"
+  },
+  {
+    "id": "product-0062",
+    "sku": "TH-PAP-0062",
+    "title": "Бумага SvetoCopy Bright 500 л",
+    "description": "Бумага и канцелярия SvetoCopy бумага для презентаций. Повышенная белизна и плотность для отчетов и презентаций. Дает более уверенный вид печатным материалам для встреч с клиентами. Используется там, где бумага тоже работает на впечатление. Формат: A4, Плотность: 90 г/м2, Белизна: 172 CIE, Класс: A.",
+    "category": "paper",
+    "subcategory": "Бумага для презентаций",
+    "brand": "SvetoCopy",
+    "vendor": "Office Space Market",
+    "price": 573,
+    "unit": "пачк.",
+    "deliveryDays": 5,
+    "stockStatus": "limited",
+    "rating": 4.8,
+    "popularity": 67,
+    "tags": [
+      "повышенная белизна",
+      "презентации",
+      "клиентские материалы",
+      "бумага и канцелярия",
+      "бумага для презентаций"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "90 г/м2",
+      "Белизна": "172 CIE",
+      "Класс": "A"
+    },
+    "attributeKeywords": [
+      "a4",
+      "90",
+      "м2",
+      "172",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "presentation",
+        "weight": 1
+      },
+      {
+        "key": "color_print",
+        "weight": 0.4
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.2
+      },
+      {
+        "key": "economy",
+        "weight": 0.24
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Bright white presentation paper with shadow detail"
+  },
+  {
+    "id": "product-0063",
+    "sku": "TH-PAP-0063",
+    "title": "Бумага SvetoCopy Storage archive",
+    "description": "Бумага и канцелярия SvetoCopy архивная бумага. Подходит для документов, которые будут храниться долго и часто архивироваться. Стабильная геометрия листа для потоковой печати договоров и приложений. Удобный выбор для архивных, кадровых и финансовых подразделений. Формат: A4, Плотность: 80 г/м2, Белизна: 150 CIE, Класс: A.",
+    "category": "paper",
+    "subcategory": "Архивная бумага",
+    "brand": "SvetoCopy",
+    "vendor": "КанцЛогистик",
+    "price": 483,
+    "unit": "пачк.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 61,
+    "tags": [
+      "архив",
+      "длительное хранение",
+      "документооборот",
+      "бумага и канцелярия",
+      "архивная бумага"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "80 г/м2",
+      "Белизна": "150 CIE",
+      "Класс": "A"
+    },
+    "attributeKeywords": [
+      "a4",
+      "80",
+      "м2",
+      "150",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "archive",
+        "weight": 1
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.63
+      },
+      {
+        "key": "economy",
+        "weight": 0.44
+      }
+    ],
+    "imageHint": "Archival paper bundles in document storage room"
+  },
+  {
+    "id": "product-0064",
+    "sku": "TH-PAP-0064",
+    "title": "Бумага Xerox Office 500 л",
+    "description": "Бумага и канцелярия Xerox офисная бумага a4. Стандартная офисная бумага для ежедневной печати и копирования. Подходит для принтеров, МФУ и внутренних документов. Оптимальна по стоимости владения для регулярных закупок. Формат: A4, Плотность: 80 г/м2, Белизна: 146 CIE, Класс: C.",
+    "category": "paper",
+    "subcategory": "Офисная бумага A4",
+    "brand": "Xerox",
+    "vendor": "Print Office Trade",
+    "price": 429,
+    "unit": "пачк.",
+    "deliveryDays": 3,
+    "stockStatus": "limited",
+    "rating": 4.6,
+    "popularity": 85,
+    "tags": [
+      "ежедневная печать",
+      "A4",
+      "офис",
+      "бумага и канцелярия",
+      "офисная бумага a4"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "80 г/м2",
+      "Белизна": "146 CIE",
+      "Класс": "C"
+    },
+    "attributeKeywords": [
+      "a4",
+      "80",
+      "м2",
+      "146",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "daily_supply",
+        "weight": 1
+      },
+      {
+        "key": "economy",
+        "weight": 0.45
+      },
+      {
+        "key": "office_work",
+        "weight": 0.35
+      },
+      {
+        "key": "high_volume",
+        "weight": 0.25
+      },
+      {
+        "key": "color_print",
+        "weight": 0.14
+      }
+    ],
+    "imageHint": "Stacks of office paper with muted branding"
+  },
+  {
+    "id": "product-0065",
+    "sku": "TH-PAP-0065",
+    "title": "Бумага Xerox Presentation A4",
+    "description": "Бумага и канцелярия Xerox бумага для презентаций. Повышенная белизна и плотность для отчетов и презентаций. Дает более уверенный вид печатным материалам для встреч с клиентами. Используется там, где бумага тоже работает на впечатление. Формат: A4, Плотность: 100 г/м2, Белизна: 165 CIE, Класс: A.",
+    "category": "paper",
+    "subcategory": "Бумага для презентаций",
+    "brand": "Xerox",
+    "vendor": "Print Office Trade",
+    "price": 680,
+    "unit": "пачк.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 84,
+    "tags": [
+      "повышенная белизна",
+      "презентации",
+      "клиентские материалы",
+      "бумага и канцелярия",
+      "бумага для презентаций"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "100 г/м2",
+      "Белизна": "165 CIE",
+      "Класс": "A"
+    },
+    "attributeKeywords": [
+      "a4",
+      "100",
+      "м2",
+      "165",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "presentation",
+        "weight": 1
+      },
+      {
+        "key": "color_print",
+        "weight": 0.54
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.2
+      },
+      {
+        "key": "high_volume",
+        "weight": 0.25
+      }
+    ],
+    "imageHint": "Bright white presentation paper with shadow detail"
+  },
+  {
+    "id": "product-0066",
+    "sku": "TH-PAP-0066",
+    "title": "Бумага Xerox Storage A4",
+    "description": "Бумага и канцелярия Xerox архивная бумага. Подходит для документов, которые будут храниться долго и часто архивироваться. Стабильная геометрия листа для потоковой печати договоров и приложений. Удобный выбор для архивных, кадровых и финансовых подразделений. Формат: A4, Плотность: 90 г/м2, Белизна: 158 CIE, Класс: A.",
+    "category": "paper",
+    "subcategory": "Архивная бумага",
+    "brand": "Xerox",
+    "vendor": "Print Office Trade",
+    "price": 609,
+    "unit": "пачк.",
+    "deliveryDays": 3,
+    "stockStatus": "limited",
+    "rating": 4.4,
+    "popularity": 64,
+    "tags": [
+      "архив",
+      "длительное хранение",
+      "документооборот",
+      "бумага и канцелярия",
+      "архивная бумага"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "90 г/м2",
+      "Белизна": "158 CIE",
+      "Класс": "A"
+    },
+    "attributeKeywords": [
+      "a4",
+      "90",
+      "м2",
+      "158",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "archive",
+        "weight": 1
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.45
+      },
+      {
+        "key": "economy",
+        "weight": 0.2
+      },
+      {
+        "key": "high_volume",
+        "weight": 0.25
+      },
+      {
+        "key": "color_print",
+        "weight": 0.14
+      }
+    ],
+    "imageHint": "Archival paper bundles in document storage room"
+  },
+  {
+    "id": "product-0067",
+    "sku": "TH-PAP-0067",
+    "title": "Бумага Brauberg Flow 500 л",
+    "description": "Бумага и канцелярия Brauberg офисная бумага a4. Стандартная офисная бумага для ежедневной печати и копирования. Подходит для принтеров, МФУ и внутренних документов. Оптимальна по стоимости владения для регулярных закупок. Формат: A4, Плотность: 80 г/м2, Белизна: 153 CIE, Класс: C.",
+    "category": "paper",
+    "subcategory": "Офисная бумага A4",
+    "brand": "Brauberg",
+    "vendor": "Print Office Trade",
+    "price": 357,
+    "unit": "пачк.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.8,
+    "popularity": 65,
+    "tags": [
+      "ежедневная печать",
+      "A4",
+      "офис",
+      "бумага и канцелярия",
+      "офисная бумага a4"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "80 г/м2",
+      "Белизна": "153 CIE",
+      "Класс": "C"
+    },
+    "attributeKeywords": [
+      "a4",
+      "80",
+      "м2",
+      "153",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "daily_supply",
+        "weight": 1
+      },
+      {
+        "key": "economy",
+        "weight": 0.63
+      },
+      {
+        "key": "office_work",
+        "weight": 0.35
+      },
+      {
+        "key": "presentation",
+        "weight": 0.08
+      }
+    ],
+    "imageHint": "Stacks of office paper with muted branding"
+  },
+  {
+    "id": "product-0068",
+    "sku": "TH-PAP-0068",
+    "title": "Бумага Brauberg Presentation class A",
+    "description": "Бумага и канцелярия Brauberg бумага для презентаций. Повышенная белизна и плотность для отчетов и презентаций. Дает более уверенный вид печатным материалам для встреч с клиентами. Используется там, где бумага тоже работает на впечатление. Формат: A4, Плотность: 90 г/м2, Белизна: 172 CIE, Класс: A.",
+    "category": "paper",
+    "subcategory": "Бумага для презентаций",
+    "brand": "Brauberg",
+    "vendor": "Print Office Trade",
+    "price": 578,
+    "unit": "пачк.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.8,
+    "popularity": 52,
+    "tags": [
+      "повышенная белизна",
+      "презентации",
+      "клиентские материалы",
+      "бумага и канцелярия",
+      "бумага для презентаций"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "90 г/м2",
+      "Белизна": "172 CIE",
+      "Класс": "A"
+    },
+    "attributeKeywords": [
+      "a4",
+      "90",
+      "м2",
+      "172",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "presentation",
+        "weight": 1.08
+      },
+      {
+        "key": "color_print",
+        "weight": 0.4
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.2
+      },
+      {
+        "key": "economy",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Bright white presentation paper with shadow detail"
+  },
+  {
+    "id": "product-0069",
+    "sku": "TH-PAP-0069",
+    "title": "Бумага Brauberg Long 500 л",
+    "description": "Бумага и канцелярия Brauberg архивная бумага. Подходит для документов, которые будут храниться долго и часто архивироваться. Стабильная геометрия листа для потоковой печати договоров и приложений. Удобный выбор для архивных, кадровых и финансовых подразделений. Формат: A4, Плотность: 90 г/м2, Белизна: 150 CIE, Класс: B.",
+    "category": "paper",
+    "subcategory": "Архивная бумага",
+    "brand": "Brauberg",
+    "vendor": "КанцЛогистик",
+    "price": 491,
+    "unit": "пачк.",
+    "deliveryDays": 3,
+    "stockStatus": "limited",
+    "rating": 4.2,
+    "popularity": 54,
+    "tags": [
+      "архив",
+      "длительное хранение",
+      "документооборот",
+      "бумага и канцелярия",
+      "архивная бумага"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "90 г/м2",
+      "Белизна": "150 CIE",
+      "Класс": "B"
+    },
+    "attributeKeywords": [
+      "a4",
+      "90",
+      "м2",
+      "150",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "archive",
+        "weight": 1
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.45
+      },
+      {
+        "key": "economy",
+        "weight": 0.38
+      },
+      {
+        "key": "presentation",
+        "weight": 0.08
+      }
+    ],
+    "imageHint": "Archival paper bundles in document storage room"
+  },
+  {
+    "id": "product-0070",
+    "sku": "TH-PAP-0070",
+    "title": "Бумага ErichKrause Flow class C",
+    "description": "Бумага и канцелярия ErichKrause офисная бумага a4. Стандартная офисная бумага для ежедневной печати и копирования. Подходит для принтеров, МФУ и внутренних документов. Оптимальна по стоимости владения для регулярных закупок. Формат: A4, Плотность: 80 г/м2, Белизна: 153 CIE, Класс: C.",
+    "category": "paper",
+    "subcategory": "Офисная бумага A4",
+    "brand": "ErichKrause",
+    "vendor": "Office Space Market",
+    "price": 403,
+    "unit": "пачк.",
+    "deliveryDays": 11,
+    "stockStatus": "preorder",
+    "rating": 4.5,
+    "popularity": 51,
+    "tags": [
+      "ежедневная печать",
+      "A4",
+      "офис",
+      "бумага и канцелярия",
+      "офисная бумага a4"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "80 г/м2",
+      "Белизна": "153 CIE",
+      "Класс": "C"
+    },
+    "attributeKeywords": [
+      "a4",
+      "80",
+      "м2",
+      "153",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "daily_supply",
+        "weight": 1
+      },
+      {
+        "key": "economy",
+        "weight": 0.45
+      },
+      {
+        "key": "office_work",
+        "weight": 0.35
+      },
+      {
+        "key": "presentation",
+        "weight": 0.12
+      },
+      {
+        "key": "archive",
+        "weight": 0.15
+      }
+    ],
+    "imageHint": "Stacks of office paper with muted branding"
+  },
+  {
+    "id": "product-0071",
+    "sku": "TH-PAP-0071",
+    "title": "Бумага ErichKrause Prime A4",
+    "description": "Бумага и канцелярия ErichKrause бумага для презентаций. Повышенная белизна и плотность для отчетов и презентаций. Дает более уверенный вид печатным материалам для встреч с клиентами. Используется там, где бумага тоже работает на впечатление. Формат: A4, Плотность: 90 г/м2, Белизна: 165 CIE, Класс: A.",
+    "category": "paper",
+    "subcategory": "Бумага для презентаций",
+    "brand": "ErichKrause",
+    "vendor": "Print Office Trade",
+    "price": 674,
+    "unit": "пачк.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 60,
+    "tags": [
+      "повышенная белизна",
+      "презентации",
+      "клиентские материалы",
+      "бумага и канцелярия",
+      "бумага для презентаций"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "90 г/м2",
+      "Белизна": "165 CIE",
+      "Класс": "A"
+    },
+    "attributeKeywords": [
+      "a4",
+      "90",
+      "м2",
+      "165",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "presentation",
+        "weight": 1.12
+      },
+      {
+        "key": "color_print",
+        "weight": 0.4
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.2
+      },
+      {
+        "key": "archive",
+        "weight": 0.15
+      }
+    ],
+    "imageHint": "Bright white presentation paper with shadow detail"
+  },
+  {
+    "id": "product-0072",
+    "sku": "TH-PAP-0072",
+    "title": "Бумага ErichKrause Doc archive",
+    "description": "Бумага и канцелярия ErichKrause архивная бумага. Подходит для документов, которые будут храниться долго и часто архивироваться. Стабильная геометрия листа для потоковой печати договоров и приложений. Удобный выбор для архивных, кадровых и финансовых подразделений. Формат: A4, Плотность: 80 г/м2, Белизна: 158 CIE, Класс: A.",
+    "category": "paper",
+    "subcategory": "Архивная бумага",
+    "brand": "ErichKrause",
+    "vendor": "Print Office Trade",
+    "price": 530,
+    "unit": "пачк.",
+    "deliveryDays": 4,
+    "stockStatus": "limited",
+    "rating": 4.4,
+    "popularity": 53,
+    "tags": [
+      "архив",
+      "длительное хранение",
+      "документооборот",
+      "бумага и канцелярия",
+      "архивная бумага"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "80 г/м2",
+      "Белизна": "158 CIE",
+      "Класс": "A"
+    },
+    "attributeKeywords": [
+      "a4",
+      "80",
+      "м2",
+      "158",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "archive",
+        "weight": 1.15
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.45
+      },
+      {
+        "key": "economy",
+        "weight": 0.2
+      },
+      {
+        "key": "presentation",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Archival paper bundles in document storage room"
+  },
+  {
+    "id": "product-0073",
+    "sku": "TH-PAP-0073",
+    "title": "Бумага Canon Daily class C",
+    "description": "Бумага и канцелярия Canon офисная бумага a4. Стандартная офисная бумага для ежедневной печати и копирования. Подходит для принтеров, МФУ и внутренних документов. Оптимальна по стоимости владения для регулярных закупок. Формат: A4, Плотность: 80 г/м2, Белизна: 146 CIE, Класс: B.",
+    "category": "paper",
+    "subcategory": "Офисная бумага A4",
+    "brand": "Canon",
+    "vendor": "Office Space Market",
+    "price": 456,
+    "unit": "пачк.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.4,
+    "popularity": 53,
+    "tags": [
+      "ежедневная печать",
+      "A4",
+      "офис",
+      "бумага и канцелярия",
+      "офисная бумага a4"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "80 г/м2",
+      "Белизна": "146 CIE",
+      "Класс": "B"
+    },
+    "attributeKeywords": [
+      "a4",
+      "80",
+      "м2",
+      "146",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "daily_supply",
+        "weight": 1
+      },
+      {
+        "key": "economy",
+        "weight": 0.45
+      },
+      {
+        "key": "office_work",
+        "weight": 0.47
+      },
+      {
+        "key": "color_print",
+        "weight": 0.22
+      }
+    ],
+    "imageHint": "Stacks of office paper with muted branding"
+  },
+  {
+    "id": "product-0074",
+    "sku": "TH-PAP-0074",
+    "title": "Бумага Canon Client A4",
+    "description": "Бумага и канцелярия Canon бумага для презентаций. Повышенная белизна и плотность для отчетов и презентаций. Дает более уверенный вид печатным материалам для встреч с клиентами. Используется там, где бумага тоже работает на впечатление. Формат: A4, Плотность: 100 г/м2, Белизна: 165 CIE, Класс: A.",
+    "category": "paper",
+    "subcategory": "Бумага для презентаций",
+    "brand": "Canon",
+    "vendor": "Office Space Market",
+    "price": 647,
+    "unit": "пачк.",
+    "deliveryDays": 3,
+    "stockStatus": "limited",
+    "rating": 4.6,
+    "popularity": 58,
+    "tags": [
+      "повышенная белизна",
+      "презентации",
+      "клиентские материалы",
+      "бумага и канцелярия",
+      "бумага для презентаций"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "100 г/м2",
+      "Белизна": "165 CIE",
+      "Класс": "A"
+    },
+    "attributeKeywords": [
+      "a4",
+      "100",
+      "м2",
+      "165",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "presentation",
+        "weight": 1
+      },
+      {
+        "key": "color_print",
+        "weight": 0.62
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.2
+      },
+      {
+        "key": "office_work",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Bright white presentation paper with shadow detail"
+  },
+  {
+    "id": "product-0075",
+    "sku": "TH-PAP-0075",
+    "title": "Бумага Canon Long archive",
+    "description": "Бумага и канцелярия Canon архивная бумага. Подходит для документов, которые будут храниться долго и часто архивироваться. Стабильная геометрия листа для потоковой печати договоров и приложений. Удобный выбор для архивных, кадровых и финансовых подразделений. Формат: A4, Плотность: 90 г/м2, Белизна: 150 CIE, Класс: B.",
+    "category": "paper",
+    "subcategory": "Архивная бумага",
+    "brand": "Canon",
+    "vendor": "Office Space Market",
+    "price": 604,
+    "unit": "пачк.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.8,
+    "popularity": 51,
+    "tags": [
+      "архив",
+      "длительное хранение",
+      "документооборот",
+      "бумага и канцелярия",
+      "архивная бумага"
+    ],
+    "attributes": {
+      "Формат": "A4",
+      "Плотность": "90 г/м2",
+      "Белизна": "150 CIE",
+      "Класс": "B"
+    },
+    "attributeKeywords": [
+      "a4",
+      "90",
+      "м2",
+      "150",
+      "cie"
+    ],
+    "concepts": [
+      {
+        "key": "archive",
+        "weight": 1
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.45
+      },
+      {
+        "key": "economy",
+        "weight": 0.2
+      },
+      {
+        "key": "color_print",
+        "weight": 0.22
+      },
+      {
+        "key": "office_work",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Archival paper bundles in document storage room"
+  },
+  {
+    "id": "product-0076",
+    "sku": "TH-NET-0076",
+    "title": "Точка доступа MikroTik Hall Wi-Fi 6",
+    "description": "Сетевое оборудование MikroTik складская точка доступа. Дает стабильное покрытие в складских коридорах и зонах приемки. Подходит для терминалов сбора данных, инвентаризации и мобильных рабочих мест. Рассчитана на пыльные помещения и сложную геометрию склада. Стандарт: Wi-Fi 6, Радиус: 260 м, Питание: PoE, Монтаж: стена / потолок.",
+    "category": "networking",
+    "subcategory": "Складская точка доступа",
+    "brand": "MikroTik",
+    "vendor": "NetInfra Supply",
+    "price": 21460,
+    "unit": "шт.",
+    "deliveryDays": 6,
+    "stockStatus": "limited",
+    "rating": 4.6,
+    "popularity": 56,
+    "tags": [
+      "склад",
+      "Wi-Fi",
+      "широкое покрытие",
+      "ангар",
+      "сетевое оборудование",
+      "складская точка доступа"
+    ],
+    "attributes": {
+      "Стандарт": "Wi-Fi 6",
+      "Радиус": "260 м",
+      "Питание": "PoE",
+      "Монтаж": "стена / потолок"
+    },
+    "attributeKeywords": [
+      "wi-fi",
+      "260",
+      "poe",
+      "стена",
+      "потолок"
+    ],
+    "concepts": [
+      {
+        "key": "wifi_coverage",
+        "weight": 1
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 1
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.55
+      },
+      {
+        "key": "network_core",
+        "weight": 0.32
+      },
+      {
+        "key": "secure_vpn",
+        "weight": 0.2
+      }
+    ],
+    "imageHint": "Industrial Wi-Fi access point in warehouse aisle"
+  },
+  {
+    "id": "product-0077",
+    "sku": "TH-NET-0077",
+    "title": "Коммутатор MikroTik Transit SFP+",
+    "description": "Сетевое оборудование MikroTik коммутатор ядра. Закрывает роль центрального распределения трафика в офисе или филиале. Поддерживает сегментацию сети и подключение серверного оборудования. Когда важно, чтобы сеть выдерживала рост без хаотичных апгрейдов. Порты: 24x1G, Управление: L3, Питание: Redundant AC, Монтаж: стойка 1U.",
+    "category": "networking",
+    "subcategory": "Коммутатор ядра",
+    "brand": "MikroTik",
+    "vendor": "Северный Дистрибьютор",
+    "price": 46384,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 64,
+    "tags": [
+      "ядро сети",
+      "uplink",
+      "VLAN",
+      "корпоративная сеть",
+      "сетевое оборудование",
+      "коммутатор ядра"
+    ],
+    "attributes": {
+      "Порты": "24x1G",
+      "Управление": "L3",
+      "Питание": "Redundant AC",
+      "Монтаж": "стойка 1U"
+    },
+    "attributeKeywords": [
+      "24x1g",
+      "l3",
+      "redundant",
+      "ac",
+      "стойка",
+      "1u"
+    ],
+    "concepts": [
+      {
+        "key": "network_core",
+        "weight": 1.32
+      },
+      {
+        "key": "secure_vpn",
+        "weight": 0.6
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.8
+      }
+    ],
+    "imageHint": "Enterprise network switch with amber status LEDs"
+  },
+  {
+    "id": "product-0078",
+    "sku": "TH-NET-0078",
+    "title": "Маршрутизатор MikroTik Remote Secure",
+    "description": "Сетевое оборудование MikroTik vpn-маршрутизатор. Подходит для филиалов, удаленных офисов и защищенного доступа к корпоративным сервисам. Быстро поднимает туннели и не требует сложной поддержки в ежедневной эксплуатации. Удобный сценарий, когда нужны сеть и безопасность в одном устройстве. VPN: WireGuard / SSL VPN, Порты: 8x1G, Производительность: 2.5 Гбит/с, Монтаж: настольный.",
+    "category": "networking",
+    "subcategory": "VPN-маршрутизатор",
+    "brand": "MikroTik",
+    "vendor": "Северный Дистрибьютор",
+    "price": 35783,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 54,
+    "tags": [
+      "VPN",
+      "филиал",
+      "удаленный доступ",
+      "безопасность",
+      "сетевое оборудование",
+      "vpn-маршрутизатор"
+    ],
+    "attributes": {
+      "VPN": "WireGuard / SSL VPN",
+      "Порты": "8x1G",
+      "Производительность": "2.5 Гбит/с",
+      "Монтаж": "настольный"
+    },
+    "attributeKeywords": [
+      "wireguard",
+      "ssl",
+      "vpn",
+      "8x1g",
+      "2.5",
+      "гбит",
+      "настольный"
+    ],
+    "concepts": [
+      {
+        "key": "secure_vpn",
+        "weight": 1.2
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.7
+      },
+      {
+        "key": "office_work",
+        "weight": 0.25
+      },
+      {
+        "key": "network_core",
+        "weight": 0.32
+      }
+    ],
+    "imageHint": "Secure branch router with subtle industrial backdrop"
+  },
+  {
+    "id": "product-0079",
+    "sku": "TH-NET-0079",
+    "title": "Точка доступа TP-Link Zone Wi-Fi 6",
+    "description": "Сетевое оборудование TP-Link складская точка доступа. Дает стабильное покрытие в складских коридорах и зонах приемки. Подходит для терминалов сбора данных, инвентаризации и мобильных рабочих мест. Рассчитана на пыльные помещения и сложную геометрию склада. Стандарт: Wi-Fi 6, Радиус: 220 м, Питание: PoE+, Монтаж: потолок.",
+    "category": "networking",
+    "subcategory": "Складская точка доступа",
+    "brand": "TP-Link",
+    "vendor": "NetInfra Supply",
+    "price": 19439,
+    "unit": "шт.",
+    "deliveryDays": 7,
+    "stockStatus": "limited",
+    "rating": 4.8,
+    "popularity": 79,
+    "tags": [
+      "склад",
+      "Wi-Fi",
+      "широкое покрытие",
+      "ангар",
+      "сетевое оборудование",
+      "складская точка доступа"
+    ],
+    "attributes": {
+      "Стандарт": "Wi-Fi 6",
+      "Радиус": "220 м",
+      "Питание": "PoE+",
+      "Монтаж": "потолок"
+    },
+    "attributeKeywords": [
+      "wi-fi",
+      "220",
+      "poe+",
+      "потолок"
+    ],
+    "concepts": [
+      {
+        "key": "wifi_coverage",
+        "weight": 1.24
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 1
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.55
+      },
+      {
+        "key": "economy",
+        "weight": 0.14
+      }
+    ],
+    "imageHint": "Industrial Wi-Fi access point in warehouse aisle"
+  },
+  {
+    "id": "product-0080",
+    "sku": "TH-NET-0080",
+    "title": "Коммутатор TP-Link Transit 24G",
+    "description": "Сетевое оборудование TP-Link коммутатор ядра. Закрывает роль центрального распределения трафика в офисе или филиале. Поддерживает сегментацию сети и подключение серверного оборудования. Когда важно, чтобы сеть выдерживала рост без хаотичных апгрейдов. Порты: 24x1G, Управление: L3 Lite, Питание: Redundant AC, Монтаж: стойка 1U.",
+    "category": "networking",
+    "subcategory": "Коммутатор ядра",
+    "brand": "TP-Link",
+    "vendor": "B2B Digital Hub",
+    "price": 42429,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.1,
+    "popularity": 54,
+    "tags": [
+      "ядро сети",
+      "uplink",
+      "VLAN",
+      "корпоративная сеть",
+      "сетевое оборудование",
+      "коммутатор ядра"
+    ],
+    "attributes": {
+      "Порты": "24x1G",
+      "Управление": "L3 Lite",
+      "Питание": "Redundant AC",
+      "Монтаж": "стойка 1U"
+    },
+    "attributeKeywords": [
+      "24x1g",
+      "l3",
+      "lite",
+      "redundant",
+      "ac",
+      "стойка",
+      "1u"
+    ],
+    "concepts": [
+      {
+        "key": "network_core",
+        "weight": 1
+      },
+      {
+        "key": "secure_vpn",
+        "weight": 0.4
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.8
+      },
+      {
+        "key": "wifi_coverage",
+        "weight": 0.24
+      },
+      {
+        "key": "economy",
+        "weight": 0.14
+      }
+    ],
+    "imageHint": "Enterprise network switch with amber status LEDs"
+  },
+  {
+    "id": "product-0081",
+    "sku": "TH-NET-0081",
+    "title": "Маршрутизатор TP-Link Secure VPN",
+    "description": "Сетевое оборудование TP-Link vpn-маршрутизатор. Подходит для филиалов, удаленных офисов и защищенного доступа к корпоративным сервисам. Быстро поднимает туннели и не требует сложной поддержки в ежедневной эксплуатации. Удобный сценарий, когда нужны сеть и безопасность в одном устройстве. VPN: WireGuard / SSL VPN, Порты: 8x1G, Производительность: 2 Гбит/с, Монтаж: настольный.",
+    "category": "networking",
+    "subcategory": "VPN-маршрутизатор",
+    "brand": "TP-Link",
+    "vendor": "NetInfra Supply",
+    "price": 33451,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 84,
+    "tags": [
+      "VPN",
+      "филиал",
+      "удаленный доступ",
+      "безопасность",
+      "сетевое оборудование",
+      "vpn-маршрутизатор"
+    ],
+    "attributes": {
+      "VPN": "WireGuard / SSL VPN",
+      "Порты": "8x1G",
+      "Производительность": "2 Гбит/с",
+      "Монтаж": "настольный"
+    },
+    "attributeKeywords": [
+      "wireguard",
+      "ssl",
+      "vpn",
+      "8x1g",
+      "гбит",
+      "настольный"
+    ],
+    "concepts": [
+      {
+        "key": "secure_vpn",
+        "weight": 1
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.7
+      },
+      {
+        "key": "office_work",
+        "weight": 0.25
+      },
+      {
+        "key": "wifi_coverage",
+        "weight": 0.24
+      },
+      {
+        "key": "economy",
+        "weight": 0.14
+      }
+    ],
+    "imageHint": "Secure branch router with subtle industrial backdrop"
+  },
+  {
+    "id": "product-0082",
+    "sku": "TH-NET-0082",
+    "title": "Точка доступа Cisco Hall Outdoor",
+    "description": "Сетевое оборудование Cisco складская точка доступа. Дает стабильное покрытие в складских коридорах и зонах приемки. Подходит для терминалов сбора данных, инвентаризации и мобильных рабочих мест. Рассчитана на пыльные помещения и сложную геометрию склада. Стандарт: Wi-Fi 6E, Радиус: 180 м, Питание: PoE, Монтаж: мачта.",
+    "category": "networking",
+    "subcategory": "Складская точка доступа",
+    "brand": "Cisco",
+    "vendor": "B2B Digital Hub",
+    "price": 26608,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.2,
+    "popularity": 87,
+    "tags": [
+      "склад",
+      "Wi-Fi",
+      "широкое покрытие",
+      "ангар",
+      "сетевое оборудование",
+      "складская точка доступа"
+    ],
+    "attributes": {
+      "Стандарт": "Wi-Fi 6E",
+      "Радиус": "180 м",
+      "Питание": "PoE",
+      "Монтаж": "мачта"
+    },
+    "attributeKeywords": [
+      "wi-fi",
+      "6e",
+      "180",
+      "poe",
+      "мачта"
+    ],
+    "concepts": [
+      {
+        "key": "wifi_coverage",
+        "weight": 1
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 1
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.55
+      },
+      {
+        "key": "network_core",
+        "weight": 0.34
+      },
+      {
+        "key": "secure_vpn",
+        "weight": 0.22
+      }
+    ],
+    "imageHint": "Industrial Wi-Fi access point in warehouse aisle"
+  },
+  {
+    "id": "product-0083",
+    "sku": "TH-NET-0083",
+    "title": "Коммутатор Cisco Stack SFP+",
+    "description": "Сетевое оборудование Cisco коммутатор ядра. Закрывает роль центрального распределения трафика в офисе или филиале. Поддерживает сегментацию сети и подключение серверного оборудования. Когда важно, чтобы сеть выдерживала рост без хаотичных апгрейдов. Порты: 24x1G + 4xSFP+, Управление: L3, Питание: Redundant AC, Монтаж: стойка 1U.",
+    "category": "networking",
+    "subcategory": "Коммутатор ядра",
+    "brand": "Cisco",
+    "vendor": "NetInfra Supply",
+    "price": 56810,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.1,
+    "popularity": 55,
+    "tags": [
+      "ядро сети",
+      "uplink",
+      "VLAN",
+      "корпоративная сеть",
+      "сетевое оборудование",
+      "коммутатор ядра"
+    ],
+    "attributes": {
+      "Порты": "24x1G + 4xSFP+",
+      "Управление": "L3",
+      "Питание": "Redundant AC",
+      "Монтаж": "стойка 1U"
+    },
+    "attributeKeywords": [
+      "24x1g",
+      "4xsfp+",
+      "l3",
+      "redundant",
+      "ac",
+      "стойка",
+      "1u"
+    ],
+    "concepts": [
+      {
+        "key": "network_core",
+        "weight": 1.34
+      },
+      {
+        "key": "secure_vpn",
+        "weight": 0.62
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.8
+      }
+    ],
+    "imageHint": "Enterprise network switch with amber status LEDs"
+  },
+  {
+    "id": "product-0084",
+    "sku": "TH-NET-0084",
+    "title": "Маршрутизатор Cisco Secure Secure",
+    "description": "Сетевое оборудование Cisco vpn-маршрутизатор. Подходит для филиалов, удаленных офисов и защищенного доступа к корпоративным сервисам. Быстро поднимает туннели и не требует сложной поддержки в ежедневной эксплуатации. Удобный сценарий, когда нужны сеть и безопасность в одном устройстве. VPN: WireGuard / SSL VPN, Порты: 8x1G, Производительность: 2.5 Гбит/с, Монтаж: настольный.",
+    "category": "networking",
+    "subcategory": "VPN-маршрутизатор",
+    "brand": "Cisco",
+    "vendor": "NetInfra Supply",
+    "price": 41068,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "limited",
+    "rating": 4.4,
+    "popularity": 67,
+    "tags": [
+      "VPN",
+      "филиал",
+      "удаленный доступ",
+      "безопасность",
+      "сетевое оборудование",
+      "vpn-маршрутизатор"
+    ],
+    "attributes": {
+      "VPN": "WireGuard / SSL VPN",
+      "Порты": "8x1G",
+      "Производительность": "2.5 Гбит/с",
+      "Монтаж": "настольный"
+    },
+    "attributeKeywords": [
+      "wireguard",
+      "ssl",
+      "vpn",
+      "8x1g",
+      "2.5",
+      "гбит",
+      "настольный"
+    ],
+    "concepts": [
+      {
+        "key": "secure_vpn",
+        "weight": 1.22
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.7
+      },
+      {
+        "key": "office_work",
+        "weight": 0.25
+      },
+      {
+        "key": "network_core",
+        "weight": 0.34
+      }
+    ],
+    "imageHint": "Secure branch router with subtle industrial backdrop"
+  },
+  {
+    "id": "product-0085",
+    "sku": "TH-NET-0085",
+    "title": "Точка доступа Keenetic Zone PoE",
+    "description": "Сетевое оборудование Keenetic складская точка доступа. Дает стабильное покрытие в складских коридорах и зонах приемки. Подходит для терминалов сбора данных, инвентаризации и мобильных рабочих мест. Рассчитана на пыльные помещения и сложную геометрию склада. Стандарт: Wi-Fi 6, Радиус: 220 м, Питание: PoE, Монтаж: потолок.",
+    "category": "networking",
+    "subcategory": "Складская точка доступа",
+    "brand": "Keenetic",
+    "vendor": "NetInfra Supply",
+    "price": 23761,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.1,
+    "popularity": 49,
+    "tags": [
+      "склад",
+      "Wi-Fi",
+      "широкое покрытие",
+      "ангар",
+      "сетевое оборудование",
+      "складская точка доступа"
+    ],
+    "attributes": {
+      "Стандарт": "Wi-Fi 6",
+      "Радиус": "220 м",
+      "Питание": "PoE",
+      "Монтаж": "потолок"
+    },
+    "attributeKeywords": [
+      "wi-fi",
+      "220",
+      "poe",
+      "потолок"
+    ],
+    "concepts": [
+      {
+        "key": "wifi_coverage",
+        "weight": 1.18
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 1
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.55
+      },
+      {
+        "key": "secure_vpn",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Industrial Wi-Fi access point in warehouse aisle"
+  },
+  {
+    "id": "product-0086",
+    "sku": "TH-NET-0086",
+    "title": "Коммутатор Keenetic Core SFP+",
+    "description": "Сетевое оборудование Keenetic коммутатор ядра. Закрывает роль центрального распределения трафика в офисе или филиале. Поддерживает сегментацию сети и подключение серверного оборудования. Когда важно, чтобы сеть выдерживала рост без хаотичных апгрейдов. Порты: 24x1G + 4xSFP+, Управление: L3, Питание: AC, Монтаж: стойка 1U.",
+    "category": "networking",
+    "subcategory": "Коммутатор ядра",
+    "brand": "Keenetic",
+    "vendor": "Северный Дистрибьютор",
+    "price": 56279,
+    "unit": "шт.",
+    "deliveryDays": 5,
+    "stockStatus": "limited",
+    "rating": 4.5,
+    "popularity": 65,
+    "tags": [
+      "ядро сети",
+      "uplink",
+      "VLAN",
+      "корпоративная сеть",
+      "сетевое оборудование",
+      "коммутатор ядра"
+    ],
+    "attributes": {
+      "Порты": "24x1G + 4xSFP+",
+      "Управление": "L3",
+      "Питание": "AC",
+      "Монтаж": "стойка 1U"
+    },
+    "attributeKeywords": [
+      "24x1g",
+      "4xsfp+",
+      "l3",
+      "ac",
+      "стойка",
+      "1u"
+    ],
+    "concepts": [
+      {
+        "key": "network_core",
+        "weight": 1
+      },
+      {
+        "key": "secure_vpn",
+        "weight": 0.58
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.8
+      },
+      {
+        "key": "wifi_coverage",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Enterprise network switch with amber status LEDs"
+  },
+  {
+    "id": "product-0087",
+    "sku": "TH-NET-0087",
+    "title": "Маршрутизатор Keenetic Remote VPN",
+    "description": "Сетевое оборудование Keenetic vpn-маршрутизатор. Подходит для филиалов, удаленных офисов и защищенного доступа к корпоративным сервисам. Быстро поднимает туннели и не требует сложной поддержки в ежедневной эксплуатации. Удобный сценарий, когда нужны сеть и безопасность в одном устройстве. VPN: IPsec / OpenVPN, Порты: 8x1G, Производительность: 2.5 Гбит/с, Монтаж: стойка 1U.",
+    "category": "networking",
+    "subcategory": "VPN-маршрутизатор",
+    "brand": "Keenetic",
+    "vendor": "B2B Digital Hub",
+    "price": 30893,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4,
+    "popularity": 56,
+    "tags": [
+      "VPN",
+      "филиал",
+      "удаленный доступ",
+      "безопасность",
+      "сетевое оборудование",
+      "vpn-маршрутизатор"
+    ],
+    "attributes": {
+      "VPN": "IPsec / OpenVPN",
+      "Порты": "8x1G",
+      "Производительность": "2.5 Гбит/с",
+      "Монтаж": "стойка 1U"
+    },
+    "attributeKeywords": [
+      "ipsec",
+      "openvpn",
+      "8x1g",
+      "2.5",
+      "гбит",
+      "стойка",
+      "1u"
+    ],
+    "concepts": [
+      {
+        "key": "secure_vpn",
+        "weight": 1.18
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.7
+      },
+      {
+        "key": "office_work",
+        "weight": 0.25
+      },
+      {
+        "key": "wifi_coverage",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Secure branch router with subtle industrial backdrop"
+  },
+  {
+    "id": "product-0088",
+    "sku": "TH-NET-0088",
+    "title": "Точка доступа Ubiquiti Coverage Wi-Fi 6",
+    "description": "Сетевое оборудование Ubiquiti складская точка доступа. Дает стабильное покрытие в складских коридорах и зонах приемки. Подходит для терминалов сбора данных, инвентаризации и мобильных рабочих мест. Рассчитана на пыльные помещения и сложную геометрию склада. Стандарт: Wi-Fi 6E, Радиус: 260 м, Питание: PoE+, Монтаж: мачта.",
+    "category": "networking",
+    "subcategory": "Складская точка доступа",
+    "brand": "Ubiquiti",
+    "vendor": "B2B Digital Hub",
+    "price": 25032,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.7,
+    "popularity": 46,
+    "tags": [
+      "склад",
+      "Wi-Fi",
+      "широкое покрытие",
+      "ангар",
+      "сетевое оборудование",
+      "складская точка доступа"
+    ],
+    "attributes": {
+      "Стандарт": "Wi-Fi 6E",
+      "Радиус": "260 м",
+      "Питание": "PoE+",
+      "Монтаж": "мачта"
+    },
+    "attributeKeywords": [
+      "wi-fi",
+      "6e",
+      "260",
+      "poe+",
+      "мачта"
+    ],
+    "concepts": [
+      {
+        "key": "wifi_coverage",
+        "weight": 1.28
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 1.3
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.55
+      }
+    ],
+    "imageHint": "Industrial Wi-Fi access point in warehouse aisle"
+  },
+  {
+    "id": "product-0089",
+    "sku": "TH-NET-0089",
+    "title": "Коммутатор Ubiquiti Edge 24G",
+    "description": "Сетевое оборудование Ubiquiti коммутатор ядра. Закрывает роль центрального распределения трафика в офисе или филиале. Поддерживает сегментацию сети и подключение серверного оборудования. Когда важно, чтобы сеть выдерживала рост без хаотичных апгрейдов. Порты: 24x1G + 4xSFP+, Управление: L3, Питание: Redundant AC, Монтаж: стойка 1U.",
+    "category": "networking",
+    "subcategory": "Коммутатор ядра",
+    "brand": "Ubiquiti",
+    "vendor": "B2B Digital Hub",
+    "price": 53157,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.2,
+    "popularity": 80,
+    "tags": [
+      "ядро сети",
+      "uplink",
+      "VLAN",
+      "корпоративная сеть",
+      "сетевое оборудование",
+      "коммутатор ядра"
+    ],
+    "attributes": {
+      "Порты": "24x1G + 4xSFP+",
+      "Управление": "L3",
+      "Питание": "Redundant AC",
+      "Монтаж": "стойка 1U"
+    },
+    "attributeKeywords": [
+      "24x1g",
+      "4xsfp+",
+      "l3",
+      "redundant",
+      "ac",
+      "стойка",
+      "1u"
+    ],
+    "concepts": [
+      {
+        "key": "network_core",
+        "weight": 1
+      },
+      {
+        "key": "secure_vpn",
+        "weight": 0.4
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.8
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 0.3
+      },
+      {
+        "key": "wifi_coverage",
+        "weight": 0.28
+      }
+    ],
+    "imageHint": "Enterprise network switch with amber status LEDs"
+  },
+  {
+    "id": "product-0090",
+    "sku": "TH-NET-0090",
+    "title": "Маршрутизатор Ubiquiti Guard Secure",
+    "description": "Сетевое оборудование Ubiquiti vpn-маршрутизатор. Подходит для филиалов, удаленных офисов и защищенного доступа к корпоративным сервисам. Быстро поднимает туннели и не требует сложной поддержки в ежедневной эксплуатации. Удобный сценарий, когда нужны сеть и безопасность в одном устройстве. VPN: IPsec / WireGuard, Порты: 8x1G, Производительность: 2.5 Гбит/с, Монтаж: настольный.",
+    "category": "networking",
+    "subcategory": "VPN-маршрутизатор",
+    "brand": "Ubiquiti",
+    "vendor": "NetInfra Supply",
+    "price": 39901,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.4,
+    "popularity": 74,
+    "tags": [
+      "VPN",
+      "филиал",
+      "удаленный доступ",
+      "безопасность",
+      "сетевое оборудование",
+      "vpn-маршрутизатор"
+    ],
+    "attributes": {
+      "VPN": "IPsec / WireGuard",
+      "Порты": "8x1G",
+      "Производительность": "2.5 Гбит/с",
+      "Монтаж": "настольный"
+    },
+    "attributeKeywords": [
+      "ipsec",
+      "wireguard",
+      "8x1g",
+      "2.5",
+      "гбит",
+      "настольный"
+    ],
+    "concepts": [
+      {
+        "key": "secure_vpn",
+        "weight": 1
+      },
+      {
+        "key": "network_ready",
+        "weight": 0.7
+      },
+      {
+        "key": "office_work",
+        "weight": 0.25
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 0.3
+      },
+      {
+        "key": "wifi_coverage",
+        "weight": 0.28
+      }
+    ],
+    "imageHint": "Secure branch router with subtle industrial backdrop"
+  },
+  {
+    "id": "product-0091",
+    "sku": "TH-CLE-0091",
+    "title": "Средство Grass Care surface",
+    "description": "Уборка и химия Grass дезинфицирующее средство. Работает по офисным и чувствительным зонам, где нужна заметная дезинфекция. Подходит для столов, ручек, переговорных и процедурных кабинетов. Хороший баланс эффективности и удобства повседневного использования. Объем: 1 л, Формат: готовый раствор, Назначение: мебель / ручки, Аромат: мягкий цитрус.",
+    "category": "cleaning",
+    "subcategory": "Дезинфицирующее средство",
+    "brand": "Grass",
+    "vendor": "Med Supply Direct",
+    "price": 778,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4,
+    "popularity": 59,
+    "tags": [
+      "дезинфекция",
+      "кабинет",
+      "обработка поверхностей",
+      "уборка и химия",
+      "дезинфицирующее средство"
+    ],
+    "attributes": {
+      "Объем": "1 л",
+      "Формат": "готовый раствор",
+      "Назначение": "мебель / ручки",
+      "Аромат": "мягкий цитрус"
+    },
+    "attributeKeywords": [
+      "готовый",
+      "раствор",
+      "мебель",
+      "ручки",
+      "мягкий",
+      "цитрус"
+    ],
+    "concepts": [
+      {
+        "key": "deep_cleaning",
+        "weight": 1.24
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.65
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "economy",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Disinfectant bottle against clean laboratory backdrop"
+  },
+  {
+    "id": "product-0092",
+    "sku": "TH-CLE-0092",
+    "title": "Средство Grass Mild gentle",
+    "description": "Уборка и химия Grass гипоаллергенный очиститель. Подходит для пространств, где запах и агрессивная химия нежелательны. Используется в учебных, клиентских и open-space зонах. Оставляет чистоту без тяжелого химического следа. Объем: 1 л, Формат: концентрат, Назначение: повседневная уборка, Аромат: легкий травяной.",
+    "category": "cleaning",
+    "subcategory": "Гипоаллергенный очиститель",
+    "brand": "Grass",
+    "vendor": "CleanPro Supply",
+    "price": 750,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 67,
+    "tags": [
+      "без запаха",
+      "ежедневная уборка",
+      "полы",
+      "мягкий состав",
+      "уборка и химия",
+      "гипоаллергенный очиститель"
+    ],
+    "attributes": {
+      "Объем": "1 л",
+      "Формат": "концентрат",
+      "Назначение": "повседневная уборка",
+      "Аромат": "легкий травяной"
+    },
+    "attributeKeywords": [
+      "концентрат",
+      "повседневная",
+      "уборка",
+      "легкий",
+      "травяной"
+    ],
+    "concepts": [
+      {
+        "key": "hypoallergenic",
+        "weight": 1
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.7
+      },
+      {
+        "key": "economy",
+        "weight": 0.37
+      },
+      {
+        "key": "deep_cleaning",
+        "weight": 0.24
+      }
+    ],
+    "imageHint": "Minimal cleaning bottle with soft green label"
+  },
+  {
+    "id": "product-0093",
+    "sku": "TH-CLE-0093",
+    "title": "Средство Grass Heavy 5 л",
+    "description": "Уборка и химия Grass индустриальный очиститель. Справляется с интенсивными загрязнениями на складе и в сервисных помещениях. Используется там, где обычная офисная химия уже не тянет. Рационален для объектов с большой площадью и регулярной механизированной уборкой. Объем: 5 л, Формат: концентрат, Назначение: металл / бетон, Аромат: нейтральный.",
+    "category": "cleaning",
+    "subcategory": "Индустриальный очиститель",
+    "brand": "Grass",
+    "vendor": "CleanPro Supply",
+    "price": 1082,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4,
+    "popularity": 84,
+    "tags": [
+      "склад",
+      "масляные загрязнения",
+      "интенсивная уборка",
+      "уборка и химия",
+      "индустриальный очиститель"
+    ],
+    "attributes": {
+      "Объем": "5 л",
+      "Формат": "концентрат",
+      "Назначение": "металл / бетон",
+      "Аромат": "нейтральный"
+    },
+    "attributeKeywords": [
+      "концентрат",
+      "металл",
+      "бетон",
+      "нейтральный"
+    ],
+    "concepts": [
+      {
+        "key": "deep_cleaning",
+        "weight": 1.24
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 0.25
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "economy",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Industrial cleaner canister in warehouse utility area"
+  },
+  {
+    "id": "product-0094",
+    "sku": "TH-CLE-0094",
+    "title": "Средство Pro-Brite Steri pro",
+    "description": "Уборка и химия Pro-Brite дезинфицирующее средство. Работает по офисным и чувствительным зонам, где нужна заметная дезинфекция. Подходит для столов, ручек, переговорных и процедурных кабинетов. Хороший баланс эффективности и удобства повседневного использования. Объем: 1 л, Формат: готовый раствор, Назначение: оборудование, Аромат: мягкий цитрус.",
+    "category": "cleaning",
+    "subcategory": "Дезинфицирующее средство",
+    "brand": "Pro-Brite",
+    "vendor": "CleanPro Supply",
+    "price": 999,
+    "unit": "шт.",
+    "deliveryDays": 15,
+    "stockStatus": "preorder",
+    "rating": 4.1,
+    "popularity": 69,
+    "tags": [
+      "дезинфекция",
+      "кабинет",
+      "обработка поверхностей",
+      "уборка и химия",
+      "дезинфицирующее средство"
+    ],
+    "attributes": {
+      "Объем": "1 л",
+      "Формат": "готовый раствор",
+      "Назначение": "оборудование",
+      "Аромат": "мягкий цитрус"
+    },
+    "attributeKeywords": [
+      "готовый",
+      "раствор",
+      "оборудование",
+      "мягкий",
+      "цитрус"
+    ],
+    "concepts": [
+      {
+        "key": "deep_cleaning",
+        "weight": 1.21
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.65
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.45
+      }
+    ],
+    "imageHint": "Disinfectant bottle against clean laboratory backdrop"
+  },
+  {
+    "id": "product-0095",
+    "sku": "TH-CLE-0095",
+    "title": "Средство Pro-Brite Calm 5 л",
+    "description": "Уборка и химия Pro-Brite гипоаллергенный очиститель. Подходит для пространств, где запах и агрессивная химия нежелательны. Используется в учебных, клиентских и open-space зонах. Оставляет чистоту без тяжелого химического следа. Объем: 1 л, Формат: концентрат, Назначение: полы, Аромат: легкий травяной.",
+    "category": "cleaning",
+    "subcategory": "Гипоаллергенный очиститель",
+    "brand": "Pro-Brite",
+    "vendor": "Office Space Market",
+    "price": 633,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.9,
+    "popularity": 67,
+    "tags": [
+      "без запаха",
+      "ежедневная уборка",
+      "полы",
+      "мягкий состав",
+      "уборка и химия",
+      "гипоаллергенный очиститель"
+    ],
+    "attributes": {
+      "Объем": "1 л",
+      "Формат": "концентрат",
+      "Назначение": "полы",
+      "Аромат": "легкий травяной"
+    },
+    "attributeKeywords": [
+      "концентрат",
+      "полы",
+      "легкий",
+      "травяной"
+    ],
+    "concepts": [
+      {
+        "key": "hypoallergenic",
+        "weight": 1
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.8
+      },
+      {
+        "key": "economy",
+        "weight": 0.25
+      },
+      {
+        "key": "deep_cleaning",
+        "weight": 0.21
+      }
+    ],
+    "imageHint": "Minimal cleaning bottle with soft green label"
+  },
+  {
+    "id": "product-0096",
+    "sku": "TH-CLE-0096",
+    "title": "Средство Pro-Brite Heavy industrial",
+    "description": "Уборка и химия Pro-Brite индустриальный очиститель. Справляется с интенсивными загрязнениями на складе и в сервисных помещениях. Используется там, где обычная офисная химия уже не тянет. Рационален для объектов с большой площадью и регулярной механизированной уборкой. Объем: 10 л, Формат: концентрат, Назначение: погрузочная зона, Аромат: технический свежий.",
+    "category": "cleaning",
+    "subcategory": "Индустриальный очиститель",
+    "brand": "Pro-Brite",
+    "vendor": "Office Space Market",
+    "price": 1187,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4,
+    "popularity": 88,
+    "tags": [
+      "склад",
+      "масляные загрязнения",
+      "интенсивная уборка",
+      "уборка и химия",
+      "индустриальный очиститель"
+    ],
+    "attributes": {
+      "Объем": "10 л",
+      "Формат": "концентрат",
+      "Назначение": "погрузочная зона",
+      "Аромат": "технический свежий"
+    },
+    "attributeKeywords": [
+      "10",
+      "концентрат",
+      "погрузочная",
+      "зона",
+      "технический",
+      "свежий"
+    ],
+    "concepts": [
+      {
+        "key": "deep_cleaning",
+        "weight": 1.21
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 0.25
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.1
+      }
+    ],
+    "imageHint": "Industrial cleaner canister in warehouse utility area"
+  },
+  {
+    "id": "product-0097",
+    "sku": "TH-CLE-0097",
+    "title": "Средство Kiehl Shield 1 л",
+    "description": "Уборка и химия Kiehl дезинфицирующее средство. Работает по офисным и чувствительным зонам, где нужна заметная дезинфекция. Подходит для столов, ручек, переговорных и процедурных кабинетов. Хороший баланс эффективности и удобства повседневного использования. Объем: 5 л, Формат: готовый раствор, Назначение: оборудование, Аромат: мягкий цитрус.",
+    "category": "cleaning",
+    "subcategory": "Дезинфицирующее средство",
+    "brand": "Kiehl",
+    "vendor": "Office Space Market",
+    "price": 986,
+    "unit": "шт.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 49,
+    "tags": [
+      "дезинфекция",
+      "кабинет",
+      "обработка поверхностей",
+      "уборка и химия",
+      "дезинфицирующее средство"
+    ],
+    "attributes": {
+      "Объем": "5 л",
+      "Формат": "готовый раствор",
+      "Назначение": "оборудование",
+      "Аромат": "мягкий цитрус"
+    },
+    "attributeKeywords": [
+      "готовый",
+      "раствор",
+      "оборудование",
+      "мягкий",
+      "цитрус"
+    ],
+    "concepts": [
+      {
+        "key": "deep_cleaning",
+        "weight": 1
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.65
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "hypoallergenic",
+        "weight": 0.2
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.08
+      }
+    ],
+    "imageHint": "Disinfectant bottle against clean laboratory backdrop"
+  },
+  {
+    "id": "product-0098",
+    "sku": "TH-CLE-0098",
+    "title": "Средство Kiehl Eco gentle",
+    "description": "Уборка и химия Kiehl гипоаллергенный очиститель. Подходит для пространств, где запах и агрессивная химия нежелательны. Используется в учебных, клиентских и open-space зонах. Оставляет чистоту без тяжелого химического следа. Объем: 5 л, Формат: концентрат, Назначение: детские / учебные зоны, Аромат: легкий травяной.",
+    "category": "cleaning",
+    "subcategory": "Гипоаллергенный очиститель",
+    "brand": "Kiehl",
+    "vendor": "CleanPro Supply",
+    "price": 853,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.8,
+    "popularity": 75,
+    "tags": [
+      "без запаха",
+      "ежедневная уборка",
+      "полы",
+      "мягкий состав",
+      "уборка и химия",
+      "гипоаллергенный очиститель"
+    ],
+    "attributes": {
+      "Объем": "5 л",
+      "Формат": "концентрат",
+      "Назначение": "детские / учебные зоны",
+      "Аромат": "легкий травяной"
+    },
+    "attributeKeywords": [
+      "концентрат",
+      "детские",
+      "учебные",
+      "зоны",
+      "легкий",
+      "травяной"
+    ],
+    "concepts": [
+      {
+        "key": "hypoallergenic",
+        "weight": 1.2
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.7
+      },
+      {
+        "key": "economy",
+        "weight": 0.25
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.08
+      }
+    ],
+    "imageHint": "Minimal cleaning bottle with soft green label"
+  },
+  {
+    "id": "product-0099",
+    "sku": "TH-CLE-0099",
+    "title": "Средство Kiehl Steel industrial",
+    "description": "Уборка и химия Kiehl индустриальный очиститель. Справляется с интенсивными загрязнениями на складе и в сервисных помещениях. Используется там, где обычная офисная химия уже не тянет. Рационален для объектов с большой площадью и регулярной механизированной уборкой. Объем: 10 л, Формат: концентрат, Назначение: погрузочная зона, Аромат: технический свежий.",
+    "category": "cleaning",
+    "subcategory": "Индустриальный очиститель",
+    "brand": "Kiehl",
+    "vendor": "Med Supply Direct",
+    "price": 1278,
+    "unit": "шт.",
+    "deliveryDays": 13,
+    "stockStatus": "preorder",
+    "rating": 4.1,
+    "popularity": 84,
+    "tags": [
+      "склад",
+      "масляные загрязнения",
+      "интенсивная уборка",
+      "уборка и химия",
+      "индустриальный очиститель"
+    ],
+    "attributes": {
+      "Объем": "10 л",
+      "Формат": "концентрат",
+      "Назначение": "погрузочная зона",
+      "Аромат": "технический свежий"
+    },
+    "attributeKeywords": [
+      "10",
+      "концентрат",
+      "погрузочная",
+      "зона",
+      "технический",
+      "свежий"
+    ],
+    "concepts": [
+      {
+        "key": "deep_cleaning",
+        "weight": 1
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 0.25
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "hypoallergenic",
+        "weight": 0.2
+      },
+      {
+        "key": "premium_experience",
+        "weight": 0.08
+      }
+    ],
+    "imageHint": "Industrial cleaner canister in warehouse utility area"
+  },
+  {
+    "id": "product-0100",
+    "sku": "TH-CLE-0100",
+    "title": "Средство Ecover Shield 1 л",
+    "description": "Уборка и химия Ecover дезинфицирующее средство. Работает по офисным и чувствительным зонам, где нужна заметная дезинфекция. Подходит для столов, ручек, переговорных и процедурных кабинетов. Хороший баланс эффективности и удобства повседневного использования. Объем: 5 л, Формат: готовый раствор, Назначение: поверхности, Аромат: без отдушки.",
+    "category": "cleaning",
+    "subcategory": "Дезинфицирующее средство",
+    "brand": "Ecover",
+    "vendor": "CleanPro Supply",
+    "price": 1011,
+    "unit": "шт.",
+    "deliveryDays": 8,
+    "stockStatus": "preorder",
+    "rating": 4.8,
+    "popularity": 70,
+    "tags": [
+      "дезинфекция",
+      "кабинет",
+      "обработка поверхностей",
+      "уборка и химия",
+      "дезинфицирующее средство"
+    ],
+    "attributes": {
+      "Объем": "5 л",
+      "Формат": "готовый раствор",
+      "Назначение": "поверхности",
+      "Аромат": "без отдушки"
+    },
+    "attributeKeywords": [
+      "готовый",
+      "раствор",
+      "поверхности",
+      "без",
+      "отдушки"
+    ],
+    "concepts": [
+      {
+        "key": "deep_cleaning",
+        "weight": 1
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.65
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.47
+      },
+      {
+        "key": "hypoallergenic",
+        "weight": 0.28
+      }
+    ],
+    "imageHint": "Disinfectant bottle against clean laboratory backdrop"
+  },
+  {
+    "id": "product-0101",
+    "sku": "TH-CLE-0101",
+    "title": "Средство Ecover Mild gentle",
+    "description": "Уборка и химия Ecover гипоаллергенный очиститель. Подходит для пространств, где запах и агрессивная химия нежелательны. Используется в учебных, клиентских и open-space зонах. Оставляет чистоту без тяжелого химического следа. Объем: 1 л, Формат: концентрат, Назначение: полы, Аромат: легкий травяной.",
+    "category": "cleaning",
+    "subcategory": "Гипоаллергенный очиститель",
+    "brand": "Ecover",
+    "vendor": "Office Space Market",
+    "price": 686,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.3,
+    "popularity": 66,
+    "tags": [
+      "без запаха",
+      "ежедневная уборка",
+      "полы",
+      "мягкий состав",
+      "уборка и химия",
+      "гипоаллергенный очиститель"
+    ],
+    "attributes": {
+      "Объем": "1 л",
+      "Формат": "концентрат",
+      "Назначение": "полы",
+      "Аромат": "легкий травяной"
+    },
+    "attributeKeywords": [
+      "концентрат",
+      "полы",
+      "легкий",
+      "травяной"
+    ],
+    "concepts": [
+      {
+        "key": "hypoallergenic",
+        "weight": 1.28
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.82
+      },
+      {
+        "key": "economy",
+        "weight": 0.25
+      }
+    ],
+    "imageHint": "Minimal cleaning bottle with soft green label"
+  },
+  {
+    "id": "product-0102",
+    "sku": "TH-CLE-0102",
+    "title": "Средство Ecover Batch 5 л",
+    "description": "Уборка и химия Ecover индустриальный очиститель. Справляется с интенсивными загрязнениями на складе и в сервисных помещениях. Используется там, где обычная офисная химия уже не тянет. Рационален для объектов с большой площадью и регулярной механизированной уборкой. Объем: 5 л, Формат: концентрат, Назначение: погрузочная зона, Аромат: технический свежий.",
+    "category": "cleaning",
+    "subcategory": "Индустриальный очиститель",
+    "brand": "Ecover",
+    "vendor": "Med Supply Direct",
+    "price": 1255,
+    "unit": "шт.",
+    "deliveryDays": 7,
+    "stockStatus": "limited",
+    "rating": 4.7,
+    "popularity": 53,
+    "tags": [
+      "склад",
+      "масляные загрязнения",
+      "интенсивная уборка",
+      "уборка и химия",
+      "индустриальный очиститель"
+    ],
+    "attributes": {
+      "Объем": "5 л",
+      "Формат": "концентрат",
+      "Назначение": "погрузочная зона",
+      "Аромат": "технический свежий"
+    },
+    "attributeKeywords": [
+      "концентрат",
+      "погрузочная",
+      "зона",
+      "технический",
+      "свежий"
+    ],
+    "concepts": [
+      {
+        "key": "deep_cleaning",
+        "weight": 1
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 0.25
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "hypoallergenic",
+        "weight": 0.28
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.12
+      }
+    ],
+    "imageHint": "Industrial cleaner canister in warehouse utility area"
+  },
+  {
+    "id": "product-0103",
+    "sku": "TH-CLE-0103",
+    "title": "Средство Hartmann Care 1 л",
+    "description": "Уборка и химия Hartmann дезинфицирующее средство. Работает по офисным и чувствительным зонам, где нужна заметная дезинфекция. Подходит для столов, ручек, переговорных и процедурных кабинетов. Хороший баланс эффективности и удобства повседневного использования. Объем: 5 л, Формат: концентрат, Назначение: оборудование, Аромат: нейтральный.",
+    "category": "cleaning",
+    "subcategory": "Дезинфицирующее средство",
+    "brand": "Hartmann",
+    "vendor": "Office Space Market",
+    "price": 1028,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "limited",
+    "rating": 4.6,
+    "popularity": 76,
+    "tags": [
+      "дезинфекция",
+      "кабинет",
+      "обработка поверхностей",
+      "уборка и химия",
+      "дезинфицирующее средство"
+    ],
+    "attributes": {
+      "Объем": "5 л",
+      "Формат": "концентрат",
+      "Назначение": "оборудование",
+      "Аромат": "нейтральный"
+    },
+    "attributeKeywords": [
+      "концентрат",
+      "оборудование",
+      "нейтральный"
+    ],
+    "concepts": [
+      {
+        "key": "deep_cleaning",
+        "weight": 1
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.93
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Disinfectant bottle against clean laboratory backdrop"
+  },
+  {
+    "id": "product-0104",
+    "sku": "TH-CLE-0104",
+    "title": "Средство Hartmann Eco daily",
+    "description": "Уборка и химия Hartmann гипоаллергенный очиститель. Подходит для пространств, где запах и агрессивная химия нежелательны. Используется в учебных, клиентских и open-space зонах. Оставляет чистоту без тяжелого химического следа. Объем: 1 л, Формат: концентрат, Назначение: полы, Аромат: без запаха.",
+    "category": "cleaning",
+    "subcategory": "Гипоаллергенный очиститель",
+    "brand": "Hartmann",
+    "vendor": "CleanPro Supply",
+    "price": 819,
+    "unit": "шт.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.2,
+    "popularity": 51,
+    "tags": [
+      "без запаха",
+      "ежедневная уборка",
+      "полы",
+      "мягкий состав",
+      "уборка и химия",
+      "гипоаллергенный очиститель"
+    ],
+    "attributes": {
+      "Объем": "1 л",
+      "Формат": "концентрат",
+      "Назначение": "полы",
+      "Аромат": "без запаха"
+    },
+    "attributeKeywords": [
+      "концентрат",
+      "полы",
+      "без",
+      "запаха"
+    ],
+    "concepts": [
+      {
+        "key": "hypoallergenic",
+        "weight": 1
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.7
+      },
+      {
+        "key": "economy",
+        "weight": 0.25
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.28
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Minimal cleaning bottle with soft green label"
+  },
+  {
+    "id": "product-0105",
+    "sku": "TH-CLE-0105",
+    "title": "Средство Hartmann Steel strong",
+    "description": "Уборка и химия Hartmann индустриальный очиститель. Справляется с интенсивными загрязнениями на складе и в сервисных помещениях. Используется там, где обычная офисная химия уже не тянет. Рационален для объектов с большой площадью и регулярной механизированной уборкой. Объем: 5 л, Формат: концентрат, Назначение: погрузочная зона, Аромат: нейтральный.",
+    "category": "cleaning",
+    "subcategory": "Индустриальный очиститель",
+    "brand": "Hartmann",
+    "vendor": "Office Space Market",
+    "price": 1254,
+    "unit": "шт.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 74,
+    "tags": [
+      "склад",
+      "масляные загрязнения",
+      "интенсивная уборка",
+      "уборка и химия",
+      "индустриальный очиститель"
+    ],
+    "attributes": {
+      "Объем": "5 л",
+      "Формат": "концентрат",
+      "Назначение": "погрузочная зона",
+      "Аромат": "нейтральный"
+    },
+    "attributeKeywords": [
+      "концентрат",
+      "погрузочная",
+      "зона",
+      "нейтральный"
+    ],
+    "concepts": [
+      {
+        "key": "deep_cleaning",
+        "weight": 1
+      },
+      {
+        "key": "warehouse_coverage",
+        "weight": 0.25
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.28
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Industrial cleaner canister in warehouse utility area"
+  },
+  {
+    "id": "product-0106",
+    "sku": "TH-MED-0106",
+    "title": "Перчатки Hartmann Care 100 шт",
+    "description": "Медицинские расходники Hartmann нитриловые перчатки. Безлатексный вариант для процедур, уборки и лабораторных задач. Удобны при длительном ношении и не раздражают кожу. Хорошо подходят для регулярной закупки расходников в клинику. Размер: M, Материал: нитрил, Стерильность: нестерильные, Цвет: черный.",
+    "category": "medical",
+    "subcategory": "Нитриловые перчатки",
+    "brand": "Hartmann",
+    "vendor": "Med Supply Direct",
+    "price": 1174,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.7,
+    "popularity": 62,
+    "tags": [
+      "нитрил",
+      "безлатексные",
+      "клиника",
+      "расходник",
+      "медицинские расходники",
+      "нитриловые перчатки"
+    ],
+    "attributes": {
+      "Размер": "M",
+      "Материал": "нитрил",
+      "Стерильность": "нестерильные",
+      "Цвет": "черный"
+    },
+    "attributeKeywords": [
+      "нитрил",
+      "нестерильные",
+      "черный"
+    ],
+    "concepts": [
+      {
+        "key": "medical_grade",
+        "weight": 1.18
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.98
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.55
+      }
+    ],
+    "imageHint": "Nitrile gloves box with clinical blue accent"
+  },
+  {
+    "id": "product-0107",
+    "sku": "TH-MED-0107",
+    "title": "Салфетки Hartmann Prime 50 шт",
+    "description": "Медицинские расходники Hartmann стерильные салфетки. Нужны там, где расходники должны быть предсказуемыми и чистыми. Подходят для процедурных кабинетов и перевязочных зон. Компактный формат для ежедневного медицинского контура. Размер: 15x15 см, Материал: нетканый материал, Стерильность: стерильные, Цвет: белый.",
+    "category": "medical",
+    "subcategory": "Стерильные салфетки",
+    "brand": "Hartmann",
+    "vendor": "B2B Healthcare Hub",
+    "price": 769,
+    "unit": "упак.",
+    "deliveryDays": 9,
+    "stockStatus": "preorder",
+    "rating": 4.8,
+    "popularity": 88,
+    "tags": [
+      "стерильно",
+      "процедурная",
+      "одноразовые",
+      "медицинские расходники",
+      "стерильные салфетки"
+    ],
+    "attributes": {
+      "Размер": "15x15 см",
+      "Материал": "нетканый материал",
+      "Стерильность": "стерильные",
+      "Цвет": "белый"
+    },
+    "attributeKeywords": [
+      "15x15",
+      "см",
+      "нетканый",
+      "материал",
+      "стерильные",
+      "белый"
+    ],
+    "concepts": [
+      {
+        "key": "sterile",
+        "weight": 1
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.98
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Sterile wipes pack on minimal clinical tray"
+  },
+  {
+    "id": "product-0108",
+    "sku": "TH-MED-0108",
+    "title": "Маски Hartmann Air 3 ply",
+    "description": "Медицинские расходники Hartmann медицинские маски. Рациональный расходник для регистратур, приемных и процедурных зон. Поставляется партиями и закрывает ежедневную операционную потребность. Удобный выбор, когда важны объем и предсказуемость поставки. Размер: 17.5 x 9.5 см, Материал: 3 слоя, Стерильность: нестерильные, Цвет: голубой.",
+    "category": "medical",
+    "subcategory": "Медицинские маски",
+    "brand": "Hartmann",
+    "vendor": "CleanPro Supply",
+    "price": 681,
+    "unit": "упак.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.2,
+    "popularity": 46,
+    "tags": [
+      "маски",
+      "опт",
+      "клиника",
+      "расходник",
+      "медицинские расходники",
+      "медицинские маски"
+    ],
+    "attributes": {
+      "Размер": "17.5 x 9.5 см",
+      "Материал": "3 слоя",
+      "Стерильность": "нестерильные",
+      "Цвет": "голубой"
+    },
+    "attributeKeywords": [
+      "17.5",
+      "9.5",
+      "см",
+      "слоя",
+      "нестерильные",
+      "голубой"
+    ],
+    "concepts": [
+      {
+        "key": "medical_grade",
+        "weight": 1.08
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.85
+      },
+      {
+        "key": "economy",
+        "weight": 0.35
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Bulk medical masks with soft clinical lighting"
+  },
+  {
+    "id": "product-0109",
+    "sku": "TH-MED-0109",
+    "title": "Перчатки Benovy Care нитрил",
+    "description": "Медицинские расходники Benovy нитриловые перчатки. Безлатексный вариант для процедур, уборки и лабораторных задач. Удобны при длительном ношении и не раздражают кожу. Хорошо подходят для регулярной закупки расходников в клинику. Размер: L, Материал: нитрил, Стерильность: нестерильные, Цвет: синий.",
+    "category": "medical",
+    "subcategory": "Нитриловые перчатки",
+    "brand": "Benovy",
+    "vendor": "CleanPro Supply",
+    "price": 928,
+    "unit": "упак.",
+    "deliveryDays": 4,
+    "stockStatus": "limited",
+    "rating": 4.3,
+    "popularity": 53,
+    "tags": [
+      "нитрил",
+      "безлатексные",
+      "клиника",
+      "расходник",
+      "медицинские расходники",
+      "нитриловые перчатки"
+    ],
+    "attributes": {
+      "Размер": "L",
+      "Материал": "нитрил",
+      "Стерильность": "нестерильные",
+      "Цвет": "синий"
+    },
+    "attributeKeywords": [
+      "нитрил",
+      "нестерильные",
+      "синий"
+    ],
+    "concepts": [
+      {
+        "key": "medical_grade",
+        "weight": 0.9
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.8
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.77
+      },
+      {
+        "key": "economy",
+        "weight": 0.1
+      }
+    ],
+    "imageHint": "Nitrile gloves box with clinical blue accent"
+  },
+  {
+    "id": "product-0110",
+    "sku": "TH-MED-0110",
+    "title": "Салфетки Benovy Medi sterile",
+    "description": "Медицинские расходники Benovy стерильные салфетки. Нужны там, где расходники должны быть предсказуемыми и чистыми. Подходят для процедурных кабинетов и перевязочных зон. Компактный формат для ежедневного медицинского контура. Размер: 10x10 см, Материал: спанлейс, Стерильность: стерильные, Цвет: белый.",
+    "category": "medical",
+    "subcategory": "Стерильные салфетки",
+    "brand": "Benovy",
+    "vendor": "Med Supply Direct",
+    "price": 732,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.5,
+    "popularity": 53,
+    "tags": [
+      "стерильно",
+      "процедурная",
+      "одноразовые",
+      "медицинские расходники",
+      "стерильные салфетки"
+    ],
+    "attributes": {
+      "Размер": "10x10 см",
+      "Материал": "спанлейс",
+      "Стерильность": "стерильные",
+      "Цвет": "белый"
+    },
+    "attributeKeywords": [
+      "10x10",
+      "см",
+      "спанлейс",
+      "стерильные",
+      "белый"
+    ],
+    "concepts": [
+      {
+        "key": "sterile",
+        "weight": 1
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.7
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.22
+      },
+      {
+        "key": "economy",
+        "weight": 0.1
+      }
+    ],
+    "imageHint": "Sterile wipes pack on minimal clinical tray"
+  },
+  {
+    "id": "product-0111",
+    "sku": "TH-MED-0111",
+    "title": "Маски Benovy Daily 50 шт",
+    "description": "Медицинские расходники Benovy медицинские маски. Рациональный расходник для регистратур, приемных и процедурных зон. Поставляется партиями и закрывает ежедневную операционную потребность. Удобный выбор, когда важны объем и предсказуемость поставки. Размер: 17.5 x 9.5 см, Материал: 4 слоя, Стерильность: нестерильные, Цвет: белый.",
+    "category": "medical",
+    "subcategory": "Медицинские маски",
+    "brand": "Benovy",
+    "vendor": "Med Supply Direct",
+    "price": 469,
+    "unit": "упак.",
+    "deliveryDays": 6,
+    "stockStatus": "limited",
+    "rating": 4.2,
+    "popularity": 62,
+    "tags": [
+      "маски",
+      "опт",
+      "клиника",
+      "расходник",
+      "медицинские расходники",
+      "медицинские маски"
+    ],
+    "attributes": {
+      "Размер": "17.5 x 9.5 см",
+      "Материал": "4 слоя",
+      "Стерильность": "нестерильные",
+      "Цвет": "белый"
+    },
+    "attributeKeywords": [
+      "17.5",
+      "9.5",
+      "см",
+      "слоя",
+      "нестерильные",
+      "белый"
+    ],
+    "concepts": [
+      {
+        "key": "medical_grade",
+        "weight": 0.8
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 1.07
+      },
+      {
+        "key": "economy",
+        "weight": 0.45
+      }
+    ],
+    "imageHint": "Bulk medical masks with soft clinical lighting"
+  },
+  {
+    "id": "product-0112",
+    "sku": "TH-MED-0112",
+    "title": "Перчатки Medicom Safe powder free",
+    "description": "Медицинские расходники Medicom нитриловые перчатки. Безлатексный вариант для процедур, уборки и лабораторных задач. Удобны при длительном ношении и не раздражают кожу. Хорошо подходят для регулярной закупки расходников в клинику. Размер: S, Материал: нитрил, Стерильность: нестерильные, Цвет: фиолетовый.",
+    "category": "medical",
+    "subcategory": "Нитриловые перчатки",
+    "brand": "Medicom",
+    "vendor": "Med Supply Direct",
+    "price": 1039,
+    "unit": "упак.",
+    "deliveryDays": 7,
+    "stockStatus": "limited",
+    "rating": 4.2,
+    "popularity": 48,
+    "tags": [
+      "нитрил",
+      "безлатексные",
+      "клиника",
+      "расходник",
+      "медицинские расходники",
+      "нитриловые перчатки"
+    ],
+    "attributes": {
+      "Размер": "S",
+      "Материал": "нитрил",
+      "Стерильность": "нестерильные",
+      "Цвет": "фиолетовый"
+    },
+    "attributeKeywords": [
+      "нитрил",
+      "нестерильные",
+      "фиолетовый"
+    ],
+    "concepts": [
+      {
+        "key": "medical_grade",
+        "weight": 1.12
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.8
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.55
+      },
+      {
+        "key": "sterile",
+        "weight": 0.24
+      }
+    ],
+    "imageHint": "Nitrile gloves box with clinical blue accent"
+  },
+  {
+    "id": "product-0113",
+    "sku": "TH-MED-0113",
+    "title": "Салфетки Medicom Clinic sterile",
+    "description": "Медицинские расходники Medicom стерильные салфетки. Нужны там, где расходники должны быть предсказуемыми и чистыми. Подходят для процедурных кабинетов и перевязочных зон. Компактный формат для ежедневного медицинского контура. Размер: 10x10 см, Материал: спанлейс, Стерильность: стерильные, Цвет: белый.",
+    "category": "medical",
+    "subcategory": "Стерильные салфетки",
+    "brand": "Medicom",
+    "vendor": "Med Supply Direct",
+    "price": 681,
+    "unit": "упак.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.4,
+    "popularity": 51,
+    "tags": [
+      "стерильно",
+      "процедурная",
+      "одноразовые",
+      "медицинские расходники",
+      "стерильные салфетки"
+    ],
+    "attributes": {
+      "Размер": "10x10 см",
+      "Материал": "спанлейс",
+      "Стерильность": "стерильные",
+      "Цвет": "белый"
+    },
+    "attributeKeywords": [
+      "10x10",
+      "см",
+      "спанлейс",
+      "стерильные",
+      "белый"
+    ],
+    "concepts": [
+      {
+        "key": "sterile",
+        "weight": 1.24
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.92
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.35
+      }
+    ],
+    "imageHint": "Sterile wipes pack on minimal clinical tray"
+  },
+  {
+    "id": "product-0114",
+    "sku": "TH-MED-0114",
+    "title": "Маски Medicom Daily 3 ply",
+    "description": "Медицинские расходники Medicom медицинские маски. Рациональный расходник для регистратур, приемных и процедурных зон. Поставляется партиями и закрывает ежедневную операционную потребность. Удобный выбор, когда важны объем и предсказуемость поставки. Размер: 17.5 x 9.5 см, Материал: 4 слоя, Стерильность: нестерильные, Цвет: белый.",
+    "category": "medical",
+    "subcategory": "Медицинские маски",
+    "brand": "Medicom",
+    "vendor": "CleanPro Supply",
+    "price": 601,
+    "unit": "упак.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 54,
+    "tags": [
+      "маски",
+      "опт",
+      "клиника",
+      "расходник",
+      "медицинские расходники",
+      "медицинские маски"
+    ],
+    "attributes": {
+      "Размер": "17.5 x 9.5 см",
+      "Материал": "4 слоя",
+      "Стерильность": "нестерильные",
+      "Цвет": "белый"
+    },
+    "attributeKeywords": [
+      "17.5",
+      "9.5",
+      "см",
+      "слоя",
+      "нестерильные",
+      "белый"
+    ],
+    "concepts": [
+      {
+        "key": "medical_grade",
+        "weight": 1.02
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.85
+      },
+      {
+        "key": "economy",
+        "weight": 0.35
+      },
+      {
+        "key": "sterile",
+        "weight": 0.24
+      }
+    ],
+    "imageHint": "Bulk medical masks with soft clinical lighting"
+  },
+  {
+    "id": "product-0115",
+    "sku": "TH-MED-0115",
+    "title": "Перчатки Kimberly-Clark Medi 100 шт",
+    "description": "Медицинские расходники Kimberly-Clark нитриловые перчатки. Безлатексный вариант для процедур, уборки и лабораторных задач. Удобны при длительном ношении и не раздражают кожу. Хорошо подходят для регулярной закупки расходников в клинику. Размер: L, Материал: нитрил, Стерильность: нестерильные, Цвет: фиолетовый.",
+    "category": "medical",
+    "subcategory": "Нитриловые перчатки",
+    "brand": "Kimberly-Clark",
+    "vendor": "Med Supply Direct",
+    "price": 1187,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.5,
+    "popularity": 75,
+    "tags": [
+      "нитрил",
+      "безлатексные",
+      "клиника",
+      "расходник",
+      "медицинские расходники",
+      "нитриловые перчатки"
+    ],
+    "attributes": {
+      "Размер": "L",
+      "Материал": "нитрил",
+      "Стерильность": "нестерильные",
+      "Цвет": "фиолетовый"
+    },
+    "attributeKeywords": [
+      "нитрил",
+      "нестерильные",
+      "фиолетовый"
+    ],
+    "concepts": [
+      {
+        "key": "medical_grade",
+        "weight": 0.9
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.98
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.73
+      }
+    ],
+    "imageHint": "Nitrile gloves box with clinical blue accent"
+  },
+  {
+    "id": "product-0116",
+    "sku": "TH-MED-0116",
+    "title": "Салфетки Kimberly-Clark Clean clinic",
+    "description": "Медицинские расходники Kimberly-Clark стерильные салфетки. Нужны там, где расходники должны быть предсказуемыми и чистыми. Подходят для процедурных кабинетов и перевязочных зон. Компактный формат для ежедневного медицинского контура. Размер: 10x10 см, Материал: нетканый материал, Стерильность: стерильные, Цвет: белый.",
+    "category": "medical",
+    "subcategory": "Стерильные салфетки",
+    "brand": "Kimberly-Clark",
+    "vendor": "B2B Healthcare Hub",
+    "price": 695,
+    "unit": "упак.",
+    "deliveryDays": 1,
+    "stockStatus": "in_stock",
+    "rating": 4.6,
+    "popularity": 45,
+    "tags": [
+      "стерильно",
+      "процедурная",
+      "одноразовые",
+      "медицинские расходники",
+      "стерильные салфетки"
+    ],
+    "attributes": {
+      "Размер": "10x10 см",
+      "Материал": "нетканый материал",
+      "Стерильность": "стерильные",
+      "Цвет": "белый"
+    },
+    "attributeKeywords": [
+      "10x10",
+      "см",
+      "нетканый",
+      "материал",
+      "стерильные",
+      "белый"
+    ],
+    "concepts": [
+      {
+        "key": "sterile",
+        "weight": 1
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.7
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.35
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.18
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Sterile wipes pack on minimal clinical tray"
+  },
+  {
+    "id": "product-0117",
+    "sku": "TH-MED-0117",
+    "title": "Маски Kimberly-Clark Air 3 ply",
+    "description": "Медицинские расходники Kimberly-Clark медицинские маски. Рациональный расходник для регистратур, приемных и процедурных зон. Поставляется партиями и закрывает ежедневную операционную потребность. Удобный выбор, когда важны объем и предсказуемость поставки. Размер: 17.5 x 9.5 см, Материал: 4 слоя, Стерильность: нестерильные, Цвет: голубой.",
+    "category": "medical",
+    "subcategory": "Медицинские маски",
+    "brand": "Kimberly-Clark",
+    "vendor": "CleanPro Supply",
+    "price": 590,
+    "unit": "упак.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.5,
+    "popularity": 67,
+    "tags": [
+      "маски",
+      "опт",
+      "клиника",
+      "расходник",
+      "медицинские расходники",
+      "медицинские маски"
+    ],
+    "attributes": {
+      "Размер": "17.5 x 9.5 см",
+      "Материал": "4 слоя",
+      "Стерильность": "нестерильные",
+      "Цвет": "голубой"
+    },
+    "attributeKeywords": [
+      "17.5",
+      "9.5",
+      "см",
+      "слоя",
+      "нестерильные",
+      "голубой"
+    ],
+    "concepts": [
+      {
+        "key": "medical_grade",
+        "weight": 0.8
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 1.03
+      },
+      {
+        "key": "economy",
+        "weight": 0.35
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.18
+      }
+    ],
+    "imageHint": "Bulk medical masks with soft clinical lighting"
+  },
+  {
+    "id": "product-0118",
+    "sku": "TH-MED-0118",
+    "title": "Перчатки Medline Safe нитрил",
+    "description": "Медицинские расходники Medline нитриловые перчатки. Безлатексный вариант для процедур, уборки и лабораторных задач. Удобны при длительном ношении и не раздражают кожу. Хорошо подходят для регулярной закупки расходников в клинику. Размер: M, Материал: нитрил, Стерильность: нестерильные, Цвет: фиолетовый.",
+    "category": "medical",
+    "subcategory": "Нитриловые перчатки",
+    "brand": "Medline",
+    "vendor": "Med Supply Direct",
+    "price": 1075,
+    "unit": "упак.",
+    "deliveryDays": 2,
+    "stockStatus": "in_stock",
+    "rating": 4.7,
+    "popularity": 84,
+    "tags": [
+      "нитрил",
+      "безлатексные",
+      "клиника",
+      "расходник",
+      "медицинские расходники",
+      "нитриловые перчатки"
+    ],
+    "attributes": {
+      "Размер": "M",
+      "Материал": "нитрил",
+      "Стерильность": "нестерильные",
+      "Цвет": "фиолетовый"
+    },
+    "attributeKeywords": [
+      "нитрил",
+      "нестерильные",
+      "фиолетовый"
+    ],
+    "concepts": [
+      {
+        "key": "medical_grade",
+        "weight": 0.9
+      },
+      {
+        "key": "skin_safe",
+        "weight": 0.8
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.55
+      }
+    ],
+    "imageHint": "Nitrile gloves box with clinical blue accent"
+  },
+  {
+    "id": "product-0119",
+    "sku": "TH-MED-0119",
+    "title": "Салфетки Medline Steri 50 шт",
+    "description": "Медицинские расходники Medline стерильные салфетки. Нужны там, где расходники должны быть предсказуемыми и чистыми. Подходят для процедурных кабинетов и перевязочных зон. Компактный формат для ежедневного медицинского контура. Размер: 15x15 см, Материал: нетканый материал, Стерильность: стерильные, Цвет: белый.",
+    "category": "medical",
+    "subcategory": "Стерильные салфетки",
+    "brand": "Medline",
+    "vendor": "Med Supply Direct",
+    "price": 749,
+    "unit": "упак.",
+    "deliveryDays": 3,
+    "stockStatus": "in_stock",
+    "rating": 4.1,
+    "popularity": 58,
+    "tags": [
+      "стерильно",
+      "процедурная",
+      "одноразовые",
+      "медицинские расходники",
+      "стерильные салфетки"
+    ],
+    "attributes": {
+      "Размер": "15x15 см",
+      "Материал": "нетканый материал",
+      "Стерильность": "стерильные",
+      "Цвет": "белый"
+    },
+    "attributeKeywords": [
+      "15x15",
+      "см",
+      "нетканый",
+      "материал",
+      "стерильные",
+      "белый"
+    ],
+    "concepts": [
+      {
+        "key": "sterile",
+        "weight": 1
+      },
+      {
+        "key": "medical_grade",
+        "weight": 0.7
+      },
+      {
+        "key": "daily_supply",
+        "weight": 0.35
+      }
+    ],
+    "imageHint": "Sterile wipes pack on minimal clinical tray"
+  },
+  {
+    "id": "product-0120",
+    "sku": "TH-MED-0120",
+    "title": "Маски Medline Guard medical",
+    "description": "Медицинские расходники Medline медицинские маски. Рациональный расходник для регистратур, приемных и процедурных зон. Поставляется партиями и закрывает ежедневную операционную потребность. Удобный выбор, когда важны объем и предсказуемость поставки. Размер: 17.5 x 9.5 см, Материал: 3 слоя, Стерильность: нестерильные, Цвет: белый.",
+    "category": "medical",
+    "subcategory": "Медицинские маски",
+    "brand": "Medline",
+    "vendor": "B2B Healthcare Hub",
+    "price": 569,
+    "unit": "упак.",
+    "deliveryDays": 4,
+    "stockStatus": "limited",
+    "rating": 4.5,
+    "popularity": 90,
+    "tags": [
+      "маски",
+      "опт",
+      "клиника",
+      "расходник",
+      "медицинские расходники",
+      "медицинские маски"
+    ],
+    "attributes": {
+      "Размер": "17.5 x 9.5 см",
+      "Материал": "3 слоя",
+      "Стерильность": "нестерильные",
+      "Цвет": "белый"
+    },
+    "attributeKeywords": [
+      "17.5",
+      "9.5",
+      "см",
+      "слоя",
+      "нестерильные",
+      "белый"
+    ],
+    "concepts": [
+      {
+        "key": "medical_grade",
+        "weight": 0.8
+      },
+      {
+        "key": "bulk_supply",
+        "weight": 0.85
+      },
+      {
+        "key": "economy",
+        "weight": 0.35
+      }
+    ],
+    "imageHint": "Bulk medical masks with soft clinical lighting"
+  }
+]

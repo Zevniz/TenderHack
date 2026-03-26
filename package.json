@@ -1,0 +1,43 @@
+{
+  "name": "tender-smart-search-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate:data": "tsx packages/data/src/generate.ts",
+    "build:index": "tsx packages/data/src/build-index.ts",
+    "eval": "tsx packages/eval/src/run-evaluation.ts",
+    "prepare:demo": "npm run generate:data && npm run build:index && npm run eval",
+    "dev:api": "tsx watch apps/api/src/server.ts",
+    "dev:web": "vite --config apps/web/vite.config.ts",
+    "dev": "concurrently -k -n api,web -c cyan,yellow \"npm:dev:api\" \"npm:dev:web\"",
+    "build:api": "tsup apps/api/src/server.ts --format esm --out-dir apps/api/dist --clean",
+    "build:web": "vite build --config apps/web/vite.config.ts",
+    "build": "npm run prepare:demo && npm run build:api && npm run build:web",
+    "start:api": "node apps/api/dist/server.js",
+    "preview:web": "vite preview --config apps/web/vite.config.ts --host 127.0.0.1 --port 4173",
+    "demo:script": "tsx scripts/demo-scenarios.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "framer-motion": "^12.12.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.6.0",
+    "@types/react": "^19.1.16",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.4",
+    "concurrently": "^9.2.1",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.9",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "scn-it-mobile",
+    "userId": "user-it-alexei",
+    "query": "легкий ноутбук для выездных сотрудников",
+    "description": "ИТ-закупки ищут мобильный парк ноутбуков для командировок и пресейла.",
+    "targetCategory": "laptops",
+    "targetConcepts": [
+      "mobile_work",
+      "long_battery",
+      "office_work"
+    ],
+    "preferredBrands": [
+      "Lenovo",
+      "MikroTik",
+      "Kyocera"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0001",
+        "grade": 3
+      },
+      {
+        "productId": "product-0004",
+        "grade": 3
+      },
+      {
+        "productId": "product-0007",
+        "grade": 2
+      },
+      {
+        "productId": "product-0013",
+        "grade": 2
+      },
+      {
+        "productId": "product-0010",
+        "grade": 2
+      },
+      {
+        "productId": "product-0002",
+        "grade": 1
+      },
+      {
+        "productId": "product-0005",
+        "grade": 1
+      },
+      {
+        "productId": "product-0003",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "semantic match for mobile work",
+      "brand bias toward Lenovo / ASUS from history"
+    ]
+  },
+  {
+    "id": "scn-it-print",
+    "userId": "user-it-alexei",
+    "query": "мфу для большого потока документов",
+    "description": "Нужно сетевое МФУ для общего отдела с высокой нагрузкой.",
+    "targetCategory": "printers",
+    "targetConcepts": [
+      "high_volume",
+      "laser_print",
+      "network_ready"
+    ],
+    "preferredBrands": [
+      "Lenovo",
+      "MikroTik",
+      "Kyocera"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0017",
+        "grade": 3
+      },
+      {
+        "productId": "product-0020",
+        "grade": 3
+      },
+      {
+        "productId": "product-0026",
+        "grade": 2
+      },
+      {
+        "productId": "product-0023",
+        "grade": 2
+      },
+      {
+        "productId": "product-0029",
+        "grade": 2
+      },
+      {
+        "productId": "product-0018",
+        "grade": 1
+      },
+      {
+        "productId": "product-0021",
+        "grade": 1
+      },
+      {
+        "productId": "product-0027",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "lexical match on high-volume printing",
+      "personalized brand preference toward Kyocera"
+    ]
+  },
+  {
+    "id": "scn-it-vpn",
+    "userId": "user-it-alexei",
+    "query": "vpn роутер для филиала",
+    "description": "Нужно быстро закрыть защищенный доступ для региональной площадки.",
+    "targetCategory": "networking",
+    "targetConcepts": [
+      "secure_vpn",
+      "network_ready"
+    ],
+    "preferredBrands": [
+      "Lenovo",
+      "MikroTik",
+      "Kyocera"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0078",
+        "grade": 3
+      },
+      {
+        "productId": "product-0077",
+        "grade": 3
+      },
+      {
+        "productId": "product-0084",
+        "grade": 2
+      },
+      {
+        "productId": "product-0087",
+        "grade": 2
+      },
+      {
+        "productId": "product-0081",
+        "grade": 2
+      },
+      {
+        "productId": "product-0090",
+        "grade": 1
+      },
+      {
+        "productId": "product-0083",
+        "grade": 1
+      },
+      {
+        "productId": "product-0086",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "concept match for secure access",
+      "personalized affinity to infrastructure vendors"
+    ]
+  },
+  {
+    "id": "scn-office-chair",
+    "userId": "user-office-irina",
+    "query": "удобное кресло на весь день",
+    "description": "Офис-менеджер обновляет рабочие места операторов.",
+    "targetCategory": "chairs",
+    "targetConcepts": [
+      "ergonomic",
+      "long_shift",
+      "lumbar_support"
+    ],
+    "preferredBrands": [
+      "Everprof",
+      "Lavazza",
+      "SvetoCopy"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0034",
+        "grade": 3
+      },
+      {
+        "productId": "product-0037",
+        "grade": 3
+      },
+      {
+        "productId": "product-0031",
+        "grade": 2
+      },
+      {
+        "productId": "product-0043",
+        "grade": 2
+      },
+      {
+        "productId": "product-0040",
+        "grade": 2
+      },
+      {
+        "productId": "product-0036",
+        "grade": 1
+      },
+      {
+        "productId": "product-0035",
+        "grade": 1
+      },
+      {
+        "productId": "product-0038",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "semantic intent for all-day comfort",
+      "history boosts ergonomic brands"
+    ]
+  },
+  {
+    "id": "scn-office-coffee",
+    "userId": "user-office-irina",
+    "query": "кофе для переговорной",
+    "description": "Нужно достойно закрыть гостевую и переговорную зону.",
+    "targetCategory": "coffee",
+    "targetConcepts": [
+      "guest_zone",
+      "premium_experience"
+    ],
+    "preferredBrands": [
+      "Everprof",
+      "Lavazza",
+      "SvetoCopy"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0046",
+        "grade": 3
+      },
+      {
+        "productId": "product-0048",
+        "grade": 3
+      },
+      {
+        "productId": "product-0058",
+        "grade": 2
+      },
+      {
+        "productId": "product-0060",
+        "grade": 2
+      },
+      {
+        "productId": "product-0051",
+        "grade": 2
+      },
+      {
+        "productId": "product-0052",
+        "grade": 1
+      },
+      {
+        "productId": "product-0049",
+        "grade": 1
+      },
+      {
+        "productId": "product-0055",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "premium guest-zone concepts",
+      "brand preference toward Lavazza"
+    ]
+  },
+  {
+    "id": "scn-office-paper",
+    "userId": "user-office-irina",
+    "query": "бумага для ежедневной печати",
+    "description": "Регулярная закупка бумаги для нескольких этажей офиса.",
+    "targetCategory": "paper",
+    "targetConcepts": [
+      "daily_supply",
+      "economy"
+    ],
+    "preferredBrands": [
+      "Everprof",
+      "Lavazza",
+      "SvetoCopy"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0061",
+        "grade": 3
+      },
+      {
+        "productId": "product-0067",
+        "grade": 3
+      },
+      {
+        "productId": "product-0064",
+        "grade": 2
+      },
+      {
+        "productId": "product-0063",
+        "grade": 2
+      },
+      {
+        "productId": "product-0073",
+        "grade": 2
+      },
+      {
+        "productId": "product-0070",
+        "grade": 1
+      },
+      {
+        "productId": "product-0062",
+        "grade": 1
+      },
+      {
+        "productId": "product-0069",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "daily supply baseline",
+      "preference toward stable office brands"
+    ]
+  },
+  {
+    "id": "scn-clinic-disinfect",
+    "userId": "user-clinic-olga",
+    "query": "дезинфекция для процедурного кабинета",
+    "description": "Клиника ищет средство для интенсивной обработки поверхностей.",
+    "targetCategory": "cleaning",
+    "targetConcepts": [
+      "deep_cleaning",
+      "medical_grade"
+    ],
+    "preferredBrands": [
+      "Hartmann",
+      "Benovy",
+      "Grass"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0103",
+        "grade": 3
+      },
+      {
+        "productId": "product-0091",
+        "grade": 3
+      },
+      {
+        "productId": "product-0094",
+        "grade": 2
+      },
+      {
+        "productId": "product-0105",
+        "grade": 2
+      },
+      {
+        "productId": "product-0093",
+        "grade": 2
+      },
+      {
+        "productId": "product-0100",
+        "grade": 1
+      },
+      {
+        "productId": "product-0097",
+        "grade": 1
+      },
+      {
+        "productId": "product-0107",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "medical-grade cleaning concept",
+      "history boosts clinical brands"
+    ]
+  },
+  {
+    "id": "scn-clinic-gloves",
+    "userId": "user-clinic-olga",
+    "query": "нитриловые перчатки для клиники",
+    "description": "Нужны регулярные поставки безлатексных перчаток.",
+    "targetCategory": "medical",
+    "targetConcepts": [
+      "medical_grade",
+      "skin_safe",
+      "bulk_supply"
+    ],
+    "preferredBrands": [
+      "Hartmann",
+      "Benovy",
+      "Grass"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0106",
+        "grade": 3
+      },
+      {
+        "productId": "product-0109",
+        "grade": 3
+      },
+      {
+        "productId": "product-0115",
+        "grade": 2
+      },
+      {
+        "productId": "product-0108",
+        "grade": 2
+      },
+      {
+        "productId": "product-0112",
+        "grade": 2
+      },
+      {
+        "productId": "product-0118",
+        "grade": 1
+      },
+      {
+        "productId": "product-0111",
+        "grade": 1
+      },
+      {
+        "productId": "product-0117",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "skin-safe concept",
+      "brand preference to Hartmann / Benovy"
+    ]
+  },
+  {
+    "id": "scn-clinic-wipes",
+    "userId": "user-clinic-olga",
+    "query": "стерильные салфетки",
+    "description": "Требуются стерильные расходники для процедурных зон.",
+    "targetCategory": "medical",
+    "targetConcepts": [
+      "sterile",
+      "medical_grade"
+    ],
+    "preferredBrands": [
+      "Hartmann",
+      "Benovy",
+      "Grass"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0107",
+        "grade": 3
+      },
+      {
+        "productId": "product-0113",
+        "grade": 3
+      },
+      {
+        "productId": "product-0110",
+        "grade": 2
+      },
+      {
+        "productId": "product-0119",
+        "grade": 2
+      },
+      {
+        "productId": "product-0116",
+        "grade": 2
+      },
+      {
+        "productId": "product-0106",
+        "grade": 1
+      },
+      {
+        "productId": "product-0108",
+        "grade": 1
+      },
+      {
+        "productId": "product-0112",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "sterility semantic match"
+    ]
+  },
+  {
+    "id": "scn-warehouse-wifi",
+    "userId": "user-warehouse-denis",
+    "query": "точка доступа для склада",
+    "description": "Склад запускает мобильную инвентаризацию по Wi-Fi.",
+    "targetCategory": "networking",
+    "targetConcepts": [
+      "warehouse_coverage",
+      "wifi_coverage"
+    ],
+    "preferredBrands": [
+      "Ubiquiti",
+      "TP-Link",
+      "Grass"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0088",
+        "grade": 3
+      },
+      {
+        "productId": "product-0079",
+        "grade": 3
+      },
+      {
+        "productId": "product-0085",
+        "grade": 2
+      },
+      {
+        "productId": "product-0082",
+        "grade": 2
+      },
+      {
+        "productId": "product-0076",
+        "grade": 2
+      },
+      {
+        "productId": "product-0089",
+        "grade": 1
+      },
+      {
+        "productId": "product-0090",
+        "grade": 1
+      },
+      {
+        "productId": "product-0081",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "warehouse coverage concept",
+      "preference toward Ubiquiti / TP-Link"
+    ]
+  },
+  {
+    "id": "scn-warehouse-clean",
+    "userId": "user-warehouse-denis",
+    "query": "сильный очиститель для склада",
+    "description": "Нужен концентрат для интенсивных загрязнений в логистике.",
+    "targetCategory": "cleaning",
+    "targetConcepts": [
+      "deep_cleaning",
+      "bulk_supply"
+    ],
+    "preferredBrands": [
+      "Ubiquiti",
+      "TP-Link",
+      "Grass"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0093",
+        "grade": 3
+      },
+      {
+        "productId": "product-0096",
+        "grade": 3
+      },
+      {
+        "productId": "product-0091",
+        "grade": 2
+      },
+      {
+        "productId": "product-0099",
+        "grade": 2
+      },
+      {
+        "productId": "product-0105",
+        "grade": 2
+      },
+      {
+        "productId": "product-0102",
+        "grade": 1
+      },
+      {
+        "productId": "product-0094",
+        "grade": 1
+      },
+      {
+        "productId": "product-0103",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "industrial cleaning intent"
+    ]
+  },
+  {
+    "id": "scn-school-print",
+    "userId": "user-school-svetlana",
+    "query": "мфу для большого потока документов",
+    "description": "Школа обновляет МФУ для администрации и учительской.",
+    "targetCategory": "printers",
+    "targetConcepts": [
+      "high_volume",
+      "laser_print",
+      "economy"
+    ],
+    "preferredBrands": [
+      "HP",
+      "Pantum",
+      "SvetoCopy"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0026",
+        "grade": 3
+      },
+      {
+        "productId": "product-0017",
+        "grade": 3
+      },
+      {
+        "productId": "product-0020",
+        "grade": 2
+      },
+      {
+        "productId": "product-0029",
+        "grade": 2
+      },
+      {
+        "productId": "product-0023",
+        "grade": 2
+      },
+      {
+        "productId": "product-0027",
+        "grade": 1
+      },
+      {
+        "productId": "product-0018",
+        "grade": 1
+      },
+      {
+        "productId": "product-0025",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "economic high-volume ranking",
+      "history prefers Pantum / HP"
+    ]
+  },
+  {
+    "id": "scn-school-paper",
+    "userId": "user-school-svetlana",
+    "query": "бумага для презентаций",
+    "description": "Нужны материалы для отчетов и родительских собраний.",
+    "targetCategory": "paper",
+    "targetConcepts": [
+      "presentation",
+      "color_print"
+    ],
+    "preferredBrands": [
+      "HP",
+      "Pantum",
+      "SvetoCopy"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0062",
+        "grade": 3
+      },
+      {
+        "productId": "product-0065",
+        "grade": 3
+      },
+      {
+        "productId": "product-0074",
+        "grade": 2
+      },
+      {
+        "productId": "product-0071",
+        "grade": 2
+      },
+      {
+        "productId": "product-0068",
+        "grade": 2
+      },
+      {
+        "productId": "product-0061",
+        "grade": 1
+      },
+      {
+        "productId": "product-0063",
+        "grade": 1
+      },
+      {
+        "productId": "product-0064",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "presentation-grade paper"
+    ]
+  },
+  {
+    "id": "scn-school-laptop",
+    "userId": "user-school-svetlana",
+    "query": "надежный ноут для офиса",
+    "description": "Администрации нужен массовый и безрисковый ноутбук.",
+    "targetCategory": "laptops",
+    "targetConcepts": [
+      "office_work",
+      "economy"
+    ],
+    "preferredBrands": [
+      "HP",
+      "Pantum",
+      "SvetoCopy"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0008",
+        "grade": 3
+      },
+      {
+        "productId": "product-0014",
+        "grade": 3
+      },
+      {
+        "productId": "product-0007",
+        "grade": 2
+      },
+      {
+        "productId": "product-0002",
+        "grade": 2
+      },
+      {
+        "productId": "product-0005",
+        "grade": 2
+      },
+      {
+        "productId": "product-0011",
+        "grade": 1
+      },
+      {
+        "productId": "product-0013",
+        "grade": 1
+      },
+      {
+        "productId": "product-0001",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "price-sensitive office ranking"
+    ]
+  },
+  {
+    "id": "scn-finance-paper",
+    "userId": "user-finance-maria",
+    "query": "бумага для архива",
+    "description": "Финансовый блок закупает бумагу под долгий жизненный цикл документов.",
+    "targetCategory": "paper",
+    "targetConcepts": [
+      "archive",
+      "daily_supply"
+    ],
+    "preferredBrands": [
+      "Dell",
+      "Norden",
+      "Julius Meinl"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0063",
+        "grade": 3
+      },
+      {
+        "productId": "product-0072",
+        "grade": 3
+      },
+      {
+        "productId": "product-0066",
+        "grade": 2
+      },
+      {
+        "productId": "product-0069",
+        "grade": 2
+      },
+      {
+        "productId": "product-0075",
+        "grade": 2
+      },
+      {
+        "productId": "product-0061",
+        "grade": 1
+      },
+      {
+        "productId": "product-0070",
+        "grade": 1
+      },
+      {
+        "productId": "product-0064",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "archive concept with finance bias"
+    ]
+  },
+  {
+    "id": "scn-finance-coffee",
+    "userId": "user-finance-maria",
+    "query": "кофе для переговорной",
+    "description": "Нужен премиальный кофе для внешних встреч.",
+    "targetCategory": "coffee",
+    "targetConcepts": [
+      "guest_zone",
+      "premium_experience"
+    ],
+    "preferredBrands": [
+      "Dell",
+      "Norden",
+      "Julius Meinl"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0058",
+        "grade": 3
+      },
+      {
+        "productId": "product-0046",
+        "grade": 3
+      },
+      {
+        "productId": "product-0060",
+        "grade": 2
+      },
+      {
+        "productId": "product-0049",
+        "grade": 2
+      },
+      {
+        "productId": "product-0052",
+        "grade": 2
+      },
+      {
+        "productId": "product-0048",
+        "grade": 1
+      },
+      {
+        "productId": "product-0055",
+        "grade": 1
+      },
+      {
+        "productId": "product-0051",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "premium coffee reranking"
+    ]
+  },
+  {
+    "id": "scn-finance-chair",
+    "userId": "user-finance-maria",
+    "query": "кресло для кабинета руководителя",
+    "description": "Финансовый директор обновляет мебель в кабинете.",
+    "targetCategory": "chairs",
+    "targetConcepts": [
+      "premium_experience",
+      "ergonomic"
+    ],
+    "preferredBrands": [
+      "Dell",
+      "Norden",
+      "Julius Meinl"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0044",
+        "grade": 3
+      },
+      {
+        "productId": "product-0043",
+        "grade": 3
+      },
+      {
+        "productId": "product-0035",
+        "grade": 2
+      },
+      {
+        "productId": "product-0032",
+        "grade": 2
+      },
+      {
+        "productId": "product-0038",
+        "grade": 2
+      },
+      {
+        "productId": "product-0041",
+        "grade": 1
+      },
+      {
+        "productId": "product-0034",
+        "grade": 1
+      },
+      {
+        "productId": "product-0031",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "premium seating preference"
+    ]
+  },
+  {
+    "id": "scn-cold-chair",
+    "userId": "user-cold-kirill",
+    "query": "кресло для нового офиса",
+    "description": "Новый филиал запускается без накопленной истории пользователя.",
+    "targetCategory": "chairs",
+    "targetConcepts": [
+      "economy",
+      "office_work"
+    ],
+    "preferredBrands": [
+      "Brabix",
+      "Jardin"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0042",
+        "grade": 3
+      },
+      {
+        "productId": "product-0033",
+        "grade": 3
+      },
+      {
+        "productId": "product-0036",
+        "grade": 2
+      },
+      {
+        "productId": "product-0039",
+        "grade": 2
+      },
+      {
+        "productId": "product-0045",
+        "grade": 2
+      },
+      {
+        "productId": "product-0040",
+        "grade": 1
+      },
+      {
+        "productId": "product-0041",
+        "grade": 1
+      },
+      {
+        "productId": "product-0031",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "cold-start fallback from role priors"
+    ]
+  },
+  {
+    "id": "scn-cold-coffee",
+    "userId": "user-cold-kirill",
+    "query": "кофе в офисную кофемашину",
+    "description": "Нужно быстро подобрать расход для кухни нового офиса.",
+    "targetCategory": "coffee",
+    "targetConcepts": [
+      "daily_supply",
+      "economy"
+    ],
+    "preferredBrands": [
+      "Brabix",
+      "Jardin"
+    ],
+    "relevant": [
+      {
+        "productId": "product-0050",
+        "grade": 3
+      },
+      {
+        "productId": "product-0053",
+        "grade": 3
+      },
+      {
+        "productId": "product-0056",
+        "grade": 2
+      },
+      {
+        "productId": "product-0047",
+        "grade": 2
+      },
+      {
+        "productId": "product-0059",
+        "grade": 2
+      },
+      {
+        "productId": "product-0051",
+        "grade": 1
+      },
+      {
+        "productId": "product-0054",
+        "grade": 1
+      },
+      {
+        "productId": "product-0049",
+        "grade": 1
+      }
+    ],
+    "expectedInsights": [
+      "cold-start role prior for office manager"
+    ]
+  }
+]

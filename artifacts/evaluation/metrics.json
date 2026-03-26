@@ -1,0 +1,1888 @@
+{
+  "generatedAt": "2026-03-25T19:53:50.400Z",
+  "scenarioCount": 19,
+  "summary": {
+    "baseline": {
+      "mode": "baseline",
+      "ndcgAt10": 0.8114,
+      "mrr": 0.9737,
+      "precisionAt5": 0.8105,
+      "recallAt10": 0.9263,
+      "hitRateAt5": 1,
+      "simulatedCtr": 1.6023
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "ndcgAt10": 0.8253,
+      "mrr": 0.9737,
+      "precisionAt5": 0.8526,
+      "recallAt10": 0.9263,
+      "hitRateAt5": 1,
+      "simulatedCtr": 1.6605
+    },
+    "personalized": {
+      "mode": "personalized",
+      "ndcgAt10": 0.8616,
+      "mrr": 0.9561,
+      "precisionAt5": 0.8632,
+      "recallAt10": 0.9263,
+      "hitRateAt5": 0.9474,
+      "simulatedCtr": 1.7813
+    }
+  },
+  "comparison": {
+    "hybridVsBaseline": {
+      "ndcgDelta": 0.0139,
+      "ctrDelta": 0.0582
+    },
+    "personalizedVsBaseline": {
+      "ndcgDelta": 0.0502,
+      "ctrDelta": 0.179
+    }
+  },
+  "perScenario": [
+    {
+      "scenarioId": "scn-it-mobile",
+      "query": "легкий ноутбук для выездных сотрудников",
+      "userId": "user-it-alexei",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.9412,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9667
+          },
+          "top3": [
+            {
+              "productId": "product-0004",
+              "title": "Ноутбук ASUS Sprint 14",
+              "brand": "ASUS",
+              "finalScore": 0.992
+            },
+            {
+              "productId": "product-0007",
+              "title": "Ноутбук HP Move Slim",
+              "brand": "HP",
+              "finalScore": 0.9798
+            },
+            {
+              "productId": "product-0001",
+              "title": "Ноутбук Lenovo Aero 14",
+              "brand": "Lenovo",
+              "finalScore": 0.9758
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.963,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0004",
+              "title": "Ноутбук ASUS Sprint 14",
+              "brand": "ASUS",
+              "finalScore": 0.9893
+            },
+            {
+              "productId": "product-0001",
+              "title": "Ноутбук Lenovo Aero 14",
+              "brand": "Lenovo",
+              "finalScore": 0.9545
+            },
+            {
+              "productId": "product-0010",
+              "title": "Ноутбук Dell Travel 14",
+              "brand": "Dell",
+              "finalScore": 0.9432
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.963,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0004",
+              "title": "Ноутбук ASUS Sprint 14",
+              "brand": "ASUS",
+              "finalScore": 0.9733
+            },
+            {
+              "productId": "product-0001",
+              "title": "Ноутбук Lenovo Aero 14",
+              "brand": "Lenovo",
+              "finalScore": 0.9665
+            },
+            {
+              "productId": "product-0007",
+              "title": "Ноутбук HP Move Slim",
+              "brand": "HP",
+              "finalScore": 0.9227
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-it-print",
+      "query": "мфу для большого потока документов",
+      "userId": "user-it-alexei",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.8822,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0017",
+              "title": "МФУ Kyocera Volume Duplex",
+              "brand": "Kyocera",
+              "finalScore": 0.9899
+            },
+            {
+              "productId": "product-0020",
+              "title": "МФУ Xerox Fleet Enterprise",
+              "brand": "Xerox",
+              "finalScore": 0.9787
+            },
+            {
+              "productId": "product-0026",
+              "title": "МФУ Pantum Volume Enterprise",
+              "brand": "Pantum",
+              "finalScore": 0.976
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.9213,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0017",
+              "title": "МФУ Kyocera Volume Duplex",
+              "brand": "Kyocera",
+              "finalScore": 0.9815
+            },
+            {
+              "productId": "product-0020",
+              "title": "МФУ Xerox Fleet Enterprise",
+              "brand": "Xerox",
+              "finalScore": 0.9706
+            },
+            {
+              "productId": "product-0026",
+              "title": "МФУ Pantum Volume Enterprise",
+              "brand": "Pantum",
+              "finalScore": 0.9409
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.8822,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0017",
+              "title": "МФУ Kyocera Volume Duplex",
+              "brand": "Kyocera",
+              "finalScore": 0.7807
+            },
+            {
+              "productId": "product-0020",
+              "title": "МФУ Xerox Fleet Enterprise",
+              "brand": "Xerox",
+              "finalScore": 0.7711
+            },
+            {
+              "productId": "product-0026",
+              "title": "МФУ Pantum Volume Enterprise",
+              "brand": "Pantum",
+              "finalScore": 0.752
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-it-vpn",
+      "query": "vpn роутер для филиала",
+      "userId": "user-it-alexei",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.6859,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.5056
+          },
+          "top3": [
+            {
+              "productId": "product-0081",
+              "title": "Маршрутизатор TP-Link Secure VPN",
+              "brand": "TP-Link",
+              "finalScore": 0.992
+            },
+            {
+              "productId": "product-0084",
+              "title": "Маршрутизатор Cisco Secure Secure",
+              "brand": "Cisco",
+              "finalScore": 0.9573
+            },
+            {
+              "productId": "product-0087",
+              "title": "Маршрутизатор Keenetic Remote VPN",
+              "brand": "Keenetic",
+              "finalScore": 0.9534
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.6625,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.4222
+          },
+          "top3": [
+            {
+              "productId": "product-0081",
+              "title": "Маршрутизатор TP-Link Secure VPN",
+              "brand": "TP-Link",
+              "finalScore": 0.9668
+            },
+            {
+              "productId": "product-0090",
+              "title": "Маршрутизатор Ubiquiti Guard Secure",
+              "brand": "Ubiquiti",
+              "finalScore": 0.9535
+            },
+            {
+              "productId": "product-0087",
+              "title": "Маршрутизатор Keenetic Remote VPN",
+              "brand": "Keenetic",
+              "finalScore": 0.9062
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.6676,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.4389
+          },
+          "top3": [
+            {
+              "productId": "product-0081",
+              "title": "Маршрутизатор TP-Link Secure VPN",
+              "brand": "TP-Link",
+              "finalScore": 0.8424
+            },
+            {
+              "productId": "product-0090",
+              "title": "Маршрутизатор Ubiquiti Guard Secure",
+              "brand": "Ubiquiti",
+              "finalScore": 0.8352
+            },
+            {
+              "productId": "product-0084",
+              "title": "Маршрутизатор Cisco Secure Secure",
+              "brand": "Cisco",
+              "finalScore": 0.807
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-office-chair",
+      "query": "удобное кресло на весь день",
+      "userId": "user-office-irina",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.8898,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.7722
+          },
+          "top3": [
+            {
+              "productId": "product-0040",
+              "title": "Кресло Brabix Flow Mesh",
+              "brand": "Brabix",
+              "finalScore": 0.9973
+            },
+            {
+              "productId": "product-0034",
+              "title": "Кресло Everprof Air Ergo",
+              "brand": "Everprof",
+              "finalScore": 0.9947
+            },
+            {
+              "productId": "product-0031",
+              "title": "Кресло Chairman Ergo Ergo",
+              "brand": "Chairman",
+              "finalScore": 0.9678
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.9456,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9667
+          },
+          "top3": [
+            {
+              "productId": "product-0034",
+              "title": "Кресло Everprof Air Ergo",
+              "brand": "Everprof",
+              "finalScore": 0.9873
+            },
+            {
+              "productId": "product-0040",
+              "title": "Кресло Brabix Flow Mesh",
+              "brand": "Brabix",
+              "finalScore": 0.9847
+            },
+            {
+              "productId": "product-0037",
+              "title": "Кресло Metta Air Mesh",
+              "brand": "Metta",
+              "finalScore": 0.961
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.983,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9667
+          },
+          "top3": [
+            {
+              "productId": "product-0034",
+              "title": "Кресло Everprof Air Ergo",
+              "brand": "Everprof",
+              "finalScore": 0.9683
+            },
+            {
+              "productId": "product-0040",
+              "title": "Кресло Brabix Flow Mesh",
+              "brand": "Brabix",
+              "finalScore": 0.9342
+            },
+            {
+              "productId": "product-0037",
+              "title": "Кресло Metta Air Mesh",
+              "brand": "Metta",
+              "finalScore": 0.9226
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-office-coffee",
+      "query": "кофе для переговорной",
+      "userId": "user-office-irina",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.7768,
+            "mrr": 1,
+            "precisionAt5": 0.6,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.05
+          },
+          "top3": [
+            {
+              "productId": "product-0051",
+              "title": "Кофе Jardin Visit 10 капсул",
+              "brand": "Jardin",
+              "finalScore": 0.989
+            },
+            {
+              "productId": "product-0054",
+              "title": "Кофе Paulig Meeting meeting",
+              "brand": "Paulig",
+              "finalScore": 0.964
+            },
+            {
+              "productId": "product-0057",
+              "title": "Кофе Tchibo Meeting meeting",
+              "brand": "Tchibo",
+              "finalScore": 0.9413
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.8784,
+            "mrr": 1,
+            "precisionAt5": 0.6,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.4111
+          },
+          "top3": [
+            {
+              "productId": "product-0051",
+              "title": "Кофе Jardin Visit 10 капсул",
+              "brand": "Jardin",
+              "finalScore": 0.9564
+            },
+            {
+              "productId": "product-0046",
+              "title": "Кофе Lavazza Classico signature",
+              "brand": "Lavazza",
+              "finalScore": 0.9436
+            },
+            {
+              "productId": "product-0052",
+              "title": "Кофе Paulig Gold 1 кг",
+              "brand": "Paulig",
+              "finalScore": 0.938
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.9948,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0046",
+              "title": "Кофе Lavazza Classico signature",
+              "brand": "Lavazza",
+              "finalScore": 0.9373
+            },
+            {
+              "productId": "product-0048",
+              "title": "Кофе Lavazza Meeting 10 капсул",
+              "brand": "Lavazza",
+              "finalScore": 0.9156
+            },
+            {
+              "productId": "product-0051",
+              "title": "Кофе Jardin Visit 10 капсул",
+              "brand": "Jardin",
+              "finalScore": 0.9126
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-office-paper",
+      "query": "бумага для ежедневной печати",
+      "userId": "user-office-irina",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.8934,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.7333
+          },
+          "top3": [
+            {
+              "productId": "product-0064",
+              "title": "Бумага Xerox Office 500 л",
+              "brand": "Xerox",
+              "finalScore": 0.9933
+            },
+            {
+              "productId": "product-0061",
+              "title": "Бумага SvetoCopy Core 500 л",
+              "brand": "SvetoCopy",
+              "finalScore": 0.9813
+            },
+            {
+              "productId": "product-0067",
+              "title": "Бумага Brauberg Flow 500 л",
+              "brand": "Brauberg",
+              "finalScore": 0.9667
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.8537,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.7056
+          },
+          "top3": [
+            {
+              "productId": "product-0064",
+              "title": "Бумага Xerox Office 500 л",
+              "brand": "Xerox",
+              "finalScore": 0.96
+            },
+            {
+              "productId": "product-0061",
+              "title": "Бумага SvetoCopy Core 500 л",
+              "brand": "SvetoCopy",
+              "finalScore": 0.9542
+            },
+            {
+              "productId": "product-0073",
+              "title": "Бумага Canon Daily class C",
+              "brand": "Canon",
+              "finalScore": 0.9131
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.905,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9
+          },
+          "top3": [
+            {
+              "productId": "product-0061",
+              "title": "Бумага SvetoCopy Core 500 л",
+              "brand": "SvetoCopy",
+              "finalScore": 0.7976
+            },
+            {
+              "productId": "product-0064",
+              "title": "Бумага Xerox Office 500 л",
+              "brand": "Xerox",
+              "finalScore": 0.7887
+            },
+            {
+              "productId": "product-0067",
+              "title": "Бумага Brauberg Flow 500 л",
+              "brand": "Brauberg",
+              "finalScore": 0.7556
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-clinic-disinfect",
+      "query": "дезинфекция для процедурного кабинета",
+      "userId": "user-clinic-olga",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.4744,
+            "mrr": 0.5,
+            "precisionAt5": 0.2,
+            "recallAt10": 0.6,
+            "hitRateAt5": 1,
+            "simulatedCtr": 0.5
+          },
+          "top3": [
+            {
+              "productId": "product-0118",
+              "title": "Перчатки Medline Safe нитрил",
+              "brand": "Medline",
+              "finalScore": 0.992
+            },
+            {
+              "productId": "product-0103",
+              "title": "Средство Hartmann Care 1 л",
+              "brand": "Hartmann",
+              "finalScore": 0.9592
+            },
+            {
+              "productId": "product-0109",
+              "title": "Перчатки Benovy Care нитрил",
+              "brand": "Benovy",
+              "finalScore": 0.9507
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.7395,
+            "mrr": 1,
+            "precisionAt5": 0.6,
+            "recallAt10": 0.6,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.7056
+          },
+          "top3": [
+            {
+              "productId": "product-0103",
+              "title": "Средство Hartmann Care 1 л",
+              "brand": "Hartmann",
+              "finalScore": 0.9614
+            },
+            {
+              "productId": "product-0100",
+              "title": "Средство Ecover Shield 1 л",
+              "brand": "Ecover",
+              "finalScore": 0.925
+            },
+            {
+              "productId": "product-0094",
+              "title": "Средство Pro-Brite Steri pro",
+              "brand": "Pro-Brite",
+              "finalScore": 0.9217
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.7864,
+            "mrr": 1,
+            "precisionAt5": 0.6,
+            "recallAt10": 0.6,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.8722
+          },
+          "top3": [
+            {
+              "productId": "product-0103",
+              "title": "Средство Hartmann Care 1 л",
+              "brand": "Hartmann",
+              "finalScore": 0.9705
+            },
+            {
+              "productId": "product-0091",
+              "title": "Средство Grass Care surface",
+              "brand": "Grass",
+              "finalScore": 0.8916
+            },
+            {
+              "productId": "product-0094",
+              "title": "Средство Pro-Brite Steri pro",
+              "brand": "Pro-Brite",
+              "finalScore": 0.8909
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-clinic-gloves",
+      "query": "нитриловые перчатки для клиники",
+      "userId": "user-clinic-olga",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.683,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.3833
+          },
+          "top3": [
+            {
+              "productId": "product-0118",
+              "title": "Перчатки Medline Safe нитрил",
+              "brand": "Medline",
+              "finalScore": 0.992
+            },
+            {
+              "productId": "product-0115",
+              "title": "Перчатки Kimberly-Clark Medi 100 шт",
+              "brand": "Kimberly-Clark",
+              "finalScore": 0.9551
+            },
+            {
+              "productId": "product-0109",
+              "title": "Перчатки Benovy Care нитрил",
+              "brand": "Benovy",
+              "finalScore": 0.9507
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.6697,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.3389
+          },
+          "top3": [
+            {
+              "productId": "product-0118",
+              "title": "Перчатки Medline Safe нитрил",
+              "brand": "Medline",
+              "finalScore": 0.8249
+            },
+            {
+              "productId": "product-0112",
+              "title": "Перчатки Medicom Safe powder free",
+              "brand": "Medicom",
+              "finalScore": 0.7971
+            },
+            {
+              "productId": "product-0115",
+              "title": "Перчатки Kimberly-Clark Medi 100 шт",
+              "brand": "Kimberly-Clark",
+              "finalScore": 0.7948
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.795,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.8111
+          },
+          "top3": [
+            {
+              "productId": "product-0106",
+              "title": "Перчатки Hartmann Care 100 шт",
+              "brand": "Hartmann",
+              "finalScore": 0.8057
+            },
+            {
+              "productId": "product-0112",
+              "title": "Перчатки Medicom Safe powder free",
+              "brand": "Medicom",
+              "finalScore": 0.7902
+            },
+            {
+              "productId": "product-0118",
+              "title": "Перчатки Medline Safe нитрил",
+              "brand": "Medline",
+              "finalScore": 0.7814
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-clinic-wipes",
+      "query": "стерильные салфетки",
+      "userId": "user-clinic-olga",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.8588,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9389
+          },
+          "top3": [
+            {
+              "productId": "product-0107",
+              "title": "Салфетки Hartmann Prime 50 шт",
+              "brand": "Hartmann",
+              "finalScore": 0.9912
+            },
+            {
+              "productId": "product-0119",
+              "title": "Салфетки Medline Steri 50 шт",
+              "brand": "Medline",
+              "finalScore": 0.9512
+            },
+            {
+              "productId": "product-0110",
+              "title": "Салфетки Benovy Medi sterile",
+              "brand": "Benovy",
+              "finalScore": 0.9507
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.8588,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9389
+          },
+          "top3": [
+            {
+              "productId": "product-0113",
+              "title": "Салфетки Medicom Clinic sterile",
+              "brand": "Medicom",
+              "finalScore": 0.9307
+            },
+            {
+              "productId": "product-0119",
+              "title": "Салфетки Medline Steri 50 шт",
+              "brand": "Medline",
+              "finalScore": 0.9236
+            },
+            {
+              "productId": "product-0110",
+              "title": "Салфетки Benovy Medi sterile",
+              "brand": "Benovy",
+              "finalScore": 0.9144
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.9213,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0107",
+              "title": "Салфетки Hartmann Prime 50 шт",
+              "brand": "Hartmann",
+              "finalScore": 0.9183
+            },
+            {
+              "productId": "product-0113",
+              "title": "Салфетки Medicom Clinic sterile",
+              "brand": "Medicom",
+              "finalScore": 0.907
+            },
+            {
+              "productId": "product-0119",
+              "title": "Салфетки Medline Steri 50 шт",
+              "brand": "Medline",
+              "finalScore": 0.8702
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-warehouse-wifi",
+      "query": "точка доступа для склада",
+      "userId": "user-warehouse-denis",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.8456,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.7556
+          },
+          "top3": [
+            {
+              "productId": "product-0082",
+              "title": "Точка доступа Cisco Hall Outdoor",
+              "brand": "Cisco",
+              "finalScore": 0.9933
+            },
+            {
+              "productId": "product-0079",
+              "title": "Точка доступа TP-Link Zone Wi-Fi 6",
+              "brand": "TP-Link",
+              "finalScore": 0.9723
+            },
+            {
+              "productId": "product-0076",
+              "title": "Точка доступа MikroTik Hall Wi-Fi 6",
+              "brand": "MikroTik",
+              "finalScore": 0.9472
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.886,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.7556
+          },
+          "top3": [
+            {
+              "productId": "product-0082",
+              "title": "Точка доступа Cisco Hall Outdoor",
+              "brand": "Cisco",
+              "finalScore": 0.9701
+            },
+            {
+              "productId": "product-0079",
+              "title": "Точка доступа TP-Link Zone Wi-Fi 6",
+              "brand": "TP-Link",
+              "finalScore": 0.9596
+            },
+            {
+              "productId": "product-0085",
+              "title": "Точка доступа Keenetic Zone PoE",
+              "brand": "Keenetic",
+              "finalScore": 0.9201
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.924,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0088",
+              "title": "Точка доступа Ubiquiti Coverage Wi-Fi 6",
+              "brand": "Ubiquiti",
+              "finalScore": 0.9377
+            },
+            {
+              "productId": "product-0079",
+              "title": "Точка доступа TP-Link Zone Wi-Fi 6",
+              "brand": "TP-Link",
+              "finalScore": 0.9371
+            },
+            {
+              "productId": "product-0082",
+              "title": "Точка доступа Cisco Hall Outdoor",
+              "brand": "Cisco",
+              "finalScore": 0.9302
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-warehouse-clean",
+      "query": "сильный очиститель для склада",
+      "userId": "user-warehouse-denis",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.8134,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.8722
+          },
+          "top3": [
+            {
+              "productId": "product-0093",
+              "title": "Средство Grass Heavy 5 л",
+              "brand": "Grass",
+              "finalScore": 0.992
+            },
+            {
+              "productId": "product-0099",
+              "title": "Средство Kiehl Steel industrial",
+              "brand": "Kiehl",
+              "finalScore": 0.9744
+            },
+            {
+              "productId": "product-0105",
+              "title": "Средство Hartmann Steel strong",
+              "brand": "Hartmann",
+              "finalScore": 0.9703
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.5422,
+            "mrr": 0.5,
+            "precisionAt5": 0.4,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 0.6333
+          },
+          "top3": [
+            {
+              "productId": "product-0082",
+              "title": "Точка доступа Cisco Hall Outdoor",
+              "brand": "Cisco",
+              "finalScore": 0.6893
+            },
+            {
+              "productId": "product-0093",
+              "title": "Средство Grass Heavy 5 л",
+              "brand": "Grass",
+              "finalScore": 0.6493
+            },
+            {
+              "productId": "product-0079",
+              "title": "Точка доступа TP-Link Zone Wi-Fi 6",
+              "brand": "TP-Link",
+              "finalScore": 0.6481
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.4208,
+            "mrr": 0.1667,
+            "precisionAt5": 0,
+            "recallAt10": 0.8,
+            "hitRateAt5": 0,
+            "simulatedCtr": 0
+          },
+          "top3": [
+            {
+              "productId": "product-0088",
+              "title": "Точка доступа Ubiquiti Coverage Wi-Fi 6",
+              "brand": "Ubiquiti",
+              "finalScore": 0.7171
+            },
+            {
+              "productId": "product-0082",
+              "title": "Точка доступа Cisco Hall Outdoor",
+              "brand": "Cisco",
+              "finalScore": 0.7076
+            },
+            {
+              "productId": "product-0079",
+              "title": "Точка доступа TP-Link Zone Wi-Fi 6",
+              "brand": "TP-Link",
+              "finalScore": 0.6931
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-school-print",
+      "query": "мфу для большого потока документов",
+      "userId": "user-school-svetlana",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.8669,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9667
+          },
+          "top3": [
+            {
+              "productId": "product-0017",
+              "title": "МФУ Kyocera Volume Duplex",
+              "brand": "Kyocera",
+              "finalScore": 0.9899
+            },
+            {
+              "productId": "product-0020",
+              "title": "МФУ Xerox Fleet Enterprise",
+              "brand": "Xerox",
+              "finalScore": 0.9787
+            },
+            {
+              "productId": "product-0026",
+              "title": "МФУ Pantum Volume Enterprise",
+              "brand": "Pantum",
+              "finalScore": 0.976
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.9059,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9667
+          },
+          "top3": [
+            {
+              "productId": "product-0017",
+              "title": "МФУ Kyocera Volume Duplex",
+              "brand": "Kyocera",
+              "finalScore": 0.9815
+            },
+            {
+              "productId": "product-0020",
+              "title": "МФУ Xerox Fleet Enterprise",
+              "brand": "Xerox",
+              "finalScore": 0.9706
+            },
+            {
+              "productId": "product-0026",
+              "title": "МФУ Pantum Volume Enterprise",
+              "brand": "Pantum",
+              "finalScore": 0.9409
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.9578,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0026",
+              "title": "МФУ Pantum Volume Enterprise",
+              "brand": "Pantum",
+              "finalScore": 0.9569
+            },
+            {
+              "productId": "product-0017",
+              "title": "МФУ Kyocera Volume Duplex",
+              "brand": "Kyocera",
+              "finalScore": 0.9518
+            },
+            {
+              "productId": "product-0020",
+              "title": "МФУ Xerox Fleet Enterprise",
+              "brand": "Xerox",
+              "finalScore": 0.9354
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-school-paper",
+      "query": "бумага для презентаций",
+      "userId": "user-school-svetlana",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.9969,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0065",
+              "title": "Бумага Xerox Presentation A4",
+              "brand": "Xerox",
+              "finalScore": 0.992
+            },
+            {
+              "productId": "product-0062",
+              "title": "Бумага SvetoCopy Bright 500 л",
+              "brand": "SvetoCopy",
+              "finalScore": 0.9693
+            },
+            {
+              "productId": "product-0071",
+              "title": "Бумага ErichKrause Prime A4",
+              "brand": "ErichKrause",
+              "finalScore": 0.96
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.963,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0065",
+              "title": "Бумага Xerox Presentation A4",
+              "brand": "Xerox",
+              "finalScore": 0.9589
+            },
+            {
+              "productId": "product-0062",
+              "title": "Бумага SvetoCopy Bright 500 л",
+              "brand": "SvetoCopy",
+              "finalScore": 0.9534
+            },
+            {
+              "productId": "product-0071",
+              "title": "Бумага ErichKrause Prime A4",
+              "brand": "ErichKrause",
+              "finalScore": 0.9467
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.9583,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0062",
+              "title": "Бумага SvetoCopy Bright 500 л",
+              "brand": "SvetoCopy",
+              "finalScore": 0.7855
+            },
+            {
+              "productId": "product-0065",
+              "title": "Бумага Xerox Presentation A4",
+              "brand": "Xerox",
+              "finalScore": 0.7796
+            },
+            {
+              "productId": "product-0071",
+              "title": "Бумага ErichKrause Prime A4",
+              "brand": "ErichKrause",
+              "finalScore": 0.7667
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-school-laptop",
+      "query": "надежный ноут для офиса",
+      "userId": "user-school-svetlana",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.7797,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.7556
+          },
+          "top3": [
+            {
+              "productId": "product-0014",
+              "title": "Ноутбук Acer Focus Business",
+              "brand": "Acer",
+              "finalScore": 0.994
+            },
+            {
+              "productId": "product-0011",
+              "title": "Ноутбук Dell Core 15",
+              "brand": "Dell",
+              "finalScore": 0.9813
+            },
+            {
+              "productId": "product-0005",
+              "title": "Ноутбук ASUS Work Pro",
+              "brand": "ASUS",
+              "finalScore": 0.9807
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.7797,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.7556
+          },
+          "top3": [
+            {
+              "productId": "product-0014",
+              "title": "Ноутбук Acer Focus Business",
+              "brand": "Acer",
+              "finalScore": 0.9768
+            },
+            {
+              "productId": "product-0011",
+              "title": "Ноутбук Dell Core 15",
+              "brand": "Dell",
+              "finalScore": 0.9518
+            },
+            {
+              "productId": "product-0002",
+              "title": "Ноутбук Lenovo Core 15",
+              "brand": "Lenovo",
+              "finalScore": 0.9482
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.795,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.8111
+          },
+          "top3": [
+            {
+              "productId": "product-0014",
+              "title": "Ноутбук Acer Focus Business",
+              "brand": "Acer",
+              "finalScore": 0.8322
+            },
+            {
+              "productId": "product-0002",
+              "title": "Ноутбук Lenovo Core 15",
+              "brand": "Lenovo",
+              "finalScore": 0.806
+            },
+            {
+              "productId": "product-0011",
+              "title": "Ноутбук Dell Core 15",
+              "brand": "Dell",
+              "finalScore": 0.7957
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-finance-paper",
+      "query": "бумага для архива",
+      "userId": "user-finance-maria",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.8915,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.7722
+          },
+          "top3": [
+            {
+              "productId": "product-0066",
+              "title": "Бумага Xerox Storage A4",
+              "brand": "Xerox",
+              "finalScore": 0.9653
+            },
+            {
+              "productId": "product-0063",
+              "title": "Бумага SvetoCopy Storage archive",
+              "brand": "SvetoCopy",
+              "finalScore": 0.9613
+            },
+            {
+              "productId": "product-0069",
+              "title": "Бумага Brauberg Long 500 л",
+              "brand": "Brauberg",
+              "finalScore": 0.952
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.9179,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.7167
+          },
+          "top3": [
+            {
+              "productId": "product-0066",
+              "title": "Бумага Xerox Storage A4",
+              "brand": "Xerox",
+              "finalScore": 0.9359
+            },
+            {
+              "productId": "product-0075",
+              "title": "Бумага Canon Long archive",
+              "brand": "Canon",
+              "finalScore": 0.9307
+            },
+            {
+              "productId": "product-0063",
+              "title": "Бумага SvetoCopy Storage archive",
+              "brand": "SvetoCopy",
+              "finalScore": 0.9216
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 1,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 2.0222
+          },
+          "top3": [
+            {
+              "productId": "product-0072",
+              "title": "Бумага ErichKrause Doc archive",
+              "brand": "ErichKrause",
+              "finalScore": 0.8992
+            },
+            {
+              "productId": "product-0063",
+              "title": "Бумага SvetoCopy Storage archive",
+              "brand": "SvetoCopy",
+              "finalScore": 0.8909
+            },
+            {
+              "productId": "product-0066",
+              "title": "Бумага Xerox Storage A4",
+              "brand": "Xerox",
+              "finalScore": 0.8806
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-finance-coffee",
+      "query": "кофе для переговорной",
+      "userId": "user-finance-maria",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.6696,
+            "mrr": 1,
+            "precisionAt5": 0.2,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 0.55
+          },
+          "top3": [
+            {
+              "productId": "product-0051",
+              "title": "Кофе Jardin Visit 10 капсул",
+              "brand": "Jardin",
+              "finalScore": 0.989
+            },
+            {
+              "productId": "product-0054",
+              "title": "Кофе Paulig Meeting meeting",
+              "brand": "Paulig",
+              "finalScore": 0.964
+            },
+            {
+              "productId": "product-0057",
+              "title": "Кофе Tchibo Meeting meeting",
+              "brand": "Tchibo",
+              "finalScore": 0.9413
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.8204,
+            "mrr": 1,
+            "precisionAt5": 0.6,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.1889
+          },
+          "top3": [
+            {
+              "productId": "product-0051",
+              "title": "Кофе Jardin Visit 10 капсул",
+              "brand": "Jardin",
+              "finalScore": 0.9564
+            },
+            {
+              "productId": "product-0046",
+              "title": "Кофе Lavazza Classico signature",
+              "brand": "Lavazza",
+              "finalScore": 0.9436
+            },
+            {
+              "productId": "product-0052",
+              "title": "Кофе Paulig Gold 1 кг",
+              "brand": "Paulig",
+              "finalScore": 0.938
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.9439,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.8
+          },
+          "top3": [
+            {
+              "productId": "product-0046",
+              "title": "Кофе Lavazza Classico signature",
+              "brand": "Lavazza",
+              "finalScore": 0.8714
+            },
+            {
+              "productId": "product-0051",
+              "title": "Кофе Jardin Visit 10 капсул",
+              "brand": "Jardin",
+              "finalScore": 0.8605
+            },
+            {
+              "productId": "product-0058",
+              "title": "Кофе Julius Meinl Reserve signature",
+              "brand": "Julius Meinl",
+              "finalScore": 0.8562
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-finance-chair",
+      "query": "кресло для кабинета руководителя",
+      "userId": "user-finance-maria",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.6596,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.2722
+          },
+          "top3": [
+            {
+              "productId": "product-0041",
+              "title": "Кресло Brabix Select Plus",
+              "brand": "Brabix",
+              "finalScore": 0.98
+            },
+            {
+              "productId": "product-0038",
+              "title": "Кресло Metta Chief Office",
+              "brand": "Metta",
+              "finalScore": 0.9753
+            },
+            {
+              "productId": "product-0032",
+              "title": "Кресло Chairman Status Office",
+              "brand": "Chairman",
+              "finalScore": 0.9619
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.6192,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.2556
+          },
+          "top3": [
+            {
+              "productId": "product-0041",
+              "title": "Кресло Brabix Select Plus",
+              "brand": "Brabix",
+              "finalScore": 0.7639
+            },
+            {
+              "productId": "product-0038",
+              "title": "Кресло Metta Chief Office",
+              "brand": "Metta",
+              "finalScore": 0.7553
+            },
+            {
+              "productId": "product-0032",
+              "title": "Кресло Chairman Status Office",
+              "brand": "Chairman",
+              "finalScore": 0.7344
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.6325,
+            "mrr": 1,
+            "precisionAt5": 0.8,
+            "recallAt10": 0.8,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.3
+          },
+          "top3": [
+            {
+              "productId": "product-0041",
+              "title": "Кресло Brabix Select Plus",
+              "brand": "Brabix",
+              "finalScore": 0.7931
+            },
+            {
+              "productId": "product-0038",
+              "title": "Кресло Metta Chief Office",
+              "brand": "Metta",
+              "finalScore": 0.7839
+            },
+            {
+              "productId": "product-0044",
+              "title": "Кресло Norden Director Office",
+              "brand": "Norden",
+              "finalScore": 0.782
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-cold-chair",
+      "query": "кресло для нового офиса",
+      "userId": "user-cold-kirill",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.9075,
+            "mrr": 1,
+            "precisionAt5": 0.6,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.6389
+          },
+          "top3": [
+            {
+              "productId": "product-0033",
+              "title": "Кресло Chairman Base Work",
+              "brand": "Chairman",
+              "finalScore": 0.9987
+            },
+            {
+              "productId": "product-0036",
+              "title": "Кресло Everprof Task Work",
+              "brand": "Everprof",
+              "finalScore": 0.9813
+            },
+            {
+              "productId": "product-0039",
+              "title": "Кресло Metta Shift Smart",
+              "brand": "Metta",
+              "finalScore": 0.9693
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.9297,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9222
+          },
+          "top3": [
+            {
+              "productId": "product-0033",
+              "title": "Кресло Chairman Base Work",
+              "brand": "Chairman",
+              "finalScore": 0.849
+            },
+            {
+              "productId": "product-0036",
+              "title": "Кресло Everprof Task Work",
+              "brand": "Everprof",
+              "finalScore": 0.8309
+            },
+            {
+              "productId": "product-0045",
+              "title": "Кресло Norden Line Work",
+              "brand": "Norden",
+              "finalScore": 0.8079
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.9795,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9667
+          },
+          "top3": [
+            {
+              "productId": "product-0033",
+              "title": "Кресло Chairman Base Work",
+              "brand": "Chairman",
+              "finalScore": 0.8148
+            },
+            {
+              "productId": "product-0036",
+              "title": "Кресло Everprof Task Work",
+              "brand": "Everprof",
+              "finalScore": 0.7954
+            },
+            {
+              "productId": "product-0042",
+              "title": "Кресло Brabix Task Base",
+              "brand": "Brabix",
+              "finalScore": 0.7838
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenarioId": "scn-cold-coffee",
+      "query": "кофе в офисную кофемашину",
+      "userId": "user-cold-kirill",
+      "rankings": {
+        "baseline": {
+          "metrics": {
+            "ndcgAt10": 0.9008,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.9667
+          },
+          "top3": [
+            {
+              "productId": "product-0053",
+              "title": "Кофе Paulig Daily 1 кг",
+              "brand": "Paulig",
+              "finalScore": 0.992
+            },
+            {
+              "productId": "product-0047",
+              "title": "Кофе Lavazza Office blend",
+              "brand": "Lavazza",
+              "finalScore": 0.984
+            },
+            {
+              "productId": "product-0050",
+              "title": "Кофе Jardin Team 1 кг",
+              "brand": "Jardin",
+              "finalScore": 0.9548
+            }
+          ]
+        },
+        "hybrid": {
+          "metrics": {
+            "ndcgAt10": 0.8236,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.8
+          },
+          "top3": [
+            {
+              "productId": "product-0047",
+              "title": "Кофе Lavazza Office blend",
+              "brand": "Lavazza",
+              "finalScore": 0.6816
+            },
+            {
+              "productId": "product-0053",
+              "title": "Кофе Paulig Daily 1 кг",
+              "brand": "Paulig",
+              "finalScore": 0.6493
+            },
+            {
+              "productId": "product-0050",
+              "title": "Кофе Jardin Team 1 кг",
+              "brand": "Jardin",
+              "finalScore": 0.6025
+            }
+          ]
+        },
+        "personalized": {
+          "metrics": {
+            "ndcgAt10": 0.8606,
+            "mrr": 1,
+            "precisionAt5": 1,
+            "recallAt10": 1,
+            "hitRateAt5": 1,
+            "simulatedCtr": 1.8
+          },
+          "top3": [
+            {
+              "productId": "product-0047",
+              "title": "Кофе Lavazza Office blend",
+              "brand": "Lavazza",
+              "finalScore": 0.7331
+            },
+            {
+              "productId": "product-0053",
+              "title": "Кофе Paulig Daily 1 кг",
+              "brand": "Paulig",
+              "finalScore": 0.7201
+            },
+            {
+              "productId": "product-0050",
+              "title": "Кофе Jardin Team 1 кг",
+              "brand": "Jardin",
+              "finalScore": 0.7168
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+mode,ndcg_at_10,mrr,precision_at_5,recall_at_10,hit_rate_at_5,simulated_ctr
+baseline,0.8114,0.9737,0.8105,0.9263,1,1.6023
+hybrid,0.8253,0.9737,0.8526,0.9263,1,1.6605
+personalized,0.8616,0.9561,0.8632,0.9263,0.9474,1.7813

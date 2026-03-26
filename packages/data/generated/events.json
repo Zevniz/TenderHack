@@ -1,0 +1,2159 @@
+[
+  {
+    "id": "event-0044",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-01-03T13:15:00.000Z",
+    "query": "мощный ноутбук для аналитика",
+    "productId": "product-0004"
+  },
+  {
+    "id": "event-0174",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-01-03T13:15:00.000Z",
+    "query": "медицинские маски оптом",
+    "productId": "product-0117"
+  },
+  {
+    "id": "event-0175",
+    "userId": "user-warehouse-denis",
+    "type": "purchase",
+    "ts": "2026-01-03T13:15:00.000Z",
+    "query": "медицинские маски оптом",
+    "productId": "product-0111",
+    "metadata": {
+      "price": 469
+    }
+  },
+  {
+    "id": "event-0041",
+    "userId": "user-it-alexei",
+    "type": "search",
+    "ts": "2026-01-04T12:15:00.000Z",
+    "query": "мощный ноутбук для аналитика"
+  },
+  {
+    "id": "event-0042",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-01-04T12:15:00.000Z",
+    "query": "мощный ноутбук для аналитика",
+    "productId": "product-0001"
+  },
+  {
+    "id": "event-0043",
+    "userId": "user-it-alexei",
+    "type": "click",
+    "ts": "2026-01-04T12:15:00.000Z",
+    "query": "мощный ноутбук для аналитика",
+    "productId": "product-0001"
+  },
+  {
+    "id": "event-0171",
+    "userId": "user-warehouse-denis",
+    "type": "search",
+    "ts": "2026-01-04T12:15:00.000Z",
+    "query": "медицинские маски оптом"
+  },
+  {
+    "id": "event-0172",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-01-04T12:15:00.000Z",
+    "query": "медицинские маски оптом",
+    "productId": "product-0111"
+  },
+  {
+    "id": "event-0173",
+    "userId": "user-warehouse-denis",
+    "type": "click",
+    "ts": "2026-01-04T12:15:00.000Z",
+    "query": "медицинские маски оптом",
+    "productId": "product-0111"
+  },
+  {
+    "id": "event-0129",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-01-05T11:15:00.000Z",
+    "query": "дезинфекция для кабинета",
+    "productId": "product-0091"
+  },
+  {
+    "id": "event-0130",
+    "userId": "user-clinic-olga",
+    "type": "purchase",
+    "ts": "2026-01-05T11:15:00.000Z",
+    "query": "дезинфекция для кабинета",
+    "productId": "product-0103",
+    "metadata": {
+      "price": 1028
+    }
+  },
+  {
+    "id": "event-0126",
+    "userId": "user-clinic-olga",
+    "type": "search",
+    "ts": "2026-01-06T10:15:00.000Z",
+    "query": "дезинфекция для кабинета"
+  },
+  {
+    "id": "event-0127",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-01-06T10:15:00.000Z",
+    "query": "дезинфекция для кабинета",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0128",
+    "userId": "user-clinic-olga",
+    "type": "click",
+    "ts": "2026-01-06T10:15:00.000Z",
+    "query": "дезинфекция для кабинета",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0086",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-01-07T09:15:00.000Z",
+    "query": "капсулы для гостевой зоны",
+    "productId": "product-0047"
+  },
+  {
+    "id": "event-0266",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-01-07T09:15:00.000Z",
+    "query": "кофе для переговорной",
+    "productId": "product-0060"
+  },
+  {
+    "id": "event-0267",
+    "userId": "user-finance-maria",
+    "type": "purchase",
+    "ts": "2026-01-07T09:15:00.000Z",
+    "query": "кофе для переговорной",
+    "productId": "product-0058",
+    "metadata": {
+      "price": 2171
+    }
+  },
+  {
+    "id": "event-0083",
+    "userId": "user-office-irina",
+    "type": "search",
+    "ts": "2026-01-08T15:15:00.000Z",
+    "query": "капсулы для гостевой зоны"
+  },
+  {
+    "id": "event-0084",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-01-08T15:15:00.000Z",
+    "query": "капсулы для гостевой зоны",
+    "productId": "product-0048"
+  },
+  {
+    "id": "event-0085",
+    "userId": "user-office-irina",
+    "type": "click",
+    "ts": "2026-01-08T15:15:00.000Z",
+    "query": "капсулы для гостевой зоны",
+    "productId": "product-0048"
+  },
+  {
+    "id": "event-0263",
+    "userId": "user-finance-maria",
+    "type": "search",
+    "ts": "2026-01-08T15:15:00.000Z",
+    "query": "кофе для переговорной"
+  },
+  {
+    "id": "event-0264",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-01-08T15:15:00.000Z",
+    "query": "кофе для переговорной",
+    "productId": "product-0058"
+  },
+  {
+    "id": "event-0265",
+    "userId": "user-finance-maria",
+    "type": "click",
+    "ts": "2026-01-08T15:15:00.000Z",
+    "query": "кофе для переговорной",
+    "productId": "product-0058"
+  },
+  {
+    "id": "event-0216",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-01-09T14:15:00.000Z",
+    "query": "цветное мфу для презентаций",
+    "productId": "product-0026"
+  },
+  {
+    "id": "event-0213",
+    "userId": "user-school-svetlana",
+    "type": "search",
+    "ts": "2026-01-10T13:15:00.000Z",
+    "query": "цветное мфу для презентаций"
+  },
+  {
+    "id": "event-0214",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-01-10T13:15:00.000Z",
+    "query": "цветное мфу для презентаций",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0215",
+    "userId": "user-school-svetlana",
+    "type": "click",
+    "ts": "2026-01-10T13:15:00.000Z",
+    "query": "цветное мфу для презентаций",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0220",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-01-11T12:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0061"
+  },
+  {
+    "id": "event-0217",
+    "userId": "user-school-svetlana",
+    "type": "search",
+    "ts": "2026-01-12T11:15:00.000Z",
+    "query": "бумага для презентаций"
+  },
+  {
+    "id": "event-0218",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-01-12T11:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0062"
+  },
+  {
+    "id": "event-0219",
+    "userId": "user-school-svetlana",
+    "type": "click",
+    "ts": "2026-01-12T11:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0062"
+  },
+  {
+    "id": "event-0040",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-01-13T10:15:00.000Z",
+    "query": "тонкий ноут для командировок",
+    "productId": "product-0004"
+  },
+  {
+    "id": "event-0124",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-01-13T10:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0091"
+  },
+  {
+    "id": "event-0125",
+    "userId": "user-clinic-olga",
+    "type": "purchase",
+    "ts": "2026-01-13T10:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0103",
+    "metadata": {
+      "price": 1028
+    }
+  },
+  {
+    "id": "event-0037",
+    "userId": "user-it-alexei",
+    "type": "search",
+    "ts": "2026-01-14T09:15:00.000Z",
+    "query": "тонкий ноут для командировок"
+  },
+  {
+    "id": "event-0038",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-01-14T09:15:00.000Z",
+    "query": "тонкий ноут для командировок",
+    "productId": "product-0001"
+  },
+  {
+    "id": "event-0039",
+    "userId": "user-it-alexei",
+    "type": "click",
+    "ts": "2026-01-14T09:15:00.000Z",
+    "query": "тонкий ноут для командировок",
+    "productId": "product-0001"
+  },
+  {
+    "id": "event-0121",
+    "userId": "user-clinic-olga",
+    "type": "search",
+    "ts": "2026-01-14T09:15:00.000Z",
+    "query": "сильный очиститель для склада"
+  },
+  {
+    "id": "event-0122",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-01-14T09:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0123",
+    "userId": "user-clinic-olga",
+    "type": "click",
+    "ts": "2026-01-14T09:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0169",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-01-14T09:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0079"
+  },
+  {
+    "id": "event-0170",
+    "userId": "user-warehouse-denis",
+    "type": "purchase",
+    "ts": "2026-01-14T09:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0088",
+    "metadata": {
+      "price": 25032
+    }
+  },
+  {
+    "id": "event-0166",
+    "userId": "user-warehouse-denis",
+    "type": "search",
+    "ts": "2026-01-15T15:15:00.000Z",
+    "query": "точка доступа для склада"
+  },
+  {
+    "id": "event-0167",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-01-15T15:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0088"
+  },
+  {
+    "id": "event-0168",
+    "userId": "user-warehouse-denis",
+    "type": "click",
+    "ts": "2026-01-15T15:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0088"
+  },
+  {
+    "id": "event-0262",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-01-15T15:15:00.000Z",
+    "query": "тонкий ноут для командировок",
+    "productId": "product-0011"
+  },
+  {
+    "id": "event-0082",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-01-16T14:15:00.000Z",
+    "query": "кресло в переговорную",
+    "productId": "product-0035"
+  },
+  {
+    "id": "event-0165",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-01-16T14:15:00.000Z",
+    "query": "дезинфекция для кабинета",
+    "productId": "product-0091"
+  },
+  {
+    "id": "event-0259",
+    "userId": "user-finance-maria",
+    "type": "search",
+    "ts": "2026-01-16T14:15:00.000Z",
+    "query": "тонкий ноут для командировок"
+  },
+  {
+    "id": "event-0260",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-01-16T14:15:00.000Z",
+    "query": "тонкий ноут для командировок",
+    "productId": "product-0012"
+  },
+  {
+    "id": "event-0261",
+    "userId": "user-finance-maria",
+    "type": "click",
+    "ts": "2026-01-16T14:15:00.000Z",
+    "query": "тонкий ноут для командировок",
+    "productId": "product-0012"
+  },
+  {
+    "id": "event-0079",
+    "userId": "user-office-irina",
+    "type": "search",
+    "ts": "2026-01-17T13:15:00.000Z",
+    "query": "кресло в переговорную"
+  },
+  {
+    "id": "event-0080",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-01-17T13:15:00.000Z",
+    "query": "кресло в переговорную",
+    "productId": "product-0034"
+  },
+  {
+    "id": "event-0081",
+    "userId": "user-office-irina",
+    "type": "click",
+    "ts": "2026-01-17T13:15:00.000Z",
+    "query": "кресло в переговорную",
+    "productId": "product-0034"
+  },
+  {
+    "id": "event-0162",
+    "userId": "user-warehouse-denis",
+    "type": "search",
+    "ts": "2026-01-17T13:15:00.000Z",
+    "query": "дезинфекция для кабинета"
+  },
+  {
+    "id": "event-0163",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-01-17T13:15:00.000Z",
+    "query": "дезинфекция для кабинета",
+    "productId": "product-0093"
+  },
+  {
+    "id": "event-0164",
+    "userId": "user-warehouse-denis",
+    "type": "click",
+    "ts": "2026-01-17T13:15:00.000Z",
+    "query": "дезинфекция для кабинета",
+    "productId": "product-0093"
+  },
+  {
+    "id": "event-0257",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-01-17T13:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0063"
+  },
+  {
+    "id": "event-0258",
+    "userId": "user-finance-maria",
+    "type": "purchase",
+    "ts": "2026-01-17T13:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0072",
+    "metadata": {
+      "price": 530
+    }
+  },
+  {
+    "id": "event-0078",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-01-18T12:15:00.000Z",
+    "query": "кофе для переговорной",
+    "productId": "product-0047"
+  },
+  {
+    "id": "event-0254",
+    "userId": "user-finance-maria",
+    "type": "search",
+    "ts": "2026-01-18T12:15:00.000Z",
+    "query": "бумага для архива"
+  },
+  {
+    "id": "event-0255",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-01-18T12:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0072"
+  },
+  {
+    "id": "event-0256",
+    "userId": "user-finance-maria",
+    "type": "click",
+    "ts": "2026-01-18T12:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0072"
+  },
+  {
+    "id": "event-0075",
+    "userId": "user-office-irina",
+    "type": "search",
+    "ts": "2026-01-19T11:15:00.000Z",
+    "query": "кофе для переговорной"
+  },
+  {
+    "id": "event-0076",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-01-19T11:15:00.000Z",
+    "query": "кофе для переговорной",
+    "productId": "product-0048"
+  },
+  {
+    "id": "event-0077",
+    "userId": "user-office-irina",
+    "type": "click",
+    "ts": "2026-01-19T11:15:00.000Z",
+    "query": "кофе для переговорной",
+    "productId": "product-0048"
+  },
+  {
+    "id": "event-0119",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-01-21T09:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0065"
+  },
+  {
+    "id": "event-0120",
+    "userId": "user-clinic-olga",
+    "type": "purchase",
+    "ts": "2026-01-21T09:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0064",
+    "metadata": {
+      "price": 429
+    }
+  },
+  {
+    "id": "event-0035",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-01-22T15:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0083"
+  },
+  {
+    "id": "event-0036",
+    "userId": "user-it-alexei",
+    "type": "purchase",
+    "ts": "2026-01-22T15:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0077",
+    "metadata": {
+      "price": 46384
+    }
+  },
+  {
+    "id": "event-0116",
+    "userId": "user-clinic-olga",
+    "type": "search",
+    "ts": "2026-01-22T15:15:00.000Z",
+    "query": "бумага для презентаций"
+  },
+  {
+    "id": "event-0117",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-01-22T15:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0064"
+  },
+  {
+    "id": "event-0118",
+    "userId": "user-clinic-olga",
+    "type": "click",
+    "ts": "2026-01-22T15:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0064"
+  },
+  {
+    "id": "event-0253",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-01-22T15:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0063"
+  },
+  {
+    "id": "event-0032",
+    "userId": "user-it-alexei",
+    "type": "search",
+    "ts": "2026-01-23T14:15:00.000Z",
+    "query": "точка доступа для склада"
+  },
+  {
+    "id": "event-0033",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-01-23T14:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0077"
+  },
+  {
+    "id": "event-0034",
+    "userId": "user-it-alexei",
+    "type": "click",
+    "ts": "2026-01-23T14:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0077"
+  },
+  {
+    "id": "event-0212",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-01-23T14:15:00.000Z",
+    "query": "мфу для большого потока документов",
+    "productId": "product-0026"
+  },
+  {
+    "id": "event-0250",
+    "userId": "user-finance-maria",
+    "type": "search",
+    "ts": "2026-01-23T14:15:00.000Z",
+    "query": "бумага для архива"
+  },
+  {
+    "id": "event-0251",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-01-23T14:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0072"
+  },
+  {
+    "id": "event-0252",
+    "userId": "user-finance-maria",
+    "type": "click",
+    "ts": "2026-01-23T14:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0072"
+  },
+  {
+    "id": "event-0209",
+    "userId": "user-school-svetlana",
+    "type": "search",
+    "ts": "2026-01-24T13:15:00.000Z",
+    "query": "мфу для большого потока документов"
+  },
+  {
+    "id": "event-0210",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-01-24T13:15:00.000Z",
+    "query": "мфу для большого потока документов",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0211",
+    "userId": "user-school-svetlana",
+    "type": "click",
+    "ts": "2026-01-24T13:15:00.000Z",
+    "query": "мфу для большого потока документов",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0115",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-01-25T12:15:00.000Z",
+    "query": "стерильные салфетки",
+    "productId": "product-0106"
+  },
+  {
+    "id": "event-0160",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-01-25T12:15:00.000Z",
+    "query": "мягкое средство без запаха",
+    "productId": "product-0091"
+  },
+  {
+    "id": "event-0161",
+    "userId": "user-warehouse-denis",
+    "type": "purchase",
+    "ts": "2026-01-25T12:15:00.000Z",
+    "query": "мягкое средство без запаха",
+    "productId": "product-0093",
+    "metadata": {
+      "price": 1082
+    }
+  },
+  {
+    "id": "event-0112",
+    "userId": "user-clinic-olga",
+    "type": "search",
+    "ts": "2026-01-26T11:15:00.000Z",
+    "query": "стерильные салфетки"
+  },
+  {
+    "id": "event-0113",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-01-26T11:15:00.000Z",
+    "query": "стерильные салфетки",
+    "productId": "product-0107"
+  },
+  {
+    "id": "event-0114",
+    "userId": "user-clinic-olga",
+    "type": "click",
+    "ts": "2026-01-26T11:15:00.000Z",
+    "query": "стерильные салфетки",
+    "productId": "product-0107"
+  },
+  {
+    "id": "event-0157",
+    "userId": "user-warehouse-denis",
+    "type": "search",
+    "ts": "2026-01-26T11:15:00.000Z",
+    "query": "мягкое средство без запаха"
+  },
+  {
+    "id": "event-0158",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-01-26T11:15:00.000Z",
+    "query": "мягкое средство без запаха",
+    "productId": "product-0093"
+  },
+  {
+    "id": "event-0159",
+    "userId": "user-warehouse-denis",
+    "type": "click",
+    "ts": "2026-01-26T11:15:00.000Z",
+    "query": "мягкое средство без запаха",
+    "productId": "product-0093"
+  },
+  {
+    "id": "event-0026",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-01-27T10:15:00.000Z",
+    "query": "коммутатор в ядро сети",
+    "productId": "product-0083"
+  },
+  {
+    "id": "event-0202",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-01-27T10:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0061"
+  },
+  {
+    "id": "event-0203",
+    "userId": "user-school-svetlana",
+    "type": "purchase",
+    "ts": "2026-01-27T10:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0062",
+    "metadata": {
+      "price": 573
+    }
+  },
+  {
+    "id": "event-0023",
+    "userId": "user-it-alexei",
+    "type": "search",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "коммутатор в ядро сети"
+  },
+  {
+    "id": "event-0024",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "коммутатор в ядро сети",
+    "productId": "product-0077"
+  },
+  {
+    "id": "event-0025",
+    "userId": "user-it-alexei",
+    "type": "click",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "коммутатор в ядро сети",
+    "productId": "product-0077"
+  },
+  {
+    "id": "event-0030",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0083"
+  },
+  {
+    "id": "event-0031",
+    "userId": "user-it-alexei",
+    "type": "purchase",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0077",
+    "metadata": {
+      "price": 46384
+    }
+  },
+  {
+    "id": "event-0069",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "капсулы для гостевой зоны",
+    "productId": "product-0047"
+  },
+  {
+    "id": "event-0070",
+    "userId": "user-office-irina",
+    "type": "purchase",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "капсулы для гостевой зоны",
+    "productId": "product-0048",
+    "metadata": {
+      "price": 1350
+    }
+  },
+  {
+    "id": "event-0074",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "бумага для ежедневной печати",
+    "productId": "product-0063"
+  },
+  {
+    "id": "event-0199",
+    "userId": "user-school-svetlana",
+    "type": "search",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "бумага для архива"
+  },
+  {
+    "id": "event-0200",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0062"
+  },
+  {
+    "id": "event-0201",
+    "userId": "user-school-svetlana",
+    "type": "click",
+    "ts": "2026-01-28T09:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0062"
+  },
+  {
+    "id": "event-0027",
+    "userId": "user-it-alexei",
+    "type": "search",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "точка доступа для склада"
+  },
+  {
+    "id": "event-0028",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0077"
+  },
+  {
+    "id": "event-0029",
+    "userId": "user-it-alexei",
+    "type": "click",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "точка доступа для склада",
+    "productId": "product-0077"
+  },
+  {
+    "id": "event-0066",
+    "userId": "user-office-irina",
+    "type": "search",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "капсулы для гостевой зоны"
+  },
+  {
+    "id": "event-0067",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "капсулы для гостевой зоны",
+    "productId": "product-0048"
+  },
+  {
+    "id": "event-0068",
+    "userId": "user-office-irina",
+    "type": "click",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "капсулы для гостевой зоны",
+    "productId": "product-0048"
+  },
+  {
+    "id": "event-0071",
+    "userId": "user-office-irina",
+    "type": "search",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "бумага для ежедневной печати"
+  },
+  {
+    "id": "event-0072",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "бумага для ежедневной печати",
+    "productId": "product-0061"
+  },
+  {
+    "id": "event-0073",
+    "userId": "user-office-irina",
+    "type": "click",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "бумага для ежедневной печати",
+    "productId": "product-0061"
+  },
+  {
+    "id": "event-0111",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0091"
+  },
+  {
+    "id": "event-0207",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0061"
+  },
+  {
+    "id": "event-0208",
+    "userId": "user-school-svetlana",
+    "type": "purchase",
+    "ts": "2026-01-29T15:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0062",
+    "metadata": {
+      "price": 573
+    }
+  },
+  {
+    "id": "event-0108",
+    "userId": "user-clinic-olga",
+    "type": "search",
+    "ts": "2026-01-30T14:15:00.000Z",
+    "query": "сильный очиститель для склада"
+  },
+  {
+    "id": "event-0109",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-01-30T14:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0110",
+    "userId": "user-clinic-olga",
+    "type": "click",
+    "ts": "2026-01-30T14:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0204",
+    "userId": "user-school-svetlana",
+    "type": "search",
+    "ts": "2026-01-30T14:15:00.000Z",
+    "query": "бумага для архива"
+  },
+  {
+    "id": "event-0205",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-01-30T14:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0062"
+  },
+  {
+    "id": "event-0206",
+    "userId": "user-school-svetlana",
+    "type": "click",
+    "ts": "2026-01-30T14:15:00.000Z",
+    "query": "бумага для архива",
+    "productId": "product-0062"
+  },
+  {
+    "id": "event-0248",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-02-01T12:15:00.000Z",
+    "query": "бюджетное кресло для оператора",
+    "productId": "product-0043"
+  },
+  {
+    "id": "event-0249",
+    "userId": "user-finance-maria",
+    "type": "purchase",
+    "ts": "2026-02-01T12:15:00.000Z",
+    "query": "бюджетное кресло для оператора",
+    "productId": "product-0044",
+    "metadata": {
+      "price": 38647
+    }
+  },
+  {
+    "id": "event-0245",
+    "userId": "user-finance-maria",
+    "type": "search",
+    "ts": "2026-02-02T11:15:00.000Z",
+    "query": "бюджетное кресло для оператора"
+  },
+  {
+    "id": "event-0246",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-02-02T11:15:00.000Z",
+    "query": "бюджетное кресло для оператора",
+    "productId": "product-0044"
+  },
+  {
+    "id": "event-0247",
+    "userId": "user-finance-maria",
+    "type": "click",
+    "ts": "2026-02-02T11:15:00.000Z",
+    "query": "бюджетное кресло для оператора",
+    "productId": "product-0044"
+  },
+  {
+    "id": "event-0022",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-02-03T10:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0083"
+  },
+  {
+    "id": "event-0064",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-02-03T10:15:00.000Z",
+    "query": "кофе в офисную кофемашину",
+    "productId": "product-0047"
+  },
+  {
+    "id": "event-0065",
+    "userId": "user-office-irina",
+    "type": "purchase",
+    "ts": "2026-02-03T10:15:00.000Z",
+    "query": "кофе в офисную кофемашину",
+    "productId": "product-0048",
+    "metadata": {
+      "price": 1350
+    }
+  },
+  {
+    "id": "event-0019",
+    "userId": "user-it-alexei",
+    "type": "search",
+    "ts": "2026-02-04T09:15:00.000Z",
+    "query": "vpn роутер для филиала"
+  },
+  {
+    "id": "event-0020",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-02-04T09:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0077"
+  },
+  {
+    "id": "event-0021",
+    "userId": "user-it-alexei",
+    "type": "click",
+    "ts": "2026-02-04T09:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0077"
+  },
+  {
+    "id": "event-0061",
+    "userId": "user-office-irina",
+    "type": "search",
+    "ts": "2026-02-04T09:15:00.000Z",
+    "query": "кофе в офисную кофемашину"
+  },
+  {
+    "id": "event-0062",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-02-04T09:15:00.000Z",
+    "query": "кофе в офисную кофемашину",
+    "productId": "product-0048"
+  },
+  {
+    "id": "event-0063",
+    "userId": "user-office-irina",
+    "type": "click",
+    "ts": "2026-02-04T09:15:00.000Z",
+    "query": "кофе в офисную кофемашину",
+    "productId": "product-0048"
+  },
+  {
+    "id": "event-0155",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-02-04T09:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0079"
+  },
+  {
+    "id": "event-0156",
+    "userId": "user-warehouse-denis",
+    "type": "purchase",
+    "ts": "2026-02-04T09:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0088",
+    "metadata": {
+      "price": 25032
+    }
+  },
+  {
+    "id": "event-0152",
+    "userId": "user-warehouse-denis",
+    "type": "search",
+    "ts": "2026-02-05T15:15:00.000Z",
+    "query": "vpn роутер для филиала"
+  },
+  {
+    "id": "event-0153",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-02-05T15:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0088"
+  },
+  {
+    "id": "event-0154",
+    "userId": "user-warehouse-denis",
+    "type": "click",
+    "ts": "2026-02-05T15:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0088"
+  },
+  {
+    "id": "event-0198",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-02-05T15:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0061"
+  },
+  {
+    "id": "event-0195",
+    "userId": "user-school-svetlana",
+    "type": "search",
+    "ts": "2026-02-06T14:15:00.000Z",
+    "query": "бумага для презентаций"
+  },
+  {
+    "id": "event-0196",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-02-06T14:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0062"
+  },
+  {
+    "id": "event-0197",
+    "userId": "user-school-svetlana",
+    "type": "click",
+    "ts": "2026-02-06T14:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0062"
+  },
+  {
+    "id": "event-0244",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-02-07T13:15:00.000Z",
+    "query": "бюджетное кресло для оператора",
+    "productId": "product-0043"
+  },
+  {
+    "id": "event-0241",
+    "userId": "user-finance-maria",
+    "type": "search",
+    "ts": "2026-02-08T12:15:00.000Z",
+    "query": "бюджетное кресло для оператора"
+  },
+  {
+    "id": "event-0242",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-02-08T12:15:00.000Z",
+    "query": "бюджетное кресло для оператора",
+    "productId": "product-0044"
+  },
+  {
+    "id": "event-0243",
+    "userId": "user-finance-maria",
+    "type": "click",
+    "ts": "2026-02-08T12:15:00.000Z",
+    "query": "бюджетное кресло для оператора",
+    "productId": "product-0044"
+  },
+  {
+    "id": "event-0103",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-02-09T11:15:00.000Z",
+    "query": "мягкое средство без запаха",
+    "productId": "product-0091"
+  },
+  {
+    "id": "event-0107",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-02-09T11:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0091"
+  },
+  {
+    "id": "event-0100",
+    "userId": "user-clinic-olga",
+    "type": "search",
+    "ts": "2026-02-10T10:15:00.000Z",
+    "query": "мягкое средство без запаха"
+  },
+  {
+    "id": "event-0101",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-02-10T10:15:00.000Z",
+    "query": "мягкое средство без запаха",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0102",
+    "userId": "user-clinic-olga",
+    "type": "click",
+    "ts": "2026-02-10T10:15:00.000Z",
+    "query": "мягкое средство без запаха",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0104",
+    "userId": "user-clinic-olga",
+    "type": "search",
+    "ts": "2026-02-10T10:15:00.000Z",
+    "query": "сильный очиститель для склада"
+  },
+  {
+    "id": "event-0105",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-02-10T10:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0106",
+    "userId": "user-clinic-olga",
+    "type": "click",
+    "ts": "2026-02-10T10:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0151",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-02-10T10:15:00.000Z",
+    "query": "коммутатор в ядро сети",
+    "productId": "product-0079"
+  },
+  {
+    "id": "event-0060",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-02-11T09:15:00.000Z",
+    "query": "бюджетное кресло для оператора",
+    "productId": "product-0035"
+  },
+  {
+    "id": "event-0148",
+    "userId": "user-warehouse-denis",
+    "type": "search",
+    "ts": "2026-02-11T09:15:00.000Z",
+    "query": "коммутатор в ядро сети"
+  },
+  {
+    "id": "event-0149",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-02-11T09:15:00.000Z",
+    "query": "коммутатор в ядро сети",
+    "productId": "product-0088"
+  },
+  {
+    "id": "event-0150",
+    "userId": "user-warehouse-denis",
+    "type": "click",
+    "ts": "2026-02-11T09:15:00.000Z",
+    "query": "коммутатор в ядро сети",
+    "productId": "product-0088"
+  },
+  {
+    "id": "event-0057",
+    "userId": "user-office-irina",
+    "type": "search",
+    "ts": "2026-02-12T15:15:00.000Z",
+    "query": "бюджетное кресло для оператора"
+  },
+  {
+    "id": "event-0058",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-02-12T15:15:00.000Z",
+    "query": "бюджетное кресло для оператора",
+    "productId": "product-0034"
+  },
+  {
+    "id": "event-0059",
+    "userId": "user-office-irina",
+    "type": "click",
+    "ts": "2026-02-12T15:15:00.000Z",
+    "query": "бюджетное кресло для оператора",
+    "productId": "product-0034"
+  },
+  {
+    "id": "event-0018",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-02-15T12:15:00.000Z",
+    "query": "легкий ноутбук для сотрудников",
+    "productId": "product-0004"
+  },
+  {
+    "id": "event-0147",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-02-15T12:15:00.000Z",
+    "query": "нитриловые перчатки для клиники",
+    "productId": "product-0117"
+  },
+  {
+    "id": "event-0015",
+    "userId": "user-it-alexei",
+    "type": "search",
+    "ts": "2026-02-16T11:15:00.000Z",
+    "query": "легкий ноутбук для сотрудников"
+  },
+  {
+    "id": "event-0016",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-02-16T11:15:00.000Z",
+    "query": "легкий ноутбук для сотрудников",
+    "productId": "product-0001"
+  },
+  {
+    "id": "event-0017",
+    "userId": "user-it-alexei",
+    "type": "click",
+    "ts": "2026-02-16T11:15:00.000Z",
+    "query": "легкий ноутбук для сотрудников",
+    "productId": "product-0001"
+  },
+  {
+    "id": "event-0144",
+    "userId": "user-warehouse-denis",
+    "type": "search",
+    "ts": "2026-02-16T11:15:00.000Z",
+    "query": "нитриловые перчатки для клиники"
+  },
+  {
+    "id": "event-0145",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-02-16T11:15:00.000Z",
+    "query": "нитриловые перчатки для клиники",
+    "productId": "product-0111"
+  },
+  {
+    "id": "event-0146",
+    "userId": "user-warehouse-denis",
+    "type": "click",
+    "ts": "2026-02-16T11:15:00.000Z",
+    "query": "нитриловые перчатки для клиники",
+    "productId": "product-0111"
+  },
+  {
+    "id": "event-0194",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-02-16T11:15:00.000Z",
+    "query": "цветное мфу для презентаций",
+    "productId": "product-0026"
+  },
+  {
+    "id": "event-0239",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-02-16T11:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0063"
+  },
+  {
+    "id": "event-0240",
+    "userId": "user-finance-maria",
+    "type": "purchase",
+    "ts": "2026-02-16T11:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0072",
+    "metadata": {
+      "price": 530
+    }
+  },
+  {
+    "id": "event-0191",
+    "userId": "user-school-svetlana",
+    "type": "search",
+    "ts": "2026-02-17T10:15:00.000Z",
+    "query": "цветное мфу для презентаций"
+  },
+  {
+    "id": "event-0192",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-02-17T10:15:00.000Z",
+    "query": "цветное мфу для презентаций",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0193",
+    "userId": "user-school-svetlana",
+    "type": "click",
+    "ts": "2026-02-17T10:15:00.000Z",
+    "query": "цветное мфу для презентаций",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0236",
+    "userId": "user-finance-maria",
+    "type": "search",
+    "ts": "2026-02-17T10:15:00.000Z",
+    "query": "бумага для презентаций"
+  },
+  {
+    "id": "event-0237",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-02-17T10:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0072"
+  },
+  {
+    "id": "event-0238",
+    "userId": "user-finance-maria",
+    "type": "click",
+    "ts": "2026-02-17T10:15:00.000Z",
+    "query": "бумага для презентаций",
+    "productId": "product-0072"
+  },
+  {
+    "id": "event-0099",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-03-12T15:15:00.000Z",
+    "query": "стерильные салфетки",
+    "productId": "product-0106"
+  },
+  {
+    "id": "event-0096",
+    "userId": "user-clinic-olga",
+    "type": "search",
+    "ts": "2026-03-13T14:15:00.000Z",
+    "query": "стерильные салфетки"
+  },
+  {
+    "id": "event-0097",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-03-13T14:15:00.000Z",
+    "query": "стерильные салфетки",
+    "productId": "product-0107"
+  },
+  {
+    "id": "event-0098",
+    "userId": "user-clinic-olga",
+    "type": "click",
+    "ts": "2026-03-13T14:15:00.000Z",
+    "query": "стерильные салфетки",
+    "productId": "product-0107"
+  },
+  {
+    "id": "event-0189",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-03-14T13:15:00.000Z",
+    "query": "сетевой принтер в отдел",
+    "productId": "product-0026"
+  },
+  {
+    "id": "event-0190",
+    "userId": "user-school-svetlana",
+    "type": "purchase",
+    "ts": "2026-03-14T13:15:00.000Z",
+    "query": "сетевой принтер в отдел",
+    "productId": "product-0025",
+    "metadata": {
+      "price": 26632
+    }
+  },
+  {
+    "id": "event-0014",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-03-15T12:15:00.000Z",
+    "query": "надежный ноут для офиса",
+    "productId": "product-0004"
+  },
+  {
+    "id": "event-0095",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-03-15T12:15:00.000Z",
+    "query": "стерильные салфетки",
+    "productId": "product-0106"
+  },
+  {
+    "id": "event-0139",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-03-15T12:15:00.000Z",
+    "query": "мягкое средство без запаха",
+    "productId": "product-0091"
+  },
+  {
+    "id": "event-0143",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-03-15T12:15:00.000Z",
+    "query": "дезинфекция для кабинета",
+    "productId": "product-0091"
+  },
+  {
+    "id": "event-0186",
+    "userId": "user-school-svetlana",
+    "type": "search",
+    "ts": "2026-03-15T12:15:00.000Z",
+    "query": "сетевой принтер в отдел"
+  },
+  {
+    "id": "event-0187",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-03-15T12:15:00.000Z",
+    "query": "сетевой принтер в отдел",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0188",
+    "userId": "user-school-svetlana",
+    "type": "click",
+    "ts": "2026-03-15T12:15:00.000Z",
+    "query": "сетевой принтер в отдел",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0234",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-03-15T12:15:00.000Z",
+    "query": "бумага для ежедневной печати",
+    "productId": "product-0063"
+  },
+  {
+    "id": "event-0235",
+    "userId": "user-finance-maria",
+    "type": "purchase",
+    "ts": "2026-03-15T12:15:00.000Z",
+    "query": "бумага для ежедневной печати",
+    "productId": "product-0072",
+    "metadata": {
+      "price": 530
+    }
+  },
+  {
+    "id": "event-0011",
+    "userId": "user-it-alexei",
+    "type": "search",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "надежный ноут для офиса"
+  },
+  {
+    "id": "event-0012",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "надежный ноут для офиса",
+    "productId": "product-0001"
+  },
+  {
+    "id": "event-0013",
+    "userId": "user-it-alexei",
+    "type": "click",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "надежный ноут для офиса",
+    "productId": "product-0001"
+  },
+  {
+    "id": "event-0056",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "удобное кресло на весь день",
+    "productId": "product-0035"
+  },
+  {
+    "id": "event-0092",
+    "userId": "user-clinic-olga",
+    "type": "search",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "стерильные салфетки"
+  },
+  {
+    "id": "event-0093",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "стерильные салфетки",
+    "productId": "product-0107"
+  },
+  {
+    "id": "event-0094",
+    "userId": "user-clinic-olga",
+    "type": "click",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "стерильные салфетки",
+    "productId": "product-0107"
+  },
+  {
+    "id": "event-0136",
+    "userId": "user-warehouse-denis",
+    "type": "search",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "мягкое средство без запаха"
+  },
+  {
+    "id": "event-0137",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "мягкое средство без запаха",
+    "productId": "product-0093"
+  },
+  {
+    "id": "event-0138",
+    "userId": "user-warehouse-denis",
+    "type": "click",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "мягкое средство без запаха",
+    "productId": "product-0093"
+  },
+  {
+    "id": "event-0140",
+    "userId": "user-warehouse-denis",
+    "type": "search",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "дезинфекция для кабинета"
+  },
+  {
+    "id": "event-0141",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "дезинфекция для кабинета",
+    "productId": "product-0093"
+  },
+  {
+    "id": "event-0142",
+    "userId": "user-warehouse-denis",
+    "type": "click",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "дезинфекция для кабинета",
+    "productId": "product-0093"
+  },
+  {
+    "id": "event-0231",
+    "userId": "user-finance-maria",
+    "type": "search",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "бумага для ежедневной печати"
+  },
+  {
+    "id": "event-0232",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "бумага для ежедневной печати",
+    "productId": "product-0072"
+  },
+  {
+    "id": "event-0233",
+    "userId": "user-finance-maria",
+    "type": "click",
+    "ts": "2026-03-16T11:15:00.000Z",
+    "query": "бумага для ежедневной печати",
+    "productId": "product-0072"
+  },
+  {
+    "id": "event-0009",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-03-17T10:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0083"
+  },
+  {
+    "id": "event-0010",
+    "userId": "user-it-alexei",
+    "type": "purchase",
+    "ts": "2026-03-17T10:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0077",
+    "metadata": {
+      "price": 46384
+    }
+  },
+  {
+    "id": "event-0053",
+    "userId": "user-office-irina",
+    "type": "search",
+    "ts": "2026-03-17T10:15:00.000Z",
+    "query": "удобное кресло на весь день"
+  },
+  {
+    "id": "event-0054",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-03-17T10:15:00.000Z",
+    "query": "удобное кресло на весь день",
+    "productId": "product-0034"
+  },
+  {
+    "id": "event-0055",
+    "userId": "user-office-irina",
+    "type": "click",
+    "ts": "2026-03-17T10:15:00.000Z",
+    "query": "удобное кресло на весь день",
+    "productId": "product-0034"
+  },
+  {
+    "id": "event-0006",
+    "userId": "user-it-alexei",
+    "type": "search",
+    "ts": "2026-03-18T09:15:00.000Z",
+    "query": "vpn роутер для филиала"
+  },
+  {
+    "id": "event-0007",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-03-18T09:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0077"
+  },
+  {
+    "id": "event-0008",
+    "userId": "user-it-alexei",
+    "type": "click",
+    "ts": "2026-03-18T09:15:00.000Z",
+    "query": "vpn роутер для филиала",
+    "productId": "product-0077"
+  },
+  {
+    "id": "event-0090",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-03-18T09:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0091"
+  },
+  {
+    "id": "event-0091",
+    "userId": "user-clinic-olga",
+    "type": "purchase",
+    "ts": "2026-03-18T09:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0103",
+    "metadata": {
+      "price": 1028
+    }
+  },
+  {
+    "id": "event-0229",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-03-18T09:15:00.000Z",
+    "query": "надежный ноут для офиса",
+    "productId": "product-0011"
+  },
+  {
+    "id": "event-0230",
+    "userId": "user-finance-maria",
+    "type": "purchase",
+    "ts": "2026-03-18T09:15:00.000Z",
+    "query": "надежный ноут для офиса",
+    "productId": "product-0012",
+    "metadata": {
+      "price": 151724
+    }
+  },
+  {
+    "id": "event-0048",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "кофе в офисную кофемашину",
+    "productId": "product-0047"
+  },
+  {
+    "id": "event-0087",
+    "userId": "user-clinic-olga",
+    "type": "search",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "сильный очиститель для склада"
+  },
+  {
+    "id": "event-0088",
+    "userId": "user-clinic-olga",
+    "type": "view",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0089",
+    "userId": "user-clinic-olga",
+    "type": "click",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "сильный очиститель для склада",
+    "productId": "product-0103"
+  },
+  {
+    "id": "event-0179",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "сетевой принтер в отдел",
+    "productId": "product-0026"
+  },
+  {
+    "id": "event-0180",
+    "userId": "user-school-svetlana",
+    "type": "purchase",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "сетевой принтер в отдел",
+    "productId": "product-0025",
+    "metadata": {
+      "price": 26632
+    }
+  },
+  {
+    "id": "event-0224",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "удобное кресло на весь день",
+    "productId": "product-0043"
+  },
+  {
+    "id": "event-0225",
+    "userId": "user-finance-maria",
+    "type": "purchase",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "удобное кресло на весь день",
+    "productId": "product-0044",
+    "metadata": {
+      "price": 38647
+    }
+  },
+  {
+    "id": "event-0226",
+    "userId": "user-finance-maria",
+    "type": "search",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "надежный ноут для офиса"
+  },
+  {
+    "id": "event-0227",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "надежный ноут для офиса",
+    "productId": "product-0012"
+  },
+  {
+    "id": "event-0228",
+    "userId": "user-finance-maria",
+    "type": "click",
+    "ts": "2026-03-19T15:15:00.000Z",
+    "query": "надежный ноут для офиса",
+    "productId": "product-0012"
+  },
+  {
+    "id": "event-0004",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "мощный ноутбук для аналитика",
+    "productId": "product-0004"
+  },
+  {
+    "id": "event-0005",
+    "userId": "user-it-alexei",
+    "type": "purchase",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "мощный ноутбук для аналитика",
+    "productId": "product-0001",
+    "metadata": {
+      "price": 82466
+    }
+  },
+  {
+    "id": "event-0045",
+    "userId": "user-office-irina",
+    "type": "search",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "кофе в офисную кофемашину"
+  },
+  {
+    "id": "event-0046",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "кофе в офисную кофемашину",
+    "productId": "product-0048"
+  },
+  {
+    "id": "event-0047",
+    "userId": "user-office-irina",
+    "type": "click",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "кофе в офисную кофемашину",
+    "productId": "product-0048"
+  },
+  {
+    "id": "event-0134",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "коммутатор в ядро сети",
+    "productId": "product-0079"
+  },
+  {
+    "id": "event-0135",
+    "userId": "user-warehouse-denis",
+    "type": "purchase",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "коммутатор в ядро сети",
+    "productId": "product-0088",
+    "metadata": {
+      "price": 25032
+    }
+  },
+  {
+    "id": "event-0176",
+    "userId": "user-school-svetlana",
+    "type": "search",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "сетевой принтер в отдел"
+  },
+  {
+    "id": "event-0177",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "сетевой принтер в отдел",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0178",
+    "userId": "user-school-svetlana",
+    "type": "click",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "сетевой принтер в отдел",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0221",
+    "userId": "user-finance-maria",
+    "type": "search",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "удобное кресло на весь день"
+  },
+  {
+    "id": "event-0222",
+    "userId": "user-finance-maria",
+    "type": "view",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "удобное кресло на весь день",
+    "productId": "product-0044"
+  },
+  {
+    "id": "event-0223",
+    "userId": "user-finance-maria",
+    "type": "click",
+    "ts": "2026-03-20T14:15:00.000Z",
+    "query": "удобное кресло на весь день",
+    "productId": "product-0044"
+  },
+  {
+    "id": "event-0001",
+    "userId": "user-it-alexei",
+    "type": "search",
+    "ts": "2026-03-21T13:15:00.000Z",
+    "query": "мощный ноутбук для аналитика"
+  },
+  {
+    "id": "event-0002",
+    "userId": "user-it-alexei",
+    "type": "view",
+    "ts": "2026-03-21T13:15:00.000Z",
+    "query": "мощный ноутбук для аналитика",
+    "productId": "product-0001"
+  },
+  {
+    "id": "event-0003",
+    "userId": "user-it-alexei",
+    "type": "click",
+    "ts": "2026-03-21T13:15:00.000Z",
+    "query": "мощный ноутбук для аналитика",
+    "productId": "product-0001"
+  },
+  {
+    "id": "event-0052",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-03-21T13:15:00.000Z",
+    "query": "кресло в переговорную",
+    "productId": "product-0035"
+  },
+  {
+    "id": "event-0131",
+    "userId": "user-warehouse-denis",
+    "type": "search",
+    "ts": "2026-03-21T13:15:00.000Z",
+    "query": "коммутатор в ядро сети"
+  },
+  {
+    "id": "event-0132",
+    "userId": "user-warehouse-denis",
+    "type": "view",
+    "ts": "2026-03-21T13:15:00.000Z",
+    "query": "коммутатор в ядро сети",
+    "productId": "product-0088"
+  },
+  {
+    "id": "event-0133",
+    "userId": "user-warehouse-denis",
+    "type": "click",
+    "ts": "2026-03-21T13:15:00.000Z",
+    "query": "коммутатор в ядро сети",
+    "productId": "product-0088"
+  },
+  {
+    "id": "event-0184",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-03-21T13:15:00.000Z",
+    "query": "мфу для большого потока документов",
+    "productId": "product-0026"
+  },
+  {
+    "id": "event-0185",
+    "userId": "user-school-svetlana",
+    "type": "purchase",
+    "ts": "2026-03-21T13:15:00.000Z",
+    "query": "мфу для большого потока документов",
+    "productId": "product-0025",
+    "metadata": {
+      "price": 26632
+    }
+  },
+  {
+    "id": "event-0049",
+    "userId": "user-office-irina",
+    "type": "search",
+    "ts": "2026-03-22T12:15:00.000Z",
+    "query": "кресло в переговорную"
+  },
+  {
+    "id": "event-0050",
+    "userId": "user-office-irina",
+    "type": "view",
+    "ts": "2026-03-22T12:15:00.000Z",
+    "query": "кресло в переговорную",
+    "productId": "product-0034"
+  },
+  {
+    "id": "event-0051",
+    "userId": "user-office-irina",
+    "type": "click",
+    "ts": "2026-03-22T12:15:00.000Z",
+    "query": "кресло в переговорную",
+    "productId": "product-0034"
+  },
+  {
+    "id": "event-0181",
+    "userId": "user-school-svetlana",
+    "type": "search",
+    "ts": "2026-03-22T12:15:00.000Z",
+    "query": "мфу для большого потока документов"
+  },
+  {
+    "id": "event-0182",
+    "userId": "user-school-svetlana",
+    "type": "view",
+    "ts": "2026-03-22T12:15:00.000Z",
+    "query": "мфу для большого потока документов",
+    "productId": "product-0025"
+  },
+  {
+    "id": "event-0183",
+    "userId": "user-school-svetlana",
+    "type": "click",
+    "ts": "2026-03-22T12:15:00.000Z",
+    "query": "мфу для большого потока документов",
+    "productId": "product-0025"
+  }
+]
