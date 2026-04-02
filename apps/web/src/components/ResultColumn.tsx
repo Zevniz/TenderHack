@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import type { SearchResponse } from "../types";
 import { formatConcept, formatStock } from "../lib/format";
 
@@ -27,6 +27,7 @@ export function ResultColumn({
   activeProductId,
   variant = "baseline"
 }: ResultColumnProps) {
+  const prefersReducedMotion = useReducedMotion();
   const baselineRanks = rankMap(compareAgainst);
   const conceptLabel = response?.queryAnalysis.interpretedConcepts.slice(0, 2).map((concept) => formatConcept(concept)).join(" · ");
   const visibleCount = response?.results.length ?? 0;
@@ -43,29 +44,41 @@ export function ResultColumn({
         </div>
       </header>
 
-      <div className="result-list">
+      <motion.div className="result-list" layout={!prefersReducedMotion}>
         {loading ? <div className="empty-state">Считаю ранжирование…</div> : null}
         {!loading && !response ? <div className="empty-state">Выберите сценарий или выполните поиск вручную.</div> : null}
         {!loading && response && response.results.length === 0 ? <div className="empty-state">Фильтры скрыли все результаты. Ослабьте ограничения, чтобы вернуть выдачу.</div> : null}
         {response?.results.map((result, index) => {
           const originalRank = baselineRanks.get(result.product.id);
           const delta = originalRank ? originalRank - result.rank : 0;
+          const isTopResult = index === 0;
 
           return (
             <motion.button
               key={result.product.id}
               type="button"
-              initial={{ opacity: 0, y: 12 }}
+              layout={!prefersReducedMotion ? "position" : false}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: index * 0.04, duration: 0.28 }}
-              whileHover={{ y: -1 }}
-              className={`result-item${activeProductId === result.product.id ? " result-item--active" : ""}`}
+              transition={
+                prefersReducedMotion
+                  ? { duration: 0 }
+                  : {
+                      delay: index * 0.03,
+                      duration: 0.26,
+                      layout: { duration: 0.34 }
+                    }
+              }
+              whileHover={prefersReducedMotion ? undefined : { y: -2 }}
+              whileTap={prefersReducedMotion ? undefined : { scale: 0.996 }}
+              className={`result-item${activeProductId === result.product.id ? " result-item--active" : ""}${isTopResult ? " result-item--top" : ""}`}
               onClick={() => onSelect(result)}
             >
               <div className="result-item__row">
                 <div className="result-item__main">
                   <div className="result-item__topline">
                     <span className="result-item__rank">#{result.rank}</span>
+                    {isTopResult ? <span className="delta delta--neutral">top candidate</span> : null}
                     {delta > 0 ? <span className="delta delta--up">↑ {delta}</span> : null}
                     {delta < 0 ? <span className="delta delta--down">↓ {Math.abs(delta)}</span> : null}
                     {variant === "personalized" && delta > 0 ? <span className="delta delta--accent">profile fit</span> : null}
@@ -110,7 +123,7 @@ export function ResultColumn({
             </motion.button>
           );
         })}
-      </div>
+      </motion.div>
     </section>
   );
 }
